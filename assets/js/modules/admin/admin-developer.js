@@ -43,6 +43,7 @@
 	var board          = null;   // { columns: [ {id,kind,label,icon,removable,chips:[ {…,subitems:[…]} ]} ] }
 	var savedSignature = '';     // serialized board state at last save (for the banner)
 	var collapsed      = {};     // colId -> bool
+	var folded         = loadFolded(); // chip slug -> true (its sub-pages folded)
 	var disabled       = {};     // signature -> true (styling DY OFF)
 	var customSeq      = 0;      // counter for custom group ids
 	var drag           = null;   // current drag state
@@ -257,6 +258,7 @@
 
 	function render() {
 		var html = '';
+		html += renderToolbar();
 		html += '<div class="dy-dev-board-wrap">';
 		html +=   '<div class="dy-dev-sbar dy-dev-sbar--top" aria-hidden="true"><div class="dy-dev-sbar__thumb"></div></div>';
 		html +=   '<button type="button" class="dy-dev-overflow dy-dev-overflow--left" data-scroll="left" aria-hidden="true"><span class="dy-dev-overflow__chev">‹</span><span class="dy-dev-overflow__n"></span></button>';
@@ -497,6 +499,7 @@
 			}
 			col.chips.forEach( function ( chip, ci ) {
 				body += renderChipRow( col, chip, ci );
+				if ( folded[ chip.slug ] ) return;
 				chip.subitems.forEach( function ( si, si2 ) {
 					body += renderSubRow( col, chip, ci, si, si2 );
 				} );
@@ -517,10 +520,143 @@
 				'<span class="dy-dev-row__grip" data-grip="' + esc( rowId ) + '" aria-hidden="true"></span>' +
 				iconHtml +
 				'<span class="dy-dev-row__label">' + esc( chip.label ) + '</span>' +
+				foldPill( chip ) +
 				'<span class="dy-dev-row__actions">' +
+					iconBtn( 'move-row', rowId, 'i-move', t( 'moveTo' ) ) +
 					iconBtn( 'hide-row', rowId, 'i-eye-off', t( 'hide' ) ) +
 				'</span>' +
 			'</div>';
+	}
+
+	// The sub-pages of an entry fold away behind a small "n ›" pill: a long
+	// column (everything in System) then fits on one screen.
+	function foldPill( chip ) {
+		var n = chip.subitems.length;
+		if ( ! n ) return '';
+		var open = ! folded[ chip.slug ];
+		return '<button type="button" class="dy-dev-fold' + ( open ? ' is-open' : '' ) + '" data-action="fold-chip" data-id="' + esc( chip.slug ) + '" aria-expanded="' + ( open ? 'true' : 'false' ) + '" title="' + esc( t( 'foldPages' ) ) + '">' +
+			'<span class="dy-dev-fold__n">' + n + '</span><svg width="10" height="10" aria-hidden="true"><use href="#i-chevron"/></svg>' +
+		'</button>';
+	}
+
+	function foldableChips() {
+		var out = [];
+		board.columns.forEach( function ( col ) {
+			col.chips.forEach( function ( chip ) { if ( chip.subitems.length ) out.push( chip ); } );
+		} );
+		return out;
+	}
+
+	function renderToolbar() {
+		var chips = foldableChips();
+		if ( ! chips.length ) return '';
+		var anyOpen = chips.some( function ( c ) { return ! folded[ c.slug ]; } );
+		return '<div class="dy-dev-toolbar">' +
+			'<button type="button" class="button" data-action="fold-all" data-fold="' + ( anyOpen ? '1' : '0' ) + '">' + esc( anyOpen ? t( 'collapseAll' ) : t( 'expandAll' ) ) + '</button>' +
+		'</div>';
+	}
+
+	function foldChip( slug ) {
+		if ( folded[ slug ] ) delete folded[ slug ]; else folded[ slug ] = true;
+		saveFolded();
+		render();
+	}
+
+	function foldAll( fold ) {
+		folded = {};
+		if ( fold ) foldableChips().forEach( function ( c ) { folded[ c.slug ] = true; } );
+		saveFolded();
+		render();
+	}
+
+	// Remembered in this browser only: a viewing preference, not a setting.
+	function loadFolded() {
+		try {
+			var v = JSON.parse( window.localStorage.getItem( 'doubleyoupi-reorganize-folded' ) || '{}' );
+			return v && 'object' === typeof v ? v : {};
+		} catch ( e ) { return {}; }
+	}
+	function saveFolded() {
+		try { window.localStorage.setItem( 'doubleyoupi-reorganize-folded', JSON.stringify( folded ) ); } catch ( e ) {}
+	}
+
+	// ---- "Move to…": the same move as a drag, without dragging ----------
+	// Dragging from the bottom of a long column to another one meant scrolling
+	// while holding the mouse (retour du 27/11/2026). The menu lists the
+	// groups; the entry lands at the end of the chosen one.
+	var moveMenu = null;
+
+	function openMoveMenu( btn, rowId ) {
+		closeMoveMenu();
+		var loc = locate( rowId );
+		if ( ! loc ) return;
+		var items = board.columns.filter( function ( c ) { return ! c.managed; } ).map( function ( c ) {
+			var here = ( 'chip' === loc.kind && c.id === loc.col.id );
+			return '<button type="button" role="menuitem" class="dy-dev-movemenu__item" data-col="' + esc( c.id ) + '"' + ( here ? ' disabled aria-current="true"' : '' ) + '>' +
+				'<svg width="14" height="14" aria-hidden="true"><use href="#' + esc( c.icon ) + '"/></svg><span>' + esc( c.label ) + '</span>' +
+			'</button>';
+		} ).join( '' );
+		moveMenu = document.createElement( 'div' );
+		moveMenu.className = 'dy-dev-movemenu';
+		moveMenu.setAttribute( 'role', 'menu' );
+		moveMenu.setAttribute( 'aria-label', t( 'moveTo' ) );
+		moveMenu.innerHTML = '<div class="dy-dev-movemenu__title">' + esc( t( 'moveTo' ) ) + '</div>' + items;
+		document.body.appendChild( moveMenu );
+
+		var r  = btn.getBoundingClientRect();
+		var mw = moveMenu.offsetWidth;
+		var mh = moveMenu.offsetHeight;
+		var left = Math.min( Math.max( 8, r.right - mw ), window.innerWidth - mw - 8 );
+		var top  = ( r.bottom + 6 + mh > window.innerHeight ) ? Math.max( 8, r.top - mh - 6 ) : r.bottom + 6;
+		moveMenu.style.left = left + 'px';
+		moveMenu.style.top  = top + 'px';
+
+		moveMenu.addEventListener( 'click', function ( e ) {
+			var it = e.target.closest( '.dy-dev-movemenu__item' );
+			if ( ! it || it.disabled ) return;
+			var colId = it.getAttribute( 'data-col' );
+			closeMoveMenu();
+			moveRowTo( rowId, colId );
+		} );
+		moveMenu.addEventListener( 'keydown', function ( e ) {
+			var list = Array.prototype.slice.call( moveMenu.querySelectorAll( '.dy-dev-movemenu__item:not([disabled])' ) );
+			var i = list.indexOf( document.activeElement );
+			if ( 'ArrowDown' === e.key ) { e.preventDefault(); ( list[ i + 1 ] || list[0] ).focus(); }
+			else if ( 'ArrowUp' === e.key ) { e.preventDefault(); ( list[ i - 1 ] || list[ list.length - 1 ] ).focus(); }
+			else if ( 'Escape' === e.key ) { e.preventDefault(); closeMoveMenu(); btn.focus(); }
+		} );
+		moveMenu.__trigger = btn;
+		var first = moveMenu.querySelector( '.dy-dev-movemenu__item:not([disabled])' );
+		if ( first ) first.focus();
+		window.setTimeout( function () {
+			document.addEventListener( 'pointerdown', onMoveMenuOutside, true );
+			window.addEventListener( 'scroll', closeMoveMenu, true );
+		}, 0 );
+	}
+
+	function onMoveMenuOutside( e ) {
+		if ( moveMenu && ! moveMenu.contains( e.target ) ) closeMoveMenu();
+	}
+
+	function closeMoveMenu() {
+		document.removeEventListener( 'pointerdown', onMoveMenuOutside, true );
+		window.removeEventListener( 'scroll', closeMoveMenu, true );
+		if ( moveMenu && moveMenu.parentNode ) moveMenu.parentNode.removeChild( moveMenu );
+		moveMenu = null;
+	}
+
+	function moveRowTo( rowId, colId ) {
+		var dest = findColumn( colId );
+		if ( ! dest ) return;
+		// At the end of the chosen group (commitRowDrop clamps the index).
+		commitRowDrop( { rowId: rowId, target: { colId: colId, depth: 1, index: dest.chips.length + 1 } } );
+		render();
+		var row = root.querySelector( '[data-row="chip:' + cssEsc( colId ) + ':' + ( dest.chips.length - 1 ) + '"]' );
+		if ( row ) {
+			row.classList.add( 'is-just-moved' );
+			window.setTimeout( function () { row.classList.remove( 'is-just-moved' ); }, 1600 );
+		}
+		toast( t( 'movedTo' ).replace( '%s', dest.label ), 'success' );
 	}
 
 	function renderSubRow( col, chip, ci, si, si2 ) {
@@ -536,6 +672,7 @@
 				'<span class="dy-dev-row__label">' + esc( si.label ) + '</span>' +
 				'<span class="dy-dev-row__actions">' +
 					toggle +
+					iconBtn( 'move-row', rowId, 'i-move', t( 'moveTo' ) ) +
 					iconBtn( 'hide-row', rowId, 'i-eye-off', t( 'hide' ) ) +
 				'</span>' +
 			'</div>';
@@ -620,6 +757,9 @@
 		var action = el.getAttribute( 'data-action' );
 		switch ( action ) {
 			case 'hide-row':       hideRow( el.getAttribute( 'data-id' ) ); break;
+			case 'move-row':       openMoveMenu( el, el.getAttribute( 'data-id' ) ); break;
+			case 'fold-chip':      foldChip( el.getAttribute( 'data-id' ) ); break;
+			case 'fold-all':       foldAll( '1' === el.getAttribute( 'data-fold' ) ); break;
 			case 'restore-chip':   restoreChip( parseInt( el.getAttribute( 'data-idx' ), 10 ) ); break;
 			case 'restore-sub':    restoreSub( parseInt( el.getAttribute( 'data-idx' ), 10 ) ); break;
 			case 'toggle-styling': toggleStyling( el.getAttribute( 'data-sig' ) ); break;
@@ -1242,13 +1382,25 @@
 					moved = moved || boardEl.scrollLeft !== before;
 				}
 			}
+			// Under the redesign the page scrolls inside #wpcontent, not the
+			// window: scroll whatever really scrolls, within its own edges
+			// (RAD 1.2.6, a long column could not be reached by dragging).
+			var sc = verticalScroller( boardEl || root );
+			var top = sc ? Math.max( 0, sc.getBoundingClientRect().top ) : 0;
+			var bottom = sc ? Math.min( window.innerHeight, sc.getBoundingClientRect().bottom ) : window.innerHeight;
 			var dy = 0;
-			if ( edgeLast.y < EDGE ) dy = -EDGE_SPEED * ( 1 - Math.max( 0, edgeLast.y ) / EDGE );
-			else if ( edgeLast.y > window.innerHeight - EDGE ) dy = EDGE_SPEED * ( 1 - Math.max( 0, window.innerHeight - edgeLast.y ) / EDGE );
+			if ( edgeLast.y < top + EDGE ) dy = -EDGE_SPEED * ( 1 - Math.max( 0, edgeLast.y - top ) / EDGE );
+			else if ( edgeLast.y > bottom - EDGE ) dy = EDGE_SPEED * ( 1 - Math.max( 0, bottom - edgeLast.y ) / EDGE );
 			if ( dy ) {
-				var y0 = window.scrollY;
-				window.scrollBy( 0, dy );
-				moved = moved || window.scrollY !== y0;
+				if ( sc ) {
+					var st0 = sc.scrollTop;
+					sc.scrollTop += dy;
+					moved = moved || sc.scrollTop !== st0;
+				} else {
+					var y0 = window.scrollY;
+					window.scrollBy( 0, dy );
+					moved = moved || window.scrollY !== y0;
+				}
 			}
 			if ( moved ) {
 				edgeLast.replay( { clientX: edgeLast.x, clientY: edgeLast.y, edgeReplay: true } );
@@ -1256,6 +1408,14 @@
 			}
 		};
 		edgeRaf = window.requestAnimationFrame( step );
+	}
+	// Nearest ancestor that scrolls vertically, or null for the window.
+	function verticalScroller( el ) {
+		for ( var n = el && el.parentElement; n && n !== document.body && n !== document.documentElement; n = n.parentElement ) {
+			var oy = window.getComputedStyle( n ).overflowY;
+			if ( ( 'auto' === oy || 'scroll' === oy || 'overlay' === oy ) && n.scrollHeight > n.clientHeight + 1 ) return n;
+		}
+		return null;
 	}
 	function stopEdgeScroll() {
 		if ( edgeRaf ) { window.cancelAnimationFrame( edgeRaf ); edgeRaf = null; }
@@ -1331,10 +1491,14 @@
 	function doSave() {
 		setBusy( true );
 		var sentOverrides = deriveOverrides();
-		Promise.all( [
-			restCall( '/admin/navigation/overrides', 'POST', { overrides: sentOverrides } ),
-			restCall( '/admin/screens/disabled', 'POST', { signatures: disabledList() } ),
-		] ).then( function () {
+		// One request after the other, never together: while a configuration
+		// is edited, both write into the same option (the configurations), each
+		// reading it, changing its part and writing it whole. Sent together,
+		// the second could store the menu back as it was before the first
+		// (RAD 1.2.6: "the item went back to System after saving").
+		restCall( '/admin/navigation/overrides', 'POST', { overrides: sentOverrides } ).then( function () {
+			return restCall( '/admin/screens/disabled', 'POST', { signatures: disabledList() } );
+		} ).then( function () {
 			// The LIVE RAIL (left sidebar) is rendered server-side at page load;
 			// an AJAX save does not update it. We therefore reload the page:
 			// the reload rebuilds the snapshot with $menu/$submenu present
@@ -1350,10 +1514,10 @@
 	function doReset() {
 		if ( ! window.confirm( t( 'confirmReset' ) ) ) return;
 		setBusy( true );
-		Promise.all( [
-			restCall( '/admin/navigation/overrides', 'DELETE' ),
-			restCall( '/admin/screens/disabled', 'DELETE' ),
-		] ).then( function () {
+		// One after the other, as in doSave().
+		restCall( '/admin/navigation/overrides', 'DELETE' ).then( function () {
+			return restCall( '/admin/screens/disabled', 'DELETE' );
+		} ).then( function () {
 			// Reset = back to defaults. We reload the page: the REST snapshot
 			// is empty ($menu absent), so a real admin page load cleanly reconstructs
 			// the default hierarchy.

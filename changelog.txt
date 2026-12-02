@@ -2,6 +2,13 @@
 
 == Changelog ==
 
+= 1.2.6 =
+* New: Reorganize gets "Move to…" on every entry and sub-page, to send it to another group without dragging; the board scrolls by itself while dragging near its edges.
+* New: Reorganize can fold an entry's pages, or all of them with "Collapse all", to see every group at once.
+* Fix: Reorganize, while editing a configuration, could put a moved entry back where it was after "Save".
+* Fix: in the redesigned classic editor, the permalink "Edit" button works again, for every content type; on new content the permalink shows as soon as WordPress creates it.
+* Fix: in the redesigned lists, columns from other plugins keep their own styling (the SEOPress score ring showed empty and made rows very tall).
+
 = 1.2.5 =
 * Change: with WooCommerce, the Commerce section opens on what a shop is run with: Orders first, then Products, Customers, Analytics, Marketing and Payments, and "WooCommerce" (home, reports, settings, status) last. Orders and Customers are entries of their own instead of sitting under "WooCommerce".
 * Fix: WooCommerce Analytics and Marketing light their own entry, no longer "WooCommerce".

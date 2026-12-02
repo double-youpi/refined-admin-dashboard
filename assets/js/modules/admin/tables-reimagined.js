@@ -575,6 +575,12 @@
         var v = (r.cells && r.cells[c.id]) || { text: '', html: '' };
         var cell = el('<div class="dy-trow__cell dy-trow__cell--' + escAttr(c.kind) + ' ' + metaLegacyClass(c.kind) + '" data-col="' + escAttr(c.id) + '"></div>');
         if (c.kind === 'generic' || c.kind === 'price' || c.kind === 'stock') {
+          // The native column class too: plugins size and color their cells
+          // through it. SEOPress draws its score as an SVG at width="100%",
+          // brought to 30px only by `.column-seopress_score …`: without the
+          // class the ring filled the cell and each row grew very tall, with
+          // no color (Chris Green, fb_20261120T110123_0957aa).
+          cell.classList.add(c.cls);
           // Native HTML kept (price markup, stock badge, plugin cells).
           var val = el('<span class="dy-cell-value"></span>');
           val.innerHTML = v.html;

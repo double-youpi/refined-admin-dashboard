@@ -269,6 +269,9 @@ body.dy-admin.dy-editor-reimagined {
     background:var(--dya-paper-2); color:var(--dya-ink); font:inherit; height:auto; min-height:0;
   }
   .dy-ed-slug-empty { color:var(--dya-ink-fade); padding-left:1px; }
+  // The placeholder only while WordPress has no permalink yet (new content).
+  .dy-ed-cmdbar__slug:not(.is-empty) .dy-ed-slug-empty,
+  .dy-ed-cmdbar__slug.is-empty #edit-slug-box { display:none; }
 
   // Status pill
   .dy-ed-pill {

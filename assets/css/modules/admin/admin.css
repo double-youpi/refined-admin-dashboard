@@ -6096,6 +6096,9 @@ body.dy-admin .dy-treimg .dy-trow__cell--generic img {
   max-height: 24px;
   width: auto;
 }
+body.dy-admin .dy-treimg .dy-trow__cell--generic svg {
+  max-height: 32px;
+}
 body.dy-admin .dy-treimg .dy-trow__cell[data-col^=rank_math] .rank-math-column-edit,
 body.dy-admin .dy-treimg .dy-trow__cell[data-col^=rank_math] .rank-math-column-value,
 body.dy-admin .dy-treimg .dy-trow__cell[data-col^=rank_math] label {
@@ -10826,6 +10829,10 @@ body.dy-admin.dy-editor-reimagined .dy-ed-cmdbar__slug input[type=text], body.dy
 body.dy-admin.dy-editor-reimagined .dy-ed-slug-empty {
   color: var(--dya-ink-fade);
   padding-left: 1px;
+}
+body.dy-admin.dy-editor-reimagined .dy-ed-cmdbar__slug:not(.is-empty) .dy-ed-slug-empty,
+body.dy-admin.dy-editor-reimagined .dy-ed-cmdbar__slug.is-empty #edit-slug-box {
+  display: none;
 }
 body.dy-admin.dy-editor-reimagined .dy-ed-pill {
   display: inline-flex;

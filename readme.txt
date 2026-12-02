@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu, dashboard, dark theme
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.2.5
+Stable tag: 1.2.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -189,6 +189,13 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.2.6 =
+* New: Reorganize gets "Move to…" on every entry and sub-page, to send it to another group without dragging; the board scrolls by itself while dragging near its edges.
+* New: Reorganize can fold an entry's pages, or all of them with "Collapse all", to see every group at once.
+* Fix: Reorganize, while editing a configuration, could put a moved entry back where it was after "Save".
+* Fix: in the redesigned classic editor, the permalink "Edit" button works again, for every content type; on new content the permalink shows as soon as WordPress creates it.
+* Fix: in the redesigned lists, columns from other plugins keep their own styling (the SEOPress score ring showed empty and made rows very tall).
+
 = 1.2.5 =
 * Change: with WooCommerce, the Commerce section opens on what a shop is run with: Orders first, then Products, Customers, Analytics, Marketing and Payments, and "WooCommerce" (home, reports, settings, status) last. Orders and Customers are entries of their own instead of sitting under "WooCommerce".
 * Fix: WooCommerce Analytics and Marketing light their own entry, no longer "WooCommerce".
@@ -205,16 +212,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 = 1.2.1 =
 * Fix: ACF and Secure Custom Fields: the Save button is back on the screens that edit a post type, a taxonomy or an options page. Only field groups kept it.
 
-= 1.2.0 =
-* New: "Edit" dashboard widget, the counterpart of Create: a short list of content to open in its editor, with a link to the full list. Show the latest changed entries of a type, its drafts to finish, or the content you choose (for example a client's Home and Contact pages). Each person only sees what they may edit, and content built with Bricks, Elementor, Divi, Beaver Builder, Brizy or Visual Composer opens in its builder.
-* New: the "Editor" and "Minimal" dashboard layouts carry the Edit widget. Minimal is now the pages to edit and a note, without Create.
-* New: "Default theme" (Settings, Brand): System, Dark or Light, for the accounts that have not picked a theme. System, the default, follows each person's computer and changes with it. Everyone can still switch from the top bar, and a one-time hint points to the switch.
-* Change: an account that never picked a theme now follows its computer's light or dark setting instead of always starting dark. Choose "Dark" as the default theme to keep the former behaviour.
-* Fix: in the redesigned post editor, a side column taller than the window scrolls on its own; its end no longer waits at the bottom of the page.
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.2.6 =
+Reorganize: "Move to…", folding, and moves that stay put after saving. Permalink editing fixed in the classic editor.
 
 = 1.2.5 =
 WooCommerce: Orders and Customers come first in the Commerce section.
@@ -230,6 +233,3 @@ WS Form: the form editor's header and Save button are visible again.
 
 = 1.2.1 =
 ACF: the Save button is back on post types, taxonomies and options pages.
-
-= 1.2.0 =
-New "Edit" dashboard widget, a default theme that can follow the system, and a scrolling editor side column.

@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-11-16T19:06:33+00:00\n"
+"POT-Creation-Date: 2026-12-02T04:49:09+00:00\n"
 "Language: es_ES\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -185,7 +185,7 @@ msgstr "o pega una imagen aquí (Ctrl/Cmd + V)"
 
 #: src/Admin/Feedback.php:379
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:375
-#: src/Modules/Admin/Settings.php:800
+#: src/Modules/Admin/Settings.php:806
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:165
 #: src/Modules/Toolkit/Features/LocalAvatars.php:374
 msgid "Remove"
@@ -220,7 +220,7 @@ msgstr "Visto con %s"
 
 #: src/Admin/Feedback.php:404
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:404
-#: src/Modules/Admin/Settings.php:369
+#: src/Modules/Admin/Settings.php:375
 #: src/Modules/Admin/Tables/TablesReimagined.php:491
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:74
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:32
@@ -460,7 +460,7 @@ msgstr "Próximamente"
 
 #: src/Admin/OverviewPage.php:573
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:392
-#: src/Modules/Admin/Settings.php:1221
+#: src/Modules/Admin/Settings.php:1227
 #: src/Modules/MediaLibrary/Settings.php:482
 #: src/Modules/MediaLibrary/Settings.php:509
 msgid "Saved"
@@ -474,7 +474,7 @@ msgstr "Recargar para aplicar"
 msgid "In preparation"
 msgstr "En preparación"
 
-#: src/Admin/OverviewPage.php:654 src/Modules/Admin/Settings.php:1192
+#: src/Admin/OverviewPage.php:654 src/Modules/Admin/Settings.php:1198
 #: src/Modules/Admin/Tables/TablesReimagined.php:480
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:24
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:158
@@ -571,7 +571,7 @@ msgid "Found a bug or got an idea to make it better? Let me know."
 msgstr "¿Has visto un fallo o tienes una idea para mejorarlo? Cuéntamelo."
 
 #: src/Core/ModuleCatalog.php:37 src/Modules/Admin/Admin.php:133
-#: src/Modules/Admin/Settings.php:612
+#: src/Modules/Admin/Settings.php:618
 msgid "Refined Admin Dashboard"
 msgstr "Refined Admin Dashboard"
 
@@ -603,7 +603,7 @@ msgstr "Admin"
 
 #: src/Modules/Admin/Admin.php:323
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:490
-#: src/Modules/Admin/Settings.php:719
+#: src/Modules/Admin/Settings.php:725
 msgid "Accent color"
 msgstr "Color de acento"
 
@@ -726,7 +726,7 @@ msgstr "Comunidad"
 msgid "Appearance"
 msgstr "Apariencia"
 
-#: src/Modules/Admin/ColumnModel.php:1054 src/Modules/Admin/Settings.php:843
+#: src/Modules/Admin/ColumnModel.php:1054 src/Modules/Admin/Settings.php:849
 msgid "System"
 msgstr "Sistema"
 
@@ -734,11 +734,11 @@ msgstr "Sistema"
 msgid "Developer"
 msgstr "Desarrollador"
 
-#: src/Modules/Admin/Configurations.php:144 src/Modules/Admin/Settings.php:1066
+#: src/Modules/Admin/Configurations.php:144 src/Modules/Admin/Settings.php:1072
 msgid "A configuration needs a name."
 msgstr "Una configuración necesita un nombre."
 
-#: src/Modules/Admin/Configurations.php:148 src/Modules/Admin/Settings.php:1067
+#: src/Modules/Admin/Configurations.php:148 src/Modules/Admin/Settings.php:1073
 msgid "Maximum number of configurations reached."
 msgstr "Se ha alcanzado el número máximo de configuraciones."
 
@@ -866,7 +866,7 @@ msgid "Export JSON"
 msgstr "Exportar JSON"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:387
-#: src/Modules/Admin/Settings.php:1005
+#: src/Modules/Admin/Settings.php:1011
 #: src/Modules/MediaLibrary/MediaLibrary.php:218
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:25
 msgid "Import"
@@ -923,7 +923,7 @@ msgid "New disposition"
 msgstr "Nueva disposición"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:403
-#: src/Modules/Admin/Settings.php:374 src/Modules/Admin/Settings.php:1132
+#: src/Modules/Admin/Settings.php:380 src/Modules/Admin/Settings.php:1138
 #: src/Modules/Admin/Tables/TablesReimagined.php:492
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:167
 msgid "Save"
@@ -992,7 +992,7 @@ msgid "More actions"
 msgstr "Más acciones"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:422
-#: src/Modules/Admin/Settings.php:764
+#: src/Modules/Admin/Settings.php:770
 #: src/Modules/Admin/Tables/TablesReimagined.php:473
 msgid "Apply"
 msgstr "Aplicar"
@@ -1002,12 +1002,12 @@ msgid "Update with current settings"
 msgstr "Actualizar con los ajustes actuales"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:424
-#: src/Modules/Admin/Settings.php:993
+#: src/Modules/Admin/Settings.php:999
 msgid "Export"
 msgstr "Exportar"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:425
-#: src/Modules/Admin/Settings.php:1144
+#: src/Modules/Admin/Settings.php:1150
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:78
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:169
 msgid "Delete"
@@ -1667,7 +1667,7 @@ msgstr ""
 "vacíos no se muestran."
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ContactWidget.php:51
-#: src/Modules/Admin/Settings.php:1092 src/Modules/Admin/Settings.php:1167
+#: src/Modules/Admin/Settings.php:1098 src/Modules/Admin/Settings.php:1173
 msgid "Name"
 msgstr "Nombre"
 
@@ -1741,7 +1741,7 @@ msgstr "Nuevo %s"
 #: src/Modules/Admin/Dashboard/Widgets/Data/CreateButtonWidget.php:151
 #: src/Modules/Admin/Dashboard/Widgets/Data/CreateHubWidget.php:32
 #: src/Modules/Admin/Dashboard/Widgets/Data/CreateHubWidget.php:137
-#: src/Modules/Admin/Settings.php:1174
+#: src/Modules/Admin/Settings.php:1180
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:77
 msgid "Create"
 msgstr "Crear"
@@ -1889,7 +1889,7 @@ msgid "%1$d / %2$d"
 msgstr "%1$d / %2$d"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ModulesWidget.php:102
-#: src/Modules/Admin/Settings.php:917
+#: src/Modules/Admin/Settings.php:923
 msgid "Off"
 msgstr "Inactivo"
 
@@ -2797,7 +2797,7 @@ msgstr "No tienes permisos para exportar estos ajustes."
 msgid "You are not allowed to import these settings."
 msgstr "No tienes permisos para importar estos ajustes."
 
-#: src/Modules/Admin/Profile.php:422 src/Modules/Admin/Settings.php:1068
+#: src/Modules/Admin/Profile.php:422 src/Modules/Admin/Settings.php:1074
 msgid ""
 "This is pinned in code (DOUBLEYOUPI_ADMIN_PROFILE): change it in the pinned "
 "profile, not here."
@@ -2809,21 +2809,21 @@ msgstr ""
 msgid "Accent color and logo"
 msgstr "Color de acento y logotipo"
 
-#: src/Modules/Admin/Profile.php:576 src/Modules/Admin/Settings.php:836
-#: src/Modules/Admin/Settings.php:840
+#: src/Modules/Admin/Profile.php:576 src/Modules/Admin/Settings.php:842
+#: src/Modules/Admin/Settings.php:846
 msgid "Default theme"
 msgstr "Tema predeterminado"
 
-#: src/Modules/Admin/Profile.php:577 src/Modules/Admin/Settings.php:941
+#: src/Modules/Admin/Profile.php:577 src/Modules/Admin/Settings.php:947
 msgid "Per-user customization"
 msgstr "Personalización por usuario"
 
-#: src/Modules/Admin/Profile.php:578 src/Modules/Admin/Settings.php:950
+#: src/Modules/Admin/Profile.php:578 src/Modules/Admin/Settings.php:956
 #: src/Modules/MediaLibrary/Settings.php:386
 msgid "Hide Feedback and review requests"
 msgstr "Ocultar el botón de opinión y las solicitudes de reseña"
 
-#: src/Modules/Admin/Profile.php:579 src/Modules/Admin/Settings.php:959
+#: src/Modules/Admin/Profile.php:579 src/Modules/Admin/Settings.php:965
 msgid "Plugin notices for administrators only"
 msgstr "Avisos de plugins solo para administradores"
 
@@ -2847,11 +2847,11 @@ msgstr "Conmutadores de la caja de herramientas"
 msgid "Shared dashboard dispositions and their roles"
 msgstr "Disposiciones compartidas del escritorio y sus perfiles"
 
-#: src/Modules/Admin/Profile.php:584 src/Modules/Admin/Settings.php:1072
+#: src/Modules/Admin/Profile.php:584 src/Modules/Admin/Settings.php:1078
 msgid "Configurations by role"
 msgstr "Configuraciones por rol"
 
-#: src/Modules/Admin/Rail.php:662 src/Modules/Admin/Settings.php:1123
+#: src/Modules/Admin/Rail.php:662 src/Modules/Admin/Settings.php:1129
 msgid "Dashboard"
 msgstr "Escritorio"
 
@@ -2888,7 +2888,7 @@ msgid "You are not allowed to do this."
 msgstr "No tienes permisos para hacer esto."
 
 #: src/Modules/Admin/Settings.php:96 src/Modules/Admin/Settings.php:258
-#: src/Modules/Admin/Settings.php:458
+#: src/Modules/Admin/Settings.php:464
 msgid "Invalid accent color (expected format: #rrggbb)."
 msgstr "Color de acento no válido (formato esperado: #rrggbb)."
 
@@ -2900,41 +2900,41 @@ msgstr "Elegir un logotipo"
 msgid "Use this image"
 msgstr "Usar esta imagen"
 
-#: src/Modules/Admin/Settings.php:256 src/Modules/Admin/Settings.php:795
+#: src/Modules/Admin/Settings.php:256 src/Modules/Admin/Settings.php:801
 msgid "Change image"
 msgstr "Cambiar imagen"
 
-#: src/Modules/Admin/Settings.php:257 src/Modules/Admin/Settings.php:796
+#: src/Modules/Admin/Settings.php:257 src/Modules/Admin/Settings.php:802
 #: src/Modules/Toolkit/Features/LocalAvatars.php:371
 msgid "Choose image"
 msgstr "Elegir imagen"
 
-#: src/Modules/Admin/Settings.php:259 src/Modules/Admin/Settings.php:486
+#: src/Modules/Admin/Settings.php:259 src/Modules/Admin/Settings.php:492
 msgid "Color too dark: even strong saturation cannot recover identity here."
 msgstr ""
 "Color demasiado oscuro: ni siquiera una saturación fuerte puede recuperar la "
 "identidad aquí."
 
-#: src/Modules/Admin/Settings.php:260 src/Modules/Admin/Settings.php:489
+#: src/Modules/Admin/Settings.php:260 src/Modules/Admin/Settings.php:495
 msgid "Color too light: even strong saturation cannot recover identity here."
 msgstr ""
 "Color demasiado claro: ni siquiera una saturación fuerte puede recuperar la "
 "identidad aquí."
 
-#: src/Modules/Admin/Settings.php:261 src/Modules/Admin/Settings.php:495
+#: src/Modules/Admin/Settings.php:261 src/Modules/Admin/Settings.php:501
 msgid "Gray too dark: without saturation, tinted surfaces will turn muddy."
 msgstr ""
 "Gris demasiado oscuro: sin saturación, las superficies tintadas se verán "
 "turbias."
 
-#: src/Modules/Admin/Settings.php:262 src/Modules/Admin/Settings.php:498
+#: src/Modules/Admin/Settings.php:262 src/Modules/Admin/Settings.php:504
 msgid ""
 "Gray too light: without saturation, the accent fades on white backgrounds."
 msgstr ""
 "Gris demasiado claro: sin saturación, el color de acento se desvanece sobre "
 "fondos blancos."
 
-#: src/Modules/Admin/Settings.php:263 src/Modules/Admin/Settings.php:377
+#: src/Modules/Admin/Settings.php:263 src/Modules/Admin/Settings.php:383
 msgid "Something went wrong. Please retry."
 msgstr "Algo salió mal. Inténtalo de nuevo."
 
@@ -2969,11 +2969,34 @@ msgstr "Arrastra elementos aquí."
 msgid "Hide"
 msgstr "Ocultar"
 
-#: src/Modules/Admin/Settings.php:350
+#: src/Modules/Admin/Settings.php:349
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:38
+msgid "Move to…"
+msgstr "Mover a…"
+
+#. translators: %s: name of a group of the rail (e.g. "Content").
+#: src/Modules/Admin/Settings.php:351
+#, php-format
+msgid "Moved to %s. Save to keep it."
+msgstr "Movido a %s. Guarda para conservarlo."
+
+#: src/Modules/Admin/Settings.php:352
+msgid "Show or hide its pages"
+msgstr "Mostrar u ocultar sus páginas"
+
+#: src/Modules/Admin/Settings.php:353
+msgid "Collapse all"
+msgstr "Contraer todo"
+
+#: src/Modules/Admin/Settings.php:354
+msgid "Expand all"
+msgstr "Expandir todo"
+
+#: src/Modules/Admin/Settings.php:356
 msgid "Plugin pages"
 msgstr "Páginas de plugins"
 
-#: src/Modules/Admin/Settings.php:351
+#: src/Modules/Admin/Settings.php:357
 msgid ""
 "Pages of plugins Double Youpï does not recognize yet. Assign each one to a "
 "group in one click. Plugins it recognizes are already in a group: drag them "
@@ -2983,11 +3006,11 @@ msgstr ""
 "un grupo con un clic. Los plugins que reconoce ya están en un grupo: "
 "arrástralos en el tablero."
 
-#: src/Modules/Admin/Settings.php:352
+#: src/Modules/Admin/Settings.php:358
 msgid "Bottom of the rail"
 msgstr "Parte inferior de la navegación"
 
-#: src/Modules/Admin/Settings.php:353
+#: src/Modules/Admin/Settings.php:359
 msgid ""
 "Groups after this line sit at the bottom of the rail. Drag it, or use the "
 "arrow keys."
@@ -2995,100 +3018,100 @@ msgstr ""
 "Los grupos después de esta línea van en la parte inferior de la navegación. "
 "Arrástrala o usa las flechas del teclado."
 
-#: src/Modules/Admin/Settings.php:354
+#: src/Modules/Admin/Settings.php:360
 msgid "No unsorted plugin pages."
 msgstr "No hay páginas de plugins sin ordenar."
 
-#: src/Modules/Admin/Settings.php:355
+#: src/Modules/Admin/Settings.php:361
 msgid "Assign"
 msgstr "Asignar"
 
-#: src/Modules/Admin/Settings.php:356
+#: src/Modules/Admin/Settings.php:362
 msgid "Hidden"
 msgstr "Ocultos"
 
-#: src/Modules/Admin/Settings.php:357
+#: src/Modules/Admin/Settings.php:363
 msgid "Nothing hidden."
 msgstr "Nada oculto."
 
-#: src/Modules/Admin/Settings.php:358
+#: src/Modules/Admin/Settings.php:364
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:260
 msgid "Restore"
 msgstr "Restaurar"
 
-#: src/Modules/Admin/Settings.php:360
+#: src/Modules/Admin/Settings.php:366
 msgid "Double Youpï styling is ON for this page"
 msgstr "El estilo de Double Youpï está ACTIVADO en esta página"
 
-#: src/Modules/Admin/Settings.php:361
+#: src/Modules/Admin/Settings.php:367
 msgid "Double Youpï styling is OFF for this page"
 msgstr "El estilo de Double Youpï está DESACTIVADO en esta página"
 
-#: src/Modules/Admin/Settings.php:363 src/Modules/Admin/Settings.php:365
+#: src/Modules/Admin/Settings.php:369 src/Modules/Admin/Settings.php:371
 msgid "New item"
 msgstr "Nuevo elemento"
 
-#: src/Modules/Admin/Settings.php:364
+#: src/Modules/Admin/Settings.php:370
 msgid "Name of the new item:"
 msgstr "Nombre del nuevo elemento:"
 
-#: src/Modules/Admin/Settings.php:366
+#: src/Modules/Admin/Settings.php:372
 msgid "New name:"
 msgstr "Nuevo nombre:"
 
-#: src/Modules/Admin/Settings.php:367
+#: src/Modules/Admin/Settings.php:373
 msgid "Delete this item? Its pages return to their original group."
 msgstr "¿Borrar este elemento? Sus páginas vuelven a su grupo original."
 
-#: src/Modules/Admin/Settings.php:368
+#: src/Modules/Admin/Settings.php:374
 msgid "Choose an icon"
 msgstr "Elegir un icono"
 
-#: src/Modules/Admin/Settings.php:371
+#: src/Modules/Admin/Settings.php:377
 msgid "Unsaved changes"
 msgstr "Cambios sin guardar"
 
-#: src/Modules/Admin/Settings.php:372
+#: src/Modules/Admin/Settings.php:378
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:79
 msgid "Discard"
 msgstr "Descartar"
 
-#: src/Modules/Admin/Settings.php:373
+#: src/Modules/Admin/Settings.php:379
 msgid "Reset to defaults"
 msgstr "Restablecer valores predeterminados"
 
-#: src/Modules/Admin/Settings.php:375
+#: src/Modules/Admin/Settings.php:381
 msgid "Navigation saved."
 msgstr "Navegación guardada."
 
-#: src/Modules/Admin/Settings.php:376
+#: src/Modules/Admin/Settings.php:382
 msgid "Reset to defaults."
 msgstr "Valores predeterminados restablecidos."
 
-#: src/Modules/Admin/Settings.php:378
+#: src/Modules/Admin/Settings.php:384
 msgid "This will restore the default navigation. Continue?"
 msgstr "Esto restaurará la navegación predeterminada. ¿Continuar?"
 
-#: src/Modules/Admin/Settings.php:616
+#: src/Modules/Admin/Settings.php:622
 msgid "General"
 msgstr "General"
 
-#: src/Modules/Admin/Settings.php:621
+#: src/Modules/Admin/Settings.php:627
 msgid "Reorganize"
 msgstr "Reorganizar"
 
-#: src/Modules/Admin/Settings.php:668
+#: src/Modules/Admin/Settings.php:674
 msgid ""
 "Customize the look of your WordPress admin. Everything else is automatic."
 msgstr ""
 "Personaliza la apariencia de tu administración de WordPress. Todo lo demás "
 "es automático."
 
-#: src/Modules/Admin/Settings.php:674
+#: src/Modules/Admin/Settings.php:680
 msgid "Some settings are pinned in code."
 msgstr "Algunos ajustes están fijados en el código."
 
-#: src/Modules/Admin/Settings.php:675
+#: src/Modules/Admin/Settings.php:681
 msgid ""
 "A profile is set through DOUBLEYOUPI_ADMIN_PROFILE (or the "
 "doubleyoupi_filter_admin_profile filter): the fields it covers are locked "
@@ -3098,57 +3121,57 @@ msgstr ""
 "doubleyoupi_filter_admin_profile): los campos que cubre están bloqueados "
 "abajo y no pueden cambiarse desde esta página."
 
-#: src/Modules/Admin/Settings.php:713
+#: src/Modules/Admin/Settings.php:719
 msgid "Brand"
 msgstr "Marca"
 
-#: src/Modules/Admin/Settings.php:720
+#: src/Modules/Admin/Settings.php:726
 msgid "Primary buttons, links and active states."
 msgstr "Botones principales, enlaces y estados activos."
 
-#: src/Modules/Admin/Settings.php:723
+#: src/Modules/Admin/Settings.php:729
 msgid "Recommended colors"
 msgstr "Colores recomendados"
 
-#: src/Modules/Admin/Settings.php:739
+#: src/Modules/Admin/Settings.php:745
 msgid "Custom color"
 msgstr "Color personalizado"
 
-#: src/Modules/Admin/Settings.php:755
+#: src/Modules/Admin/Settings.php:761
 msgid "This color is not accepted"
 msgstr "Este color no se acepta"
 
-#: src/Modules/Admin/Settings.php:757
+#: src/Modules/Admin/Settings.php:763
 msgid "Apply recommended color"
 msgstr "Aplicar el color recomendado"
 
-#: src/Modules/Admin/Settings.php:760
+#: src/Modules/Admin/Settings.php:766
 msgid "Closest recommended color"
 msgstr "Color recomendado más cercano"
 
-#: src/Modules/Admin/Settings.php:779
+#: src/Modules/Admin/Settings.php:785
 msgid "Logo"
 msgstr "Logotipo"
 
-#: src/Modules/Admin/Settings.php:780
+#: src/Modules/Admin/Settings.php:786
 msgid "Above the rail and on the login screen."
 msgstr "Encima del raíl y en la pantalla de acceso."
 
-#: src/Modules/Admin/Settings.php:803
+#: src/Modules/Admin/Settings.php:809
 msgid "Without an image, the Double Youpï logo."
 msgstr "Sin imagen, el logotipo de Double Youpï."
 
-#: src/Modules/Admin/Settings.php:825
+#: src/Modules/Admin/Settings.php:831
 msgid "Accent on every menu line"
 msgstr "Acento en todas las líneas del menú"
 
-#: src/Modules/Admin/Settings.php:826
+#: src/Modules/Admin/Settings.php:832
 msgid ""
 "The seven sections of the rail take the accent instead of their own color."
 msgstr ""
 "Las siete secciones del raíl toman el acento en lugar de su propio color."
 
-#: src/Modules/Admin/Settings.php:837
+#: src/Modules/Admin/Settings.php:843
 msgid ""
 "For the accounts that have not chosen yet. System follows each person’s "
 "computer, and changes with it. Everyone can still switch from the top bar."
@@ -3157,48 +3180,48 @@ msgstr ""
 "persona y cambia con él. Todos pueden seguir cambiando desde la barra "
 "superior."
 
-#: src/Modules/Admin/Settings.php:844
+#: src/Modules/Admin/Settings.php:850
 msgid "Dark"
 msgstr "Oscuro"
 
-#: src/Modules/Admin/Settings.php:845
+#: src/Modules/Admin/Settings.php:851
 msgid "Light"
 msgstr "Claro"
 
-#: src/Modules/Admin/Settings.php:861 src/Modules/Admin/Settings.php:1116
+#: src/Modules/Admin/Settings.php:867 src/Modules/Admin/Settings.php:1122
 msgid "Navigation"
 msgstr "Navegación"
 
-#: src/Modules/Admin/Settings.php:866 src/Modules/Admin/Settings.php:869
+#: src/Modules/Admin/Settings.php:872 src/Modules/Admin/Settings.php:875
 #: src/Modules/Admin/Welcome.php:156
 msgid "Navigation tree"
 msgstr "Árbol de navegación"
 
-#: src/Modules/Admin/Settings.php:879 src/Modules/Admin/Settings.php:1118
+#: src/Modules/Admin/Settings.php:885 src/Modules/Admin/Settings.php:1124
 msgid "Reimagined"
 msgstr "Reimaginado"
 
-#: src/Modules/Admin/Settings.php:879
+#: src/Modules/Admin/Settings.php:885
 msgid "Recommended"
 msgstr "Recomendado"
 
-#: src/Modules/Admin/Settings.php:880
+#: src/Modules/Admin/Settings.php:886
 msgid "Seven sections, content first."
 msgstr "Siete secciones, el contenido primero."
 
-#: src/Modules/Admin/Settings.php:887 src/Modules/Admin/Settings.php:1119
+#: src/Modules/Admin/Settings.php:893 src/Modules/Admin/Settings.php:1125
 msgid "Native WordPress"
 msgstr "WordPress nativo"
 
-#: src/Modules/Admin/Settings.php:888
+#: src/Modules/Admin/Settings.php:894
 msgid "The menu in WordPress order, for a team used to it."
 msgstr "El menú en el orden de WordPress, para un equipo acostumbrado a él."
 
-#: src/Modules/Admin/Settings.php:895
+#: src/Modules/Admin/Settings.php:901
 msgid "Reorganize the tree"
 msgstr "Reorganizar el árbol"
 
-#: src/Modules/Admin/Settings.php:898
+#: src/Modules/Admin/Settings.php:904
 msgid ""
 "The Reorganize tab is hidden in native mode. Your layout is kept for when "
 "you switch back."
@@ -3206,11 +3229,11 @@ msgstr ""
 "La pestaña Reorganizar se oculta en modo nativo. Tu disposición se conserva "
 "para cuando vuelvas."
 
-#: src/Modules/Admin/Settings.php:908 src/Modules/Admin/Settings.php:912
+#: src/Modules/Admin/Settings.php:914 src/Modules/Admin/Settings.php:918
 msgid "Section pages on hover"
 msgstr "Páginas de la sección al pasar el cursor"
 
-#: src/Modules/Admin/Settings.php:909
+#: src/Modules/Admin/Settings.php:915
 msgid ""
 "Hover a section of the rail to open its pages next to it. Keyboard: the "
 "right arrow opens, Escape closes."
@@ -3218,19 +3241,19 @@ msgstr ""
 "Pasa el cursor por una sección del raíl para abrir sus páginas al lado. "
 "Teclado: la flecha derecha abre, Escape cierra."
 
-#: src/Modules/Admin/Settings.php:915
+#: src/Modules/Admin/Settings.php:921
 msgid "One level"
 msgstr "Un nivel"
 
-#: src/Modules/Admin/Settings.php:916
+#: src/Modules/Admin/Settings.php:922
 msgid "Two levels"
 msgstr "Dos niveles"
 
-#: src/Modules/Admin/Settings.php:933 src/Modules/MediaLibrary/Settings.php:379
+#: src/Modules/Admin/Settings.php:939 src/Modules/MediaLibrary/Settings.php:379
 msgid "Team"
 msgstr "Equipo"
 
-#: src/Modules/Admin/Settings.php:942
+#: src/Modules/Admin/Settings.php:948
 msgid ""
 "Each person can turn the Double Youpï interface off for their own account, "
 "from their profile. Your settings stay the default."
@@ -3238,14 +3261,14 @@ msgstr ""
 "Cada persona puede desactivar la interfaz de Double Youpï para su propia "
 "cuenta, desde su perfil. Tus ajustes siguen siendo los predeterminados."
 
-#: src/Modules/Admin/Settings.php:951 src/Modules/MediaLibrary/Settings.php:387
+#: src/Modules/Admin/Settings.php:957 src/Modules/MediaLibrary/Settings.php:387
 msgid ""
 "No Feedback button, review link or review request, for anyone on this site."
 msgstr ""
 "Sin botón de opinión, enlace ni solicitud de reseña, para nadie en este "
 "sitio."
 
-#: src/Modules/Admin/Settings.php:960
+#: src/Modules/Admin/Settings.php:966
 msgid ""
 "Other accounts no longer see plugins' promotions, licence reminders or "
 "review requests. They still see errors and the result of what they do."
@@ -3254,18 +3277,18 @@ msgstr ""
 "recordatorios de licencia ni las solicitudes de reseña. Siguen viendo los "
 "errores y el resultado de lo que hacen."
 
-#: src/Modules/Admin/Settings.php:969 src/Modules/MediaLibrary/Settings.php:399
+#: src/Modules/Admin/Settings.php:975 src/Modules/MediaLibrary/Settings.php:399
 msgid ""
 "Unlocked in wp-config.php: every administrator can change these settings."
 msgstr ""
 "Desbloqueado en wp-config.php: cualquier administrador puede cambiar estos "
 "ajustes."
 
-#: src/Modules/Admin/Settings.php:971 src/Modules/MediaLibrary/Settings.php:395
+#: src/Modules/Admin/Settings.php:977 src/Modules/MediaLibrary/Settings.php:395
 msgid "Keep Double Youpï settings to myself"
 msgstr "Reservar los ajustes de Double Youpï para mí"
 
-#: src/Modules/Admin/Settings.php:972
+#: src/Modules/Admin/Settings.php:978
 msgid ""
 "Other administrators keep the redesigned admin, without these settings, "
 "Feedback or review requests. Locked out? Add "
@@ -3275,25 +3298,25 @@ msgstr ""
 "ajustes, ni el botón de opinión ni las solicitudes de reseña. ¿Sin acceso? "
 "Añade define( 'DOUBLEYOUPI_UNLOCK_SETTINGS', true ); a wp-config.php."
 
-#: src/Modules/Admin/Settings.php:981 src/Modules/MediaLibrary/Settings.php:408
+#: src/Modules/Admin/Settings.php:987 src/Modules/MediaLibrary/Settings.php:408
 msgid "Save changes"
 msgstr "Guardar cambios"
 
-#: src/Modules/Admin/Settings.php:987 src/Modules/Admin/Welcome.php:163
+#: src/Modules/Admin/Settings.php:993 src/Modules/Admin/Welcome.php:163
 msgid "Settings profile"
 msgstr "Perfil de ajustes"
 
-#: src/Modules/Admin/Settings.php:994
+#: src/Modules/Admin/Settings.php:1000
 msgid "This site’s configuration as one JSON file, to import on the next one."
 msgstr ""
 "La configuración de este sitio en un archivo JSON, para importarla en el "
 "siguiente."
 
-#: src/Modules/Admin/Settings.php:998
+#: src/Modules/Admin/Settings.php:1004
 msgid "Download the profile"
 msgstr "Descargar el perfil"
 
-#: src/Modules/Admin/Settings.php:1006
+#: src/Modules/Admin/Settings.php:1012
 msgid ""
 "Same checks as this form. The logo keeps its address; the image is not "
 "copied."
@@ -3301,31 +3324,31 @@ msgstr ""
 "Las mismas comprobaciones que este formulario. El logotipo conserva su "
 "dirección; la imagen no se copia."
 
-#: src/Modules/Admin/Settings.php:1011 src/Modules/Admin/Settings.php:1012
+#: src/Modules/Admin/Settings.php:1017 src/Modules/Admin/Settings.php:1018
 msgid "Import the profile"
 msgstr "Importar el perfil"
 
-#: src/Modules/Admin/Settings.php:1019
+#: src/Modules/Admin/Settings.php:1025
 msgid "The profile carries"
 msgstr "El perfil incluye"
 
-#: src/Modules/Admin/Settings.php:1027
+#: src/Modules/Admin/Settings.php:1033
 msgid "Stays with each site"
 msgstr "Se queda en cada sitio"
 
-#: src/Modules/Admin/Settings.php:1029
+#: src/Modules/Admin/Settings.php:1035
 msgid "Personal choices: theme, rail width"
 msgstr "Elecciones personales: tema, ancho del raíl"
 
-#: src/Modules/Admin/Settings.php:1030
+#: src/Modules/Admin/Settings.php:1036
 msgid "Dashboards people customized for themselves"
 msgstr "Escritorios que cada persona personalizó"
 
-#: src/Modules/Admin/Settings.php:1037
+#: src/Modules/Admin/Settings.php:1043
 msgid "Pin the profile in code, on every site"
 msgstr "Fijar el perfil en el código, en cada sitio"
 
-#: src/Modules/Admin/Settings.php:1039
+#: src/Modules/Admin/Settings.php:1045
 msgid ""
 "Add to wp-config.php. Everything the file carries locks on this page, the "
 "configurations by role and the shared dashboard included; the configurations "
@@ -3335,19 +3358,19 @@ msgstr ""
 "página, incluidas las configuraciones por rol y el escritorio compartido; "
 "las configuraciones siguen dando forma a sus roles sobre el menú fijado."
 
-#: src/Modules/Admin/Settings.php:1063
+#: src/Modules/Admin/Settings.php:1069
 msgid "Configuration created."
 msgstr "Configuración creada."
 
-#: src/Modules/Admin/Settings.php:1064
+#: src/Modules/Admin/Settings.php:1070
 msgid "Configuration saved."
 msgstr "Configuración guardada."
 
-#: src/Modules/Admin/Settings.php:1065
+#: src/Modules/Admin/Settings.php:1071
 msgid "Configuration deleted."
 msgstr "Configuración eliminada."
 
-#: src/Modules/Admin/Settings.php:1079
+#: src/Modules/Admin/Settings.php:1085
 msgid ""
 "A configuration sets the menu, the screens left in native styling, the "
 "navigation and the dashboard for one or more roles. The brand and the "
@@ -3362,35 +3385,35 @@ msgstr ""
 "menú no retira ningún permiso: los roles de WordPress siguen decidiendo lo "
 "que cada persona puede abrir."
 
-#: src/Modules/Admin/Settings.php:1096
+#: src/Modules/Admin/Settings.php:1102
 msgid "Roles"
 msgstr "Roles"
 
 #. translators: %s: name of the configuration that role has now.
-#: src/Modules/Admin/Settings.php:1107
+#: src/Modules/Admin/Settings.php:1113
 #, php-format
 msgid "(now: %s)"
 msgstr "(ahora: %s)"
 
-#: src/Modules/Admin/Settings.php:1125
+#: src/Modules/Admin/Settings.php:1131
 msgid "Keep the roles’ current dashboard"
 msgstr "Mantener el escritorio actual de los roles"
 
-#: src/Modules/Admin/Settings.php:1134
+#: src/Modules/Admin/Settings.php:1140
 msgid "Edit its menu"
 msgstr "Editar su menú"
 
 #. translators: %s: role name.
-#: src/Modules/Admin/Settings.php:1140
+#: src/Modules/Admin/Settings.php:1146
 #, php-format
 msgid "View as %s"
 msgstr "Ver como %s"
 
-#: src/Modules/Admin/Settings.php:1161
+#: src/Modules/Admin/Settings.php:1167
 msgid "New configuration"
 msgstr "Nueva configuración"
 
-#: src/Modules/Admin/Settings.php:1162
+#: src/Modules/Admin/Settings.php:1168
 msgid ""
 "Starts from the site’s current setup, or from a configuration you choose. "
 "Then give it roles and edit its menu."
@@ -3398,23 +3421,23 @@ msgstr ""
 "Parte de la configuración actual del sitio o de la configuración que elijas. "
 "Después asígnale roles y edita su menú."
 
-#: src/Modules/Admin/Settings.php:1167
+#: src/Modules/Admin/Settings.php:1173
 msgid "Name, e.g. Client editor"
 msgstr "Nombre, p. ej. Cliente editor"
 
-#: src/Modules/Admin/Settings.php:1168
+#: src/Modules/Admin/Settings.php:1174
 msgid "Start from"
 msgstr "Partir de"
 
-#: src/Modules/Admin/Settings.php:1169
+#: src/Modules/Admin/Settings.php:1175
 msgid "The site’s current setup"
 msgstr "La configuración actual del sitio"
 
-#: src/Modules/Admin/Settings.php:1181
+#: src/Modules/Admin/Settings.php:1187
 msgid "View as…"
 msgstr "Ver como…"
 
-#: src/Modules/Admin/Settings.php:1182
+#: src/Modules/Admin/Settings.php:1188
 msgid ""
 "See the admin as a role sees it: menu, screens, dashboard and notices. Your "
 "own rights do not change, and a banner lets you leave."
@@ -3422,35 +3445,35 @@ msgstr ""
 "Mira la administración como la ve un rol: menú, pantallas, escritorio y "
 "avisos. Tus propios permisos no cambian, y un aviso te permite salir."
 
-#: src/Modules/Admin/Settings.php:1187
+#: src/Modules/Admin/Settings.php:1193
 msgid "Role"
 msgstr "Rol"
 
-#: src/Modules/Admin/Settings.php:1209
+#: src/Modules/Admin/Settings.php:1215
 msgid "Pinned in code"
 msgstr "Fijado en el código"
 
 #. translators: %d = number of settings applied
-#: src/Modules/Admin/Settings.php:1288
+#: src/Modules/Admin/Settings.php:1294
 #, php-format
 msgid "Profile imported: %d setting applied."
 msgid_plural "Profile imported: %d settings applied."
 msgstr[0] "Perfil importado: %d ajuste aplicado."
 msgstr[1] "Perfil importado: %d ajustes aplicados."
 
-#: src/Modules/Admin/Settings.php:1289
+#: src/Modules/Admin/Settings.php:1295
 msgid "No file received."
 msgstr "No se ha recibido ningún archivo."
 
-#: src/Modules/Admin/Settings.php:1290
+#: src/Modules/Admin/Settings.php:1296
 msgid "This file is too large to be a profile."
 msgstr "Este archivo es demasiado grande para ser un perfil."
 
-#: src/Modules/Admin/Settings.php:1291
+#: src/Modules/Admin/Settings.php:1297
 msgid "This file is not a Double Youpï admin profile."
 msgstr "Este archivo no es un perfil de administración de Double Youpï."
 
-#: src/Modules/Admin/Settings.php:1292
+#: src/Modules/Admin/Settings.php:1298
 msgid "This profile was written by a newer version. Update the plugin first."
 msgstr ""
 "Este perfil fue escrito por una versión más reciente. Actualiza primero el "
@@ -3814,10 +3837,6 @@ msgstr "Nueva carpeta"
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:37
 msgid "New subfolder"
 msgstr "Nueva subcarpeta"
-
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:38
-msgid "Move to…"
-msgstr "Mover a…"
 
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:39
 msgid "Top level"

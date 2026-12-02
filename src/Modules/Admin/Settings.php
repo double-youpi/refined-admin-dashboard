@@ -346,6 +346,12 @@ class Settings extends AbstractModule {
 			'deleteGroup'        => __( 'Delete group', 'doubleyoupi-refined-admin-dashboard' ),
 			'emptyColumn'        => __( 'Drag items here.', 'doubleyoupi-refined-admin-dashboard' ),
 			'hide'               => __( 'Hide', 'doubleyoupi-refined-admin-dashboard' ),
+			'moveTo'             => __( 'Move to…', 'doubleyoupi-refined-admin-dashboard' ),
+			/* translators: %s: name of a group of the rail (e.g. "Content"). */
+			'movedTo'            => __( 'Moved to %s. Save to keep it.', 'doubleyoupi-refined-admin-dashboard' ),
+			'foldPages'          => __( 'Show or hide its pages', 'doubleyoupi-refined-admin-dashboard' ),
+			'collapseAll'        => __( 'Collapse all', 'doubleyoupi-refined-admin-dashboard' ),
+			'expandAll'          => __( 'Expand all', 'doubleyoupi-refined-admin-dashboard' ),
 			// Drawers.
 			'detected'           => __( 'Plugin pages', 'doubleyoupi-refined-admin-dashboard' ),
 			'detectedHelp'       => __( 'Pages of plugins Double Youpï does not recognize yet. Assign each one to a group in one click. Plugins it recognizes are already in a group: drag them on the board.', 'doubleyoupi-refined-admin-dashboard' ),

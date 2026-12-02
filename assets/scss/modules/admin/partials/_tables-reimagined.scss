@@ -374,6 +374,9 @@ body.dy-admin .dy-treimg {
   // Cellule générique venue d'une extension : les images éventuelles restent
   // à la hauteur de la ligne.
   .dy-trow__cell--generic img { max-height: 24px; width: auto; }
+  // A plugin's drawing never makes the row taller than a line or two
+  // (SEOPress' score ring is width="100%" when its own rule misses it).
+  .dy-trow__cell--generic svg { max-height: 32px; }
   // Rank Math cache son édition en place (« Save », « Cancel », champ, libellés)
   // par `.wp-list-table td …` : recopiée hors du tableau, elle apparaissait
   // dans la colonne « SEO Details » (passe de compatibilité du 19/10).

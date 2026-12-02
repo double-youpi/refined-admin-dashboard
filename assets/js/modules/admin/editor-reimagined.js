@@ -122,6 +122,24 @@
     return { cls: cls, label: label };
   }
 
+  // WordPress listens for the permalink "Edit" button on #titlediv (jQuery
+  // delegated handler, post.js). Once #edit-slug-box is moved to the bar, the
+  // click never reaches it and "Edit" does nothing. We relay it through a
+  // hidden stand-in left inside #titlediv, so WordPress' own editPermalink()
+  // runs (it finds everything by id, wherever the box now sits).
+  function relayPermalinkEdit(wrap) {
+    var titlediv = document.getElementById('titlediv');
+    if (!titlediv || !window.jQuery) return;
+    var relay = el('<button type="button" class="edit-slug" hidden tabindex="-1" aria-hidden="true"></button>');
+    titlediv.appendChild(relay);
+    wrap.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('.edit-slug') : null;
+      if (!btn || btn === relay || !wrap.contains(btn)) return;
+      e.preventDefault();
+      window.jQuery(relay).trigger('click');
+    });
+  }
+
   function buildCmdbar() {
     var bar = el('<div class="dy-ed-cmdbar" role="region" aria-label="' + esc(L.settings || 'Actions') + '"></div>');
     var titlewrap = el('<div class="dy-ed-cmdbar__titlewrap"></div>');
@@ -136,8 +154,18 @@
     // (2) Native #edit-slug-box → relocated (present as soon as a slug exists).
     var slug = document.getElementById('edit-slug-box');
     var slugWrap = el('<div class="dy-ed-cmdbar__slug">' + svg(ICON.link, 'dy-ed-slugi') + '</div>');
-    if (slug && slug.textContent.trim()) { slugWrap.appendChild(slug); }
-    else { slugWrap.appendChild(el('<span class="dy-ed-slug-empty">' + esc(L.permalink || 'Permalink') + '</span>')); }
+    var slugEmpty = el('<span class="dy-ed-slug-empty">' + esc(L.permalink || 'Permalink') + '</span>');
+    slugWrap.appendChild(slugEmpty);
+    if (slug) {
+      // Always relocated, even empty: on new content WordPress fills it once
+      // the title is typed, and it must then show up here, not in the hidden
+      // #titlediv. The placeholder stands in while it is empty.
+      slugWrap.appendChild(slug);
+      var syncSlug = function () { slugWrap.classList.toggle('is-empty', !slug.textContent.trim()); };
+      syncSlug();
+      if (window.MutationObserver) new MutationObserver(syncSlug).observe(slug, { childList: true, subtree: true, characterData: true });
+      relayPermalinkEdit(slugWrap);
+    }
     titlewrap.appendChild(slugWrap);
     bar.appendChild(titlewrap);
 
