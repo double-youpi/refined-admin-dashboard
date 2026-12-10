@@ -1752,6 +1752,22 @@ body.dy-admin .dy-rail-brand:active .dy-rail-logo {
   transform: scale(1.02);
 }
 
+body.dy-admin .dy-rail-brand--custom .dy-rail-logo {
+  width: max(var(--dya-rail-logo-size), 100% - (var(--dya-rail-icon-tile) - var(--dya-rail-logo-size)));
+  height: calc(var(--dya-rail-logo-size) * (1 + 0.5 * clamp(0, (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) / (var(--dya-rail-label-fade-end) - var(--dya-rail-label-fade-start)), 1)));
+  justify-content: flex-start;
+  border-radius: 0;
+}
+
+body.dy-admin .dy-rail-brand--custom .dy-rail-logo img {
+  object-position: left center;
+}
+
+body.dy-admin .dy-rail-brand--custom:hover .dy-rail-logo,
+body.dy-admin .dy-rail-brand--custom:active .dy-rail-logo {
+  transform: none;
+}
+
 body.dy-admin .dy-rail-brand-name {
   font-family: var(--dya-font-display);
   font-size: 17px;
@@ -7487,6 +7503,10 @@ body.dy-admin .dy-trow--order {
   align-items: center;
 }
 
+body.dy-admin .dy-trow--order > [hidden] {
+  display: none !important;
+}
+
 body.dy-admin .dy-trow__order-main {
   display: flex;
   flex-direction: column;
@@ -7620,24 +7640,6 @@ body.dy-admin .dy-torder-status--failed .dy-torder-status__dot {
   background: #ff5c5c;
 }
 
-@media (max-width: 1280px) {
-  body.dy-admin .dy-treimg--orders .dy-treimg__list {
-    --dya-grid: 26px minmax(0,1.2fr) minmax(120px,0.85fr) minmax(0,0.75fr) minmax(0,1fr) minmax(0,0.7fr);
-  }
-  body.dy-admin .dy-treimg--orders .dy-treimg__head .dy-treimg__col:nth-child(6),
-  body.dy-admin .dy-trow--order .dy-trow__order-origin {
-    display: none;
-  }
-}
-@media (max-width: 1024px) {
-  body.dy-admin .dy-treimg--orders .dy-treimg__list {
-    --dya-grid: 26px minmax(0,1.3fr) minmax(120px,0.85fr) minmax(0,0.8fr) minmax(0,0.8fr);
-  }
-  body.dy-admin .dy-treimg--orders .dy-treimg__head .dy-treimg__col:nth-child(5),
-  body.dy-admin .dy-trow--order .dy-trow__order-fact {
-    display: none;
-  }
-}
 @media (max-width: 767px) {
   body.dy-admin .dy-treimg--orders .dy-trow--order {
     grid-template-columns: minmax(0, 1fr) auto !important;
@@ -7665,7 +7667,8 @@ body.dy-admin .dy-torder-status--failed .dy-torder-status__dot {
     justify-self: end;
   }
   body.dy-admin .dy-trow--order .dy-trow__order-fact,
-  body.dy-admin .dy-trow--order .dy-trow__order-origin {
+  body.dy-admin .dy-trow--order .dy-trow__order-origin,
+  body.dy-admin .dy-trow--order .dy-trow__order-x {
     display: none;
   }
   body.dy-admin .dy-trow--order .dy-trow__order-cust {

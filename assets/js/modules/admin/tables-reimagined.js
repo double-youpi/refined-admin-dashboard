@@ -90,6 +90,63 @@
     });
     return out;
   })();
+  // Orders (HPOS list and orders kept in posts): the five columns the view
+  // draws itself, in its own order, then every other column the native table
+  // declares (Ship to, and those added by other plugins), shown with the
+  // native cell content and their `column-<id>` class so the plugin's own
+  // styles still apply (RAD 1.2.7). Total stays last. A column WordPress
+  // hides (Screen Options) starts hidden.
+  var ORDER_OWN = {
+    order_status: 'minmax(120px, 0.85fr)', order_date: 'minmax(0, 0.75fr)',
+    billing_address: 'minmax(0, 1.1fr)', origin: 'minmax(0, 0.7fr)', order_total: 'minmax(0, 0.7fr)'
+  };
+  var ORDER_SKIP = { cb: 1, order_number: 1, wc_actions: 1 };
+  var ORDER_COLS = (function () {
+    if (KIND !== 'orders') return [];
+    var ownCols = [], extra = [];
+    table.querySelectorAll('thead tr:first-child th, thead tr:first-child td').forEach(function (th) {
+      var id = th.id || '';
+      if (!id) { th.className.split(/\s+/).forEach(function (c) { if (!id && c.indexOf('column-') === 0) id = c.slice(7); }); }
+      if (!id || ORDER_SKIP[id] || th.classList.contains('check-column')) return;
+      var own = !!ORDER_OWN[id];
+      // WooCommerce hides Billing until the person chooses columns; the
+      // view draws it its own way and keeps it unless they hid it.
+      var hidden = th.classList.contains('hidden') && (!own || !!SCREEN.hiddenColumnsChosen);
+      var col = { id: id, th: th, own: own, track: ORDER_OWN[id] || 'minmax(96px, 0.8fr)', hidden: hidden };
+      (own ? ownCols : extra).push(col);
+    });
+    var order = ['order_status', 'order_date', 'billing_address', 'origin'];
+    ownCols.sort(function (a, b) { return (order.indexOf(a.id) + 1 || 99) - (order.indexOf(b.id) + 1 || 99); });
+    var total = ownCols.filter(function (c) { return c.id === 'order_total'; });
+    return ownCols.filter(function (c) { return c.id !== 'order_total'; }).concat(extra, total);
+  })();
+  // Room each column needs (px) and the order in which they step aside when
+  // the list is narrow: Origin and Ship to first, then other plugins'
+  // columns (rightmost first), then Billing. Status, date and total stay.
+  // Replaces the old media queries, which hid columns by position.
+  var ORDER_MIN = { order_status: 120, order_date: 110, billing_address: 140, origin: 100, order_total: 90 };
+  var ORDER_PRIO = { origin: 3, shipping_address: 3, billing_address: 1 };
+  function applyOrderGrid(listEl) {
+    var kept = ORDER_COLS.filter(function (c) { return metaVisible(c, listEl); });
+    var width = listEl.clientWidth || (document.documentElement.clientWidth - 300) || 1100;
+    var need = function (cols) {
+      return cols.reduce(function (n, c) { return n + (ORDER_MIN[c.id] || 96) + 12; }, 26 + 200 + 36 + 24);
+    };
+    var prio = function (c) { return ORDER_PRIO[c.id] || (c.own ? 0 : 2); };
+    var shown = kept.slice();
+    [3, 2, 1].forEach(function (p) {
+      for (var i = shown.length - 1; i >= 0 && need(shown) > width; i--) {
+        if (prio(shown[i]) === p) shown.splice(i, 1);
+      }
+    });
+    var tracks = ['26px', 'minmax(0, 1.3fr)'];
+    ORDER_COLS.forEach(function (c) {
+      var on = shown.indexOf(c) !== -1;
+      listEl.querySelectorAll('[data-col="' + c.id + '"]').forEach(function (cell) { cell.hidden = !on; });
+      if (on) tracks.push(c.track);
+    });
+    listEl.style.setProperty('--dya-grid', tracks.join(' '));
+  }
   function metaLegacyClass(kind) {
     return { author: 'dy-trow__author', tax: 'dy-trow__cat', date: 'dy-trow__date', comments: 'dy-trow__count' }[kind] || 'dy-trow__gcell';
   }
@@ -107,6 +164,7 @@
     return !(listEl && listEl.__hiddenCols && listEl.__hiddenCols[col.id]);
   }
   function applyMetaGrid(listEl) {
+    if (KIND === 'orders' && listEl) { applyOrderGrid(listEl); return; }
     if (KIND !== 'post' || !listEl) return;
     var kept = META_COLS.filter(function (c) { return metaVisible(c, listEl); });
     var width = listEl.clientWidth || (document.documentElement.clientWidth - 300) || 1100;
@@ -1353,14 +1411,9 @@
     }),
     user: [{ id: 'role', key: 'role', label: I18N.colRole }],
     term: [{ id: 'posts', key: 'count', label: I18N.colCount }],
-    // Orders: optional hideable columns (labels read from the native thead).
-    orders: [
-      { id: 'order_status',    key: 'order-status', label: L.status || 'Status' },
-      { id: 'order_date',      key: 'order-date',   label: L.date || 'Date' },
-      { id: 'billing_address', key: 'order-fact',   label: '' },
-      { id: 'origin',          key: 'order-origin', label: '' },
-      { id: 'order_total',     key: 'order-total',  label: '' }
-    ],
+    // Orders: every column of the view, plugins' ones included (ORDER_COLS),
+    // labels read from the native thead.
+    orders: ORDER_COLS.map(function (c) { return { id: c.id, key: c.id, label: '', meta: c }; }),
     // Plugins: description + auto-updates (labels read from the native thead).
     plugins: [
       { id: 'description',  key: 'desc', label: '' },
@@ -1701,9 +1754,20 @@
     ul.querySelectorAll('li > a').forEach(function (a) {
       var clone = a.cloneNode(true);
       var cEl = clone.querySelector('.count'); var count = '';
-      if (cEl) { count = cEl.textContent.replace(/[() \s]/g, ''); cEl.remove(); }
+      var label = '';
+      if (cEl) {
+        // Some translations put the whole label inside `.count`
+        // ("annulée(s) (4)", WooCommerce in French): split it back into
+        // label and number rather than showing "annulée(s)4" (RAD 1.2.7).
+        var ct = cEl.textContent.replace(/\s+/g, ' ').trim();
+        var cm = ct.match(/^(.*?)\s*\(\s*([\d.,\s\u00a0\u202f]+)\s*\)$/);
+        count = (cm ? cm[2] : ct).replace(/[()\s\u00a0\u202f]/g, '');
+        if (cm && cm[1]) label = cm[1].trim();
+        cEl.remove();
+      }
+      var own = clone.textContent.replace(/\s+/g, ' ').trim();
       items.push({
-        label: clone.textContent.replace(/\s+/g, ' ').trim(),
+        label: own || label,
         href: a.getAttribute('href'),
         count: count,
         current: a.classList.contains('current') || a.getAttribute('aria-current') === 'page'
@@ -2169,8 +2233,10 @@
         status: orderStatusInfo(tr),
         dateHtml: dateCell ? dateCell.innerHTML : '',
         totalHtml: totalCell ? totalCell.innerHTML : '',
-        checkbox: tr.querySelector('.check-column input[type="checkbox"]')
+        checkbox: tr.querySelector('.check-column input[type="checkbox"]'),
+        cells: {}
       };
+      ORDER_COLS.forEach(function (c) { if (!c.own) r.cells[c.id] = tr.querySelector('.column-' + c.id); });
       r.actions = orderActions(numCell, tr);
       rows.push(r);
     }
@@ -2184,19 +2250,15 @@
     // IMPORTANT: each row is an INDEPENDENT grid → only use `fr`/px tracks
     // (never `auto`, which sizes to the content of EACH row and misaligns
     // columns from one row to the next).
-    list.style.setProperty('--dya-grid', '26px minmax(0, 1.3fr) minmax(120px, 0.85fr) minmax(0, 0.75fr) minmax(0, 1.1fr) minmax(0, 0.7fr) minmax(0, 0.7fr)');
     // Headers (labels read from native <thead> when possible, otherwise fallback).
     function nl(col, fb) { var th = table.querySelector('thead th.column-' + col); return th ? thLabel(th, fb) : fb; }
-    // The `--<id>` classes let the options gear (buildGear) target
-    // each header column to hide/show it.
-    var head = el('<div class="dy-treimg__head">' +
-      '<span class="dy-treimg__col dy-treimg__col--title">' + escHtml(nl('order_number', 'Order')) + '</span>' +
-      '<span class="dy-treimg__col dy-treimg__col--order_status">' + escHtml(nl('order_status', 'Status')) + '</span>' +
-      '<span class="dy-treimg__col dy-treimg__col--order_date">' + escHtml(nl('order_date', 'Date')) + '</span>' +
-      '<span class="dy-treimg__col dy-treimg__col--billing_address">' + escHtml(nl('billing_address', 'Billing')) + '</span>' +
-      '<span class="dy-treimg__col dy-treimg__col--origin">' + escHtml(nl('origin', 'Origin')) + '</span>' +
-      '<span class="dy-treimg__col dy-treimg__col--total dy-treimg__col--order_total">' + escHtml(nl('order_total', 'Total')) + '</span>' +
-      '</div>');
+    // One header cell per column of ORDER_COLS; `data-col` lets the grid
+    // (applyOrderGrid) hide a column in the header and every row at once.
+    var headHtml = '<span class="dy-treimg__col dy-treimg__col--title">' + escHtml(nl('order_number', 'Order')) + '</span>';
+    ORDER_COLS.forEach(function (c) {
+      headHtml += '<span class="dy-treimg__col dy-treimg__col--' + escAttr(c.id) + (c.id === 'order_total' ? ' dy-treimg__col--total' : '') + '" data-col="' + escAttr(c.id) + '">' + escHtml(thLabel(c.th, c.id)) + '</span>';
+    });
+    var head = el('<div class="dy-treimg__head">' + headHtml + '</div>');
     // "Select all" checkbox (same component as other reimagined screens).
     var checkAllCell = el('<span class="dy-treimg__checkall"></span>');
     var checkAll = el('<input type="checkbox" aria-label="' + escAttr(L.selectAll || 'Select all') + '">');
@@ -2210,6 +2272,13 @@
     head.insertBefore(checkAllCell, head.firstChild);
     list.appendChild(head);
     rows.forEach(function (r) { list.appendChild(renderRowOrder(r)); });
+    list.__hiddenCols = {};
+    ORDER_COLS.forEach(function (c) { if (c.hidden) list.__hiddenCols[c.id] = true; });
+    applyOrderGrid(list);
+    var ordRsT = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(ordRsT); ordRsT = setTimeout(function () { applyOrderGrid(list); }, 120);
+    });
 
     // Status filters (All / Processing / Completed…) + bulk actions —
     // same components as other screens (buildFilters returns {bar, active}).
@@ -2267,23 +2336,36 @@
     main.appendChild(custEl);
     main.appendChild(el('<span class="dy-trow__order-num">' + escHtml(r.number) + '</span>'));
     row.appendChild(main);
-    // Status (before Date).
-    var stWrap = el('<div class="dy-trow__order-status"></div>');
-    stWrap.appendChild(el('<span class="dy-torder-status dy-torder-status--' + escAttr(r.status.key) + '">' +
-      '<span class="dy-torder-status__dot"></span><span class="dy-torder-status__lbl">' + escHtml(r.status.label) + '</span></span>'));
-    row.appendChild(stWrap);
-    // Date column.
-    var d = el('<div class="dy-trow__order-date"></div>'); d.innerHTML = r.dateHtml; row.appendChild(d);
-    // Billing: city + payment method.
-    var fact = el('<div class="dy-trow__order-fact"></div>');
-    if (r.location) fact.appendChild(el('<span class="dy-trow__order-loc">' + escHtml(r.location) + '</span>'));
-    if (r.payment) fact.appendChild(el('<span class="dy-trow__order-pay">' + escHtml(r.payment) + '</span>'));
-    if (!r.location && !r.payment) fact.appendChild(el('<span class="dy-trow__order-loc dy-trow__order-loc--empty">—</span>'));
-    row.appendChild(fact);
-    // Origin column.
-    row.appendChild(el('<div class="dy-trow__order-origin">' + escHtml(r.origin || '—') + '</div>'));
-    // Total (right-aligned).
-    var t = el('<div class="dy-trow__order-total"></div>'); t.innerHTML = r.totalHtml; row.appendChild(t);
+    // One cell per column of ORDER_COLS, in the same order as the header.
+    ORDER_COLS.forEach(function (c) {
+      var cell;
+      if (c.id === 'order_status') {
+        cell = el('<div class="dy-trow__order-status"></div>');
+        cell.appendChild(el('<span class="dy-torder-status dy-torder-status--' + escAttr(r.status.key) + '">' +
+          '<span class="dy-torder-status__dot"></span><span class="dy-torder-status__lbl">' + escHtml(r.status.label) + '</span></span>'));
+      } else if (c.id === 'order_date') {
+        cell = el('<div class="dy-trow__order-date"></div>'); cell.innerHTML = r.dateHtml;
+      } else if (c.id === 'billing_address') {
+        // Billing: city + payment method.
+        cell = el('<div class="dy-trow__order-fact"></div>');
+        if (r.location) cell.appendChild(el('<span class="dy-trow__order-loc">' + escHtml(r.location) + '</span>'));
+        if (r.payment) cell.appendChild(el('<span class="dy-trow__order-pay">' + escHtml(r.payment) + '</span>'));
+        if (!r.location && !r.payment) cell.appendChild(el('<span class="dy-trow__order-loc dy-trow__order-loc--empty">—</span>'));
+      } else if (c.id === 'origin') {
+        cell = el('<div class="dy-trow__order-origin">' + escHtml(r.origin || '—') + '</div>');
+      } else if (c.id === 'order_total') {
+        // Total (right-aligned).
+        cell = el('<div class="dy-trow__order-total"></div>'); cell.innerHTML = r.totalHtml;
+      } else {
+        // A column of another plugin (or Ship to): its native content and
+        // class, so the plugin's own CSS still applies.
+        cell = el('<div class="dy-trow__gcell dy-trow__order-x column-' + escAttr(c.id) + '"></div>');
+        var src = r.cells[c.id];
+        if (src) { cell.innerHTML = src.innerHTML; }
+      }
+      cell.setAttribute('data-col', c.id);
+      row.appendChild(cell);
+    });
     var drawer = el('<div class="dy-trow__drawer"></div>');
     fillDrawer(drawer, r.actions);
     row.appendChild(drawer);

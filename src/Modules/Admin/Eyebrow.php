@@ -264,6 +264,13 @@ JS;
 			return $this->text_for_orders();
 		}
 
+		// ── WooCommerce orders kept in posts (HPOS off) ──────────────
+		// Orders have no post status of their own (publish, draft…): read as
+		// a post list, the counter said "No item" (RAD 1.2.7).
+		if ( 'edit.php' === $pagenow && 'shop_order' === $typenow ) {
+			return $this->text_for_orders();
+		}
+
 		// ── Post/page/CPT list (edit.php?post_type=…) ──────────────
 		if ( 'edit.php' === $pagenow ) {
 			return $this->text_for_post_list( $typenow ?: 'post' );

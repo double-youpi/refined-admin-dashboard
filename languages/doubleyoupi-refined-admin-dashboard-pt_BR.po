@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-02T04:49:09+00:00\n"
+"POT-Creation-Date: 2026-12-10T11:13:33+00:00\n"
 "Language: pt_BR\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -220,7 +220,7 @@ msgstr "Visto com %s"
 #: src/Admin/Feedback.php:404
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:404
 #: src/Modules/Admin/Settings.php:375
-#: src/Modules/Admin/Tables/TablesReimagined.php:491
+#: src/Modules/Admin/Tables/TablesReimagined.php:514
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:74
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:32
 msgid "Cancel"
@@ -474,7 +474,7 @@ msgid "In preparation"
 msgstr "Em preparação"
 
 #: src/Admin/OverviewPage.php:654 src/Modules/Admin/Settings.php:1198
-#: src/Modules/Admin/Tables/TablesReimagined.php:480
+#: src/Modules/Admin/Tables/TablesReimagined.php:503
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:24
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:158
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:207
@@ -596,7 +596,7 @@ msgstr ""
 "Pastas e coleções, arrastar e soltar, visualização rápida, limpeza de "
 "duplicados e arquivos órfãos, além de conversão WebP/AVIF no envio."
 
-#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:663
+#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:665
 msgid "Admin"
 msgstr "Admin"
 
@@ -615,22 +615,22 @@ msgid "Configure →"
 msgstr "Configurar →"
 
 #: src/Modules/Admin/Admin.php:376
-#: src/Modules/Admin/Tables/TablesReimagined.php:454
+#: src/Modules/Admin/Tables/TablesReimagined.php:477
 msgid "Screen options"
 msgstr "Opções de tela"
 
 #: src/Modules/Admin/Admin.php:377
-#: src/Modules/Admin/Tables/TablesReimagined.php:455
+#: src/Modules/Admin/Tables/TablesReimagined.php:478
 msgid "Columns"
 msgstr "Colunas"
 
 #: src/Modules/Admin/Admin.php:378
-#: src/Modules/Admin/Tables/TablesReimagined.php:460
+#: src/Modules/Admin/Tables/TablesReimagined.php:483
 msgid "Pagination"
 msgstr "Paginação"
 
 #: src/Modules/Admin/Admin.php:379
-#: src/Modules/Admin/Tables/TablesReimagined.php:461
+#: src/Modules/Admin/Tables/TablesReimagined.php:484
 msgid "Items per page"
 msgstr "Itens por página"
 
@@ -779,7 +779,7 @@ msgstr "Tela atual"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:366
 #: src/Modules/Admin/Dashboard/Widgets/Data/ContactWidget.php:50
-#: src/Modules/Admin/Tables/TablesReimagined.php:483
+#: src/Modules/Admin/Tables/TablesReimagined.php:506
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:148
 msgid "Title"
 msgstr "Título"
@@ -921,7 +921,7 @@ msgstr "Nova disposição"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:403
 #: src/Modules/Admin/Settings.php:380 src/Modules/Admin/Settings.php:1138
-#: src/Modules/Admin/Tables/TablesReimagined.php:492
+#: src/Modules/Admin/Tables/TablesReimagined.php:515
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:167
 msgid "Save"
 msgstr "Salvar"
@@ -983,14 +983,14 @@ msgid "Imported disposition"
 msgstr "Disposição importada"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:421
-#: src/Modules/Admin/Tables/TablesReimagined.php:467
+#: src/Modules/Admin/Tables/TablesReimagined.php:490
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:40
 msgid "More actions"
 msgstr "Mais ações"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:422
 #: src/Modules/Admin/Settings.php:770
-#: src/Modules/Admin/Tables/TablesReimagined.php:473
+#: src/Modules/Admin/Tables/TablesReimagined.php:496
 msgid "Apply"
 msgstr "Aplicar"
 
@@ -1779,7 +1779,7 @@ msgid "db"
 msgstr "bd"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/EditListWidget.php:53
-#: src/Modules/Admin/Tables/TablesReimagined.php:481
+#: src/Modules/Admin/Tables/TablesReimagined.php:504
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:168
 msgid "Edit"
 msgstr "Editar"
@@ -1836,7 +1836,7 @@ msgid "Title (optional)"
 msgstr "Título (opcional)"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/EditListWidget.php:187
-#: src/Modules/Admin/Tables/TablesReimagined.php:476
+#: src/Modules/Admin/Tables/TablesReimagined.php:499
 msgid "All"
 msgstr "Todos"
 
@@ -1924,7 +1924,7 @@ msgstr ""
 "uma pelo menu suspenso."
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/QuickActionsWidget.php:72
-#: src/Modules/Admin/Tables/TablesReimagined.php:469
+#: src/Modules/Admin/Tables/TablesReimagined.php:492
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:210
 msgid "Actions"
 msgstr "Ações"
@@ -1960,7 +1960,7 @@ msgstr "+ Usuário"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/QuickActionsWidget.php:134
 #: src/Modules/Admin/Dashboard/Widgets/Data/ShortcutsWidget.php:58
-#: src/Modules/Admin/Tables/TablesReimagined.php:488
+#: src/Modules/Admin/Tables/TablesReimagined.php:511
 msgid "Comments"
 msgstr "Comentários"
 
@@ -2105,7 +2105,7 @@ msgid "up to date"
 msgstr "atualizado"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/SiteStateWidget.php:84
-#: src/Modules/Admin/Tables/TablesReimagined.php:503
+#: src/Modules/Admin/Tables/TablesReimagined.php:526
 msgid "Update available"
 msgstr "Atualização disponível"
 
@@ -2178,7 +2178,7 @@ msgstr "Rascunhos"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/TodoWidget.php:67
 #: src/Modules/Admin/Editor/EditorReimagined.php:236
-#: src/Modules/Admin/Tables/TablesReimagined.php:442
+#: src/Modules/Admin/Tables/TablesReimagined.php:465
 msgid "Scheduled"
 msgstr "Agendados"
 
@@ -2476,12 +2476,12 @@ msgid "Signatures must be an array."
 msgstr "As assinaturas devem ser um array."
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:224
-#: src/Modules/Admin/Tables/TablesReimagined.php:449
+#: src/Modules/Admin/Tables/TablesReimagined.php:472
 msgid "Native view"
 msgstr "Visualização nativa"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:225
-#: src/Modules/Admin/Tables/TablesReimagined.php:450
+#: src/Modules/Admin/Tables/TablesReimagined.php:473
 msgid "Redesigned view"
 msgstr "Visualização redesenhada"
 
@@ -2507,39 +2507,39 @@ msgid "Add a title"
 msgstr "Adicionar um título"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:232
-#: src/Modules/Admin/Tables/TablesReimagined.php:452
+#: src/Modules/Admin/Tables/TablesReimagined.php:475
 msgid "Switch to native view"
 msgstr "Mudar para a visualização nativa"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:233
-#: src/Modules/Admin/Tables/TablesReimagined.php:453
+#: src/Modules/Admin/Tables/TablesReimagined.php:476
 msgid "Switch to redesigned view"
 msgstr "Mudar para a visualização redesenhada"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:235
-#: src/Modules/Admin/Tables/TablesReimagined.php:441
+#: src/Modules/Admin/Tables/TablesReimagined.php:464
 msgid "Published"
 msgstr "Publicado"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:237
 #: src/Modules/Admin/Editor/EditorReimagined.php:240
-#: src/Modules/Admin/Tables/TablesReimagined.php:443
+#: src/Modules/Admin/Tables/TablesReimagined.php:466
 msgid "Draft"
 msgstr "Rascunho"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:238
-#: src/Modules/Admin/Tables/TablesReimagined.php:444
+#: src/Modules/Admin/Tables/TablesReimagined.php:467
 msgid "Pending"
 msgstr "Pendente"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:239
-#: src/Modules/Admin/Tables/TablesReimagined.php:445
+#: src/Modules/Admin/Tables/TablesReimagined.php:468
 msgid "Private"
 msgstr "Privado"
 
 #. translators: %1$d is the number of available modules, %2$d the number enabled.
 #. translators: %1$d = available modules, %2$d = enabled modules
-#: src/Modules/Admin/Eyebrow.php:232 src/Modules/Admin/Eyebrow.php:633
+#: src/Modules/Admin/Eyebrow.php:232 src/Modules/Admin/Eyebrow.php:640
 #, php-format
 msgid "%1$d module available · %2$d enabled"
 msgid_plural "%1$d modules available · %2$d enabled"
@@ -2552,12 +2552,12 @@ msgstr[1] "%1$d módulos disponíveis · %2$d ativados"
 msgid "%1$d modules available · %2$d enabled"
 msgstr "%1$d módulos disponíveis · %2$d ativados"
 
-#: src/Modules/Admin/Eyebrow.php:330
+#: src/Modules/Admin/Eyebrow.php:337
 msgid "No item"
 msgstr "Nenhum item"
 
 #. translators: %d is the number of published items.
-#: src/Modules/Admin/Eyebrow.php:340
+#: src/Modules/Admin/Eyebrow.php:347
 #, php-format
 msgid "%d published"
 msgid_plural "%d published"
@@ -2565,7 +2565,7 @@ msgstr[0] "%d publicado"
 msgstr[1] "%d publicados"
 
 #. translators: %d is the number of drafts.
-#: src/Modules/Admin/Eyebrow.php:347
+#: src/Modules/Admin/Eyebrow.php:354
 #, php-format
 msgid "%d draft"
 msgid_plural "%d drafts"
@@ -2573,19 +2573,19 @@ msgstr[0] "%d rascunho"
 msgstr[1] "%d rascunhos"
 
 #. translators: %1$d is the item count, %2$s an optional breakdown suffix (e.g. " · 3 published, 1 draft").
-#: src/Modules/Admin/Eyebrow.php:355
+#: src/Modules/Admin/Eyebrow.php:362
 #, php-format
 msgid "%1$d item%2$s"
 msgid_plural "%1$d items%2$s"
 msgstr[0] "%1$d item%2$s"
 msgstr[1] "%1$d itens%2$s"
 
-#: src/Modules/Admin/Eyebrow.php:387
+#: src/Modules/Admin/Eyebrow.php:394
 msgid "No order"
 msgstr "Nenhum pedido"
 
 #. translators: %d is the number of completed orders.
-#: src/Modules/Admin/Eyebrow.php:395
+#: src/Modules/Admin/Eyebrow.php:402
 #, php-format
 msgid "%d completed"
 msgid_plural "%d completed"
@@ -2593,7 +2593,7 @@ msgstr[0] "%d concluído"
 msgstr[1] "%d concluídos"
 
 #. translators: %d is the number of processing orders.
-#: src/Modules/Admin/Eyebrow.php:402
+#: src/Modules/Admin/Eyebrow.php:409
 #, php-format
 msgid "%d processing"
 msgid_plural "%d processing"
@@ -2601,31 +2601,31 @@ msgstr[0] "%d em processamento"
 msgstr[1] "%d em processamento"
 
 #. translators: %1$d is the order count, %2$s an optional breakdown suffix (e.g. " · 2 completed, 1 processing").
-#: src/Modules/Admin/Eyebrow.php:410
+#: src/Modules/Admin/Eyebrow.php:417
 #, php-format
 msgid "%1$d order%2$s"
 msgid_plural "%1$d orders%2$s"
 msgstr[0] "%1$d pedido%2$s"
 msgstr[1] "%1$d pedidos%2$s"
 
-#: src/Modules/Admin/Eyebrow.php:450
+#: src/Modules/Admin/Eyebrow.php:457
 msgid "No media"
 msgstr "Nenhuma mídia"
 
 #. translators: %d is the number of media items.
-#: src/Modules/Admin/Eyebrow.php:456
+#: src/Modules/Admin/Eyebrow.php:463
 #, php-format
 msgid "%d media"
 msgid_plural "%d media"
 msgstr[0] "%d mídia"
 msgstr[1] "%d mídias"
 
-#: src/Modules/Admin/Eyebrow.php:480
+#: src/Modules/Admin/Eyebrow.php:487
 msgid "No term"
 msgstr "Nenhum termo"
 
 #. translators: %d is the number of terms.
-#: src/Modules/Admin/Eyebrow.php:484
+#: src/Modules/Admin/Eyebrow.php:491
 #, php-format
 msgid "%d term"
 msgid_plural "%d terms"
@@ -2633,7 +2633,7 @@ msgstr[0] "%d termo"
 msgstr[1] "%d termos"
 
 #. translators: %1$d is the number of pending comments, %2$d the number approved.
-#: src/Modules/Admin/Eyebrow.php:496
+#: src/Modules/Admin/Eyebrow.php:503
 #, php-format
 msgid "%1$d pending · %2$d approved"
 msgid_plural "%1$d pending · %2$d approved"
@@ -2641,23 +2641,23 @@ msgstr[0] "%1$d aguardando · %2$d aprovado"
 msgstr[1] "%1$d aguardando · %2$d aprovados"
 
 #. translators: %d is the number of approved comments.
-#: src/Modules/Admin/Eyebrow.php:503
+#: src/Modules/Admin/Eyebrow.php:510
 #, php-format
 msgid "%d approved comment"
 msgid_plural "%d approved comments"
 msgstr[0] "%d comentário aprovado"
 msgstr[1] "%d comentários aprovados"
 
-#: src/Modules/Admin/Eyebrow.php:507
+#: src/Modules/Admin/Eyebrow.php:514
 msgid "No comments"
 msgstr "Nenhum comentário"
 
-#: src/Modules/Admin/Eyebrow.php:515
+#: src/Modules/Admin/Eyebrow.php:522
 msgid "No users"
 msgstr "Nenhum usuário"
 
 #. translators: %1$d is the number of users, %2$d the number of distinct roles.
-#: src/Modules/Admin/Eyebrow.php:520
+#: src/Modules/Admin/Eyebrow.php:527
 #, php-format
 msgid "%1$d user · %2$d role"
 msgid_plural "%1$d users · %2$d roles"
@@ -2665,19 +2665,19 @@ msgstr[0] "%1$d usuário · %2$d função"
 msgstr[1] "%1$d usuários · %2$d funções"
 
 #. translators: %d is the number of users.
-#: src/Modules/Admin/Eyebrow.php:531
+#: src/Modules/Admin/Eyebrow.php:538
 #, php-format
 msgid "%d user"
 msgid_plural "%d users"
 msgstr[0] "%d usuário"
 msgstr[1] "%d usuários"
 
-#: src/Modules/Admin/Eyebrow.php:562
+#: src/Modules/Admin/Eyebrow.php:569
 msgid "No extension"
 msgstr "Nenhuma extensão"
 
 #. translators: %1$d is the number of active plugins, %2$d the number installed.
-#: src/Modules/Admin/Eyebrow.php:567
+#: src/Modules/Admin/Eyebrow.php:574
 #, php-format
 msgid "%1$d active out of %2$d installed"
 msgid_plural "%1$d active out of %2$d installed"
@@ -2685,7 +2685,7 @@ msgstr[0] "%1$d ativa de %2$d instalada"
 msgstr[1] "%1$d ativas de %2$d instaladas"
 
 #. translators: %1$s is the active theme name, %2$d the total number of installed themes.
-#: src/Modules/Admin/Eyebrow.php:583
+#: src/Modules/Admin/Eyebrow.php:590
 #, php-format
 msgid "%1$s active · %2$d theme installed"
 msgid_plural "%1$s active · %2$d themes installed"
@@ -2693,13 +2693,13 @@ msgstr[0] "%1$s ativo · %2$d tema instalado"
 msgstr[1] "%1$s ativo · %2$d temas instalados"
 
 #. translators: %1$s is the post status label, %2$s a human-readable time difference (e.g. "3 hours").
-#: src/Modules/Admin/Eyebrow.php:614
+#: src/Modules/Admin/Eyebrow.php:621
 #, php-format
 msgid "%1$s · Modified %2$s ago"
 msgstr "%1$s · Modificado há %2$s"
 
 #. translators: %1$d is the number of publications, %2$d the number of approved comments.
-#: src/Modules/Admin/Eyebrow.php:678
+#: src/Modules/Admin/Eyebrow.php:685
 #, php-format
 msgid "%1$d publication · %2$d approved comment"
 msgstr "%1$d publicação · %2$d comentário aprovado"
@@ -2747,12 +2747,12 @@ msgid "Reorder"
 msgstr "Reordenar"
 
 #: src/Modules/Admin/PostOrdering.php:217 src/Modules/Admin/Settings.php:343
-#: src/Modules/Admin/Tables/TablesReimagined.php:466
+#: src/Modules/Admin/Tables/TablesReimagined.php:489
 msgid "Drag to reorder"
 msgstr "Arraste para reordenar"
 
 #: src/Modules/Admin/PostOrdering.php:264
-#: src/Modules/Admin/Tables/TablesReimagined.php:477
+#: src/Modules/Admin/Tables/TablesReimagined.php:500
 msgid "Reorder failed. Please refresh."
 msgstr "Reordenação falhou. Recarregue a página."
 
@@ -2844,11 +2844,11 @@ msgstr "Configurações por função"
 msgid "Dashboard"
 msgstr "Painel"
 
-#: src/Modules/Admin/Rail.php:839
+#: src/Modules/Admin/Rail.php:841
 msgid "Resize navigation"
 msgstr "Redimensionar navegação"
 
-#: src/Modules/Admin/Rail.php:840
+#: src/Modules/Admin/Rail.php:842
 msgid "Toggle navigation width"
 msgstr "Alternar largura da navegação"
 
@@ -3492,154 +3492,154 @@ msgstr "Novas colunas adicionadas por uma extensão: %s."
 msgid "Hide the ones you do not need from the table gear."
 msgstr "Oculte as de que você não precisa pela engrenagem da tabela."
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:446
+#: src/Modules/Admin/Tables/TablesReimagined.php:469
 msgid "Trash"
 msgstr "Lixeira"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:451
+#: src/Modules/Admin/Tables/TablesReimagined.php:474
 msgid "Select all"
 msgstr "Selecionar tudo"
 
 #. translators: %d = number of columns shown
-#: src/Modules/Admin/Tables/TablesReimagined.php:457
+#: src/Modules/Admin/Tables/TablesReimagined.php:480
 #, php-format
 msgid "%d columns"
 msgstr "%d colunas"
 
 #. translators: %d = recommended maximum number of columns
-#: src/Modules/Admin/Tables/TablesReimagined.php:459
+#: src/Modules/Admin/Tables/TablesReimagined.php:482
 #, php-format
 msgid "%d recommended max for readability"
 msgstr "%d máx. recomendadas para a legibilidade"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:462
+#: src/Modules/Admin/Tables/TablesReimagined.php:485
 msgid "Expand"
 msgstr "Expandir"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:463
+#: src/Modules/Admin/Tables/TablesReimagined.php:486
 msgid "Collapse"
 msgstr "Recolher"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:464
+#: src/Modules/Admin/Tables/TablesReimagined.php:487
 msgid "Move up"
 msgstr "Mover para cima"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:465
+#: src/Modules/Admin/Tables/TablesReimagined.php:488
 msgid "Move down"
 msgstr "Mover para baixo"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:468
+#: src/Modules/Admin/Tables/TablesReimagined.php:491
 msgid "Plugin action"
 msgstr "Ação do plugin"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:470
+#: src/Modules/Admin/Tables/TablesReimagined.php:493
 msgid "Filters"
 msgstr "Filtros"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:471
+#: src/Modules/Admin/Tables/TablesReimagined.php:494
 msgid "Reset all"
 msgstr "Redefinir tudo"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:472
+#: src/Modules/Admin/Tables/TablesReimagined.php:495
 msgid "selected"
 msgstr "selecionados"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:474
+#: src/Modules/Admin/Tables/TablesReimagined.php:497
 msgid "Add New"
 msgstr "Adicionar novo"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:475
+#: src/Modules/Admin/Tables/TablesReimagined.php:498
 msgid "Search…"
 msgstr "Pesquisar…"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:478
+#: src/Modules/Admin/Tables/TablesReimagined.php:501
 msgid "Home"
 msgstr "Início"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:484
+#: src/Modules/Admin/Tables/TablesReimagined.php:507
 msgid "Slug"
 msgstr "Slug"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:485
+#: src/Modules/Admin/Tables/TablesReimagined.php:508
 msgid "Status"
 msgstr "Status"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:486
+#: src/Modules/Admin/Tables/TablesReimagined.php:509
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:142
 msgid "Date"
 msgstr "Data"
 
 #. translators: %s = column names added since the last visit
-#: src/Modules/Admin/Tables/TablesReimagined.php:490
+#: src/Modules/Admin/Tables/TablesReimagined.php:513
 #, php-format
 msgid "New columns: %s"
 msgstr "Novas colunas: %s"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:494
+#: src/Modules/Admin/Tables/TablesReimagined.php:517
 msgid "Sort"
 msgstr "Ordenar"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:495
+#: src/Modules/Admin/Tables/TablesReimagined.php:518
 msgid "Sorted ascending"
 msgstr "Ordem crescente"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:496
+#: src/Modules/Admin/Tables/TablesReimagined.php:519
 msgid "Sorted descending"
 msgstr "Ordem decrescente"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:499
+#: src/Modules/Admin/Tables/TablesReimagined.php:522
 msgid "Update"
 msgstr "Atualizar"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:500
+#: src/Modules/Admin/Tables/TablesReimagined.php:523
 msgid "Updating…"
 msgstr "Atualizando…"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:501
+#: src/Modules/Admin/Tables/TablesReimagined.php:524
 msgid "Updated"
 msgstr "Atualizado"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:502
+#: src/Modules/Admin/Tables/TablesReimagined.php:525
 msgid "Update failed"
 msgstr "Falha na atualização"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:504
+#: src/Modules/Admin/Tables/TablesReimagined.php:527
 msgid "1 update available"
 msgstr "1 atualização disponível"
 
 #. translators: %d = number of plugins with an update available
-#: src/Modules/Admin/Tables/TablesReimagined.php:506
+#: src/Modules/Admin/Tables/TablesReimagined.php:529
 #, php-format
 msgid "%d updates available"
 msgstr "%d atualizações disponíveis"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:507
+#: src/Modules/Admin/Tables/TablesReimagined.php:530
 msgid "Update all"
 msgstr "Atualizar tudo"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:508
+#: src/Modules/Admin/Tables/TablesReimagined.php:531
 msgid "Auto-updates"
 msgstr "Atualizações automáticas"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:509
+#: src/Modules/Admin/Tables/TablesReimagined.php:532
 msgid "More"
 msgstr "Mais"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:510
+#: src/Modules/Admin/Tables/TablesReimagined.php:533
 msgid "No plugin matches your search."
 msgstr "Nenhum plugin corresponde à sua pesquisa."
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:511
+#: src/Modules/Admin/Tables/TablesReimagined.php:534
 msgctxt "plugins list group"
 msgid "Active"
 msgstr "Ativos"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:512
+#: src/Modules/Admin/Tables/TablesReimagined.php:535
 msgctxt "plugins list group"
 msgid "Inactive"
 msgstr "Inativos"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:513
+#: src/Modules/Admin/Tables/TablesReimagined.php:536
 msgctxt "one plugin"
 msgid "Inactive"
 msgstr "Inativo"

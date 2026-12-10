@@ -546,7 +546,8 @@ JS;
 	<div class="dy-login-title"><?php echo esc_html( $site ); ?></div>
 </div>
 <footer class="dy-login-signature" aria-hidden="true">
-	<span>doubleyoupi</span>
+	<?php // With a logo of one's own, the site signs the page, not Double Youpï (RAD 1.2.7). ?>
+	<span><?php echo esc_html( '' !== $settings->logo_url() ? $site : 'doubleyoupi' ); ?></span>
 	<span class="dy-login-signature__sep">·</span>
 	<span><?php echo esc_html( $year ); ?></span>
 	<span class="dy-login-signature__sep">·</span>

@@ -1018,6 +1018,9 @@ body.dy-admin.dy-tf-animating .dy-treimg .dy-tfseg button.is-active {
 // Commerce UX: order # + customer as primary, colored status pill, total emphasized.
 // =============================================================
 body.dy-admin .dy-trow--order { align-items: center; }
+// A column hidden by the gear or the width budget (applyOrderGrid): the
+// generic cell's `display: flex` would beat the `hidden` attribute.
+body.dy-admin .dy-trow--order > [hidden] { display: none !important; }
 body.dy-admin .dy-trow__order-main { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 // CUSTOMER NAME = primary (ink, semi-bold); order number = secondary.
 body.dy-admin .dy-trow__order-cust { font-weight: 600; color: var(--dya-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -1050,19 +1053,10 @@ body.dy-admin .dy-torder-status--cancelled .dy-torder-status__dot,
 body.dy-admin .dy-torder-status--refunded  .dy-torder-status__dot { background: var(--dya-ink-fade); }
 body.dy-admin .dy-torder-status--failed    .dy-torder-status__dot { background: #ff5c5c; }
 
-// --- Responsive orders (on par with posts) ---
-// Large tablet: hide Origin (the least critical column).
-@media (max-width: 1280px) {
-  body.dy-admin .dy-treimg--orders .dy-treimg__list { --dya-grid: 26px minmax(0,1.2fr) minmax(120px,0.85fr) minmax(0,0.75fr) minmax(0,1fr) minmax(0,0.7fr); }
-  body.dy-admin .dy-treimg--orders .dy-treimg__head .dy-treimg__col:nth-child(6),
-  body.dy-admin .dy-trow--order .dy-trow__order-origin { display: none; }
-}
-// Tablet: also hide Billing.
-@media (max-width: 1024px) {
-  body.dy-admin .dy-treimg--orders .dy-treimg__list { --dya-grid: 26px minmax(0,1.3fr) minmax(120px,0.85fr) minmax(0,0.8fr) minmax(0,0.8fr); }
-  body.dy-admin .dy-treimg--orders .dy-treimg__head .dy-treimg__col:nth-child(5),
-  body.dy-admin .dy-trow--order .dy-trow__order-fact { display: none; }
-}
+// --- Responsive orders ---
+// Columns step aside by width in JS (applyOrderGrid, RAD 1.2.7): the grid is
+// an inline property, which media queries cannot override, and the columns
+// vary with the plugins installed.
 // Mobile: stacked card — customer + total on top, status + date below.
 @media (max-width: 767px) {
   body.dy-admin .dy-treimg--orders .dy-trow--order {
@@ -1076,7 +1070,8 @@ body.dy-admin .dy-torder-status--failed    .dy-torder-status__dot { background: 
   body.dy-admin .dy-trow--order .dy-trow__order-status { grid-area: status; justify-self: start; }
   body.dy-admin .dy-trow--order .dy-trow__order-date { grid-area: date; justify-self: end; }
   body.dy-admin .dy-trow--order .dy-trow__order-fact,
-  body.dy-admin .dy-trow--order .dy-trow__order-origin { display: none; }
+  body.dy-admin .dy-trow--order .dy-trow__order-origin,
+  body.dy-admin .dy-trow--order .dy-trow__order-x { display: none; }
   body.dy-admin .dy-trow--order .dy-trow__order-cust { white-space: normal; font-size: var(--dya-fs-md); }
 }
 

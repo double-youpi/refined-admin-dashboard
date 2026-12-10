@@ -135,6 +135,25 @@ body.dy-admin .dy-rail-brand:active .dy-rail-logo {
   transform: scale(1.02);
 }
 
+// A logo of one's own (RAD 1.2.7): it uses the rail's width, at one and a
+// half times the default height, set against the left edge; without the
+// "Admin" word. Collapsed, the brand is one icon tile wide and the logo
+// shrinks to the default size with it.
+body.dy-admin .dy-rail-brand--custom .dy-rail-logo {
+  width: max(var(--dya-rail-logo-size), calc(100% - (var(--dya-rail-icon-tile) - var(--dya-rail-logo-size))));
+  // Grows with the rail on the labels' fade: the default size collapsed,
+  // one and a half times that once the rail is open.
+  height: calc(var(--dya-rail-logo-size) * (1 + 0.5 * clamp(0,
+            (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) /
+            (var(--dya-rail-label-fade-end) - var(--dya-rail-label-fade-start)),
+            1)));
+  justify-content: flex-start;
+  border-radius: 0;
+}
+body.dy-admin .dy-rail-brand--custom .dy-rail-logo img { object-position: left center; }
+body.dy-admin .dy-rail-brand--custom:hover .dy-rail-logo,
+body.dy-admin .dy-rail-brand--custom:active .dy-rail-logo { transform: none; }
+
 body.dy-admin .dy-rail-brand-name {
   font-family: var(--dya-font-display);
   font-size: 17px;

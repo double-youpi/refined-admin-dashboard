@@ -133,6 +133,23 @@ final class TablesReimagined {
 			if ( ! $pt_obj instanceof \WP_Post_Type || ! $pt_obj->show_ui ) {
 				return null;
 			}
+			// WooCommerce orders kept in posts (HPOS off): same markup as the
+			// HPOS list, so the same dedicated view. Read as a post list, each
+			// order was titled "Preview", the first link of its cell (RAD 1.2.7).
+			if ( 'shop_order' === $pt ) {
+				$this->screen_cache = [
+					'kind'              => 'orders',
+					'base'              => 'edit.php',
+					'postType'          => $pt,
+					'taxonomy'          => null,
+					'hierarchical'      => false,
+					'orderable'         => false,
+					'screenId'          => 'edit-shop_order',
+					'perPageOption'     => 'edit_shop_order_per_page',
+					'hiddenColumnsMeta' => 'manageedit-shop_ordercolumnshidden',
+				];
+				return $this->screen_cache;
+			}
 			$this->screen_cache = [
 				'kind'              => 'post',
 				'base'              => 'edit.php',
@@ -233,8 +250,10 @@ final class TablesReimagined {
 					'hierarchical'      => false,
 					'orderable'         => false,
 					'screenId'          => 'orders-wc',
-					'perPageOption'     => '',
-					'hiddenColumnsMeta' => '',
+					// WooCommerce reads `edit_shop_order_per_page` on this screen
+					// too, and keeps hidden columns under its screen id.
+					'perPageOption'     => 'edit_shop_order_per_page',
+					'hiddenColumnsMeta' => 'managewoocommerce_page_wc-orderscolumnshidden',
 				];
 				return $this->screen_cache;
 			}
@@ -349,6 +368,10 @@ final class TablesReimagined {
 					'screenId'          => $screen['screenId'],
 					'perPageOption'     => $screen['perPageOption'],
 					'hiddenColumnsMeta' => $screen['hiddenColumnsMeta'],
+					// Whether the person ever chose columns here. Until then the
+					// orders view keeps its own columns whatever WooCommerce hides
+					// by default (Billing), and follows it for the others.
+					'hiddenColumnsChosen' => '' !== $screen['hiddenColumnsMeta'] && is_array( get_user_option( $screen['hiddenColumnsMeta'] ) ),
 				],
 				'hierarchy'      => $this->hierarchy_map( $screen ),
 				'i18n'           => $this->i18n_strings(),

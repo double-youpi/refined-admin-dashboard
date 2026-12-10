@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-02T04:49:09+00:00\n"
+"POT-Creation-Date: 2026-12-10T11:13:33+00:00\n"
 "Language: ru_RU\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
@@ -224,7 +224,7 @@ msgstr "Замечено в %s"
 #: src/Admin/Feedback.php:404
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:404
 #: src/Modules/Admin/Settings.php:375
-#: src/Modules/Admin/Tables/TablesReimagined.php:491
+#: src/Modules/Admin/Tables/TablesReimagined.php:514
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:74
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:32
 msgid "Cancel"
@@ -475,7 +475,7 @@ msgid "In preparation"
 msgstr "В разработке"
 
 #: src/Admin/OverviewPage.php:654 src/Modules/Admin/Settings.php:1198
-#: src/Modules/Admin/Tables/TablesReimagined.php:480
+#: src/Modules/Admin/Tables/TablesReimagined.php:503
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:24
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:158
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:207
@@ -598,7 +598,7 @@ msgstr ""
 "Папки и коллекции, перетаскивание, быстрый просмотр, очистка дубликатов и "
 "неиспользуемых медиафайлов, а также конвертация в WebP/AVIF при загрузке."
 
-#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:663
+#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:665
 msgid "Admin"
 msgstr "Admin"
 
@@ -617,22 +617,22 @@ msgid "Configure →"
 msgstr "Настроить →"
 
 #: src/Modules/Admin/Admin.php:376
-#: src/Modules/Admin/Tables/TablesReimagined.php:454
+#: src/Modules/Admin/Tables/TablesReimagined.php:477
 msgid "Screen options"
 msgstr "Настройки экрана"
 
 #: src/Modules/Admin/Admin.php:377
-#: src/Modules/Admin/Tables/TablesReimagined.php:455
+#: src/Modules/Admin/Tables/TablesReimagined.php:478
 msgid "Columns"
 msgstr "Столбцы"
 
 #: src/Modules/Admin/Admin.php:378
-#: src/Modules/Admin/Tables/TablesReimagined.php:460
+#: src/Modules/Admin/Tables/TablesReimagined.php:483
 msgid "Pagination"
 msgstr "Разделение на страницы"
 
 #: src/Modules/Admin/Admin.php:379
-#: src/Modules/Admin/Tables/TablesReimagined.php:461
+#: src/Modules/Admin/Tables/TablesReimagined.php:484
 msgid "Items per page"
 msgstr "Элементов на страницу"
 
@@ -781,7 +781,7 @@ msgstr "Текущий экран"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:366
 #: src/Modules/Admin/Dashboard/Widgets/Data/ContactWidget.php:50
-#: src/Modules/Admin/Tables/TablesReimagined.php:483
+#: src/Modules/Admin/Tables/TablesReimagined.php:506
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:148
 msgid "Title"
 msgstr "Заголовок"
@@ -924,7 +924,7 @@ msgstr "Новый макет"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:403
 #: src/Modules/Admin/Settings.php:380 src/Modules/Admin/Settings.php:1138
-#: src/Modules/Admin/Tables/TablesReimagined.php:492
+#: src/Modules/Admin/Tables/TablesReimagined.php:515
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:167
 msgid "Save"
 msgstr "Сохранить"
@@ -985,14 +985,14 @@ msgid "Imported disposition"
 msgstr "Импортированный макет"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:421
-#: src/Modules/Admin/Tables/TablesReimagined.php:467
+#: src/Modules/Admin/Tables/TablesReimagined.php:490
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:40
 msgid "More actions"
 msgstr "Другие действия"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:422
 #: src/Modules/Admin/Settings.php:770
-#: src/Modules/Admin/Tables/TablesReimagined.php:473
+#: src/Modules/Admin/Tables/TablesReimagined.php:496
 msgid "Apply"
 msgstr "Применить"
 
@@ -1785,7 +1785,7 @@ msgid "db"
 msgstr "БД"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/EditListWidget.php:53
-#: src/Modules/Admin/Tables/TablesReimagined.php:481
+#: src/Modules/Admin/Tables/TablesReimagined.php:504
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:168
 msgid "Edit"
 msgstr "Изменить"
@@ -1842,7 +1842,7 @@ msgid "Title (optional)"
 msgstr "Заголовок (необязательно)"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/EditListWidget.php:187
-#: src/Modules/Admin/Tables/TablesReimagined.php:476
+#: src/Modules/Admin/Tables/TablesReimagined.php:499
 msgid "All"
 msgstr "Все"
 
@@ -1930,7 +1930,7 @@ msgstr ""
 "чаще всего. Добавьте кнопку из списка."
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/QuickActionsWidget.php:72
-#: src/Modules/Admin/Tables/TablesReimagined.php:469
+#: src/Modules/Admin/Tables/TablesReimagined.php:492
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:210
 msgid "Actions"
 msgstr "Действия"
@@ -1966,7 +1966,7 @@ msgstr "+ Пользователь"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/QuickActionsWidget.php:134
 #: src/Modules/Admin/Dashboard/Widgets/Data/ShortcutsWidget.php:58
-#: src/Modules/Admin/Tables/TablesReimagined.php:488
+#: src/Modules/Admin/Tables/TablesReimagined.php:511
 msgid "Comments"
 msgstr "Комментарии"
 
@@ -2114,7 +2114,7 @@ msgid "up to date"
 msgstr "актуально"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/SiteStateWidget.php:84
-#: src/Modules/Admin/Tables/TablesReimagined.php:503
+#: src/Modules/Admin/Tables/TablesReimagined.php:526
 msgid "Update available"
 msgstr "Доступно обновление"
 
@@ -2189,7 +2189,7 @@ msgstr "Черновики"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/TodoWidget.php:67
 #: src/Modules/Admin/Editor/EditorReimagined.php:236
-#: src/Modules/Admin/Tables/TablesReimagined.php:442
+#: src/Modules/Admin/Tables/TablesReimagined.php:465
 msgid "Scheduled"
 msgstr "Запланированные"
 
@@ -2494,12 +2494,12 @@ msgid "Signatures must be an array."
 msgstr "Подписи должны быть массивом."
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:224
-#: src/Modules/Admin/Tables/TablesReimagined.php:449
+#: src/Modules/Admin/Tables/TablesReimagined.php:472
 msgid "Native view"
 msgstr "Стандартный вид"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:225
-#: src/Modules/Admin/Tables/TablesReimagined.php:450
+#: src/Modules/Admin/Tables/TablesReimagined.php:473
 msgid "Redesigned view"
 msgstr "Обновлённый вид"
 
@@ -2525,39 +2525,39 @@ msgid "Add a title"
 msgstr "Добавьте заголовок"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:232
-#: src/Modules/Admin/Tables/TablesReimagined.php:452
+#: src/Modules/Admin/Tables/TablesReimagined.php:475
 msgid "Switch to native view"
 msgstr "Перейти к стандартному виду"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:233
-#: src/Modules/Admin/Tables/TablesReimagined.php:453
+#: src/Modules/Admin/Tables/TablesReimagined.php:476
 msgid "Switch to redesigned view"
 msgstr "Перейти к обновлённому виду"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:235
-#: src/Modules/Admin/Tables/TablesReimagined.php:441
+#: src/Modules/Admin/Tables/TablesReimagined.php:464
 msgid "Published"
 msgstr "Опубликовано"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:237
 #: src/Modules/Admin/Editor/EditorReimagined.php:240
-#: src/Modules/Admin/Tables/TablesReimagined.php:443
+#: src/Modules/Admin/Tables/TablesReimagined.php:466
 msgid "Draft"
 msgstr "Черновик"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:238
-#: src/Modules/Admin/Tables/TablesReimagined.php:444
+#: src/Modules/Admin/Tables/TablesReimagined.php:467
 msgid "Pending"
 msgstr "На утверждении"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:239
-#: src/Modules/Admin/Tables/TablesReimagined.php:445
+#: src/Modules/Admin/Tables/TablesReimagined.php:468
 msgid "Private"
 msgstr "Личное"
 
 #. translators: %1$d is the number of available modules, %2$d the number enabled.
 #. translators: %1$d = available modules, %2$d = enabled modules
-#: src/Modules/Admin/Eyebrow.php:232 src/Modules/Admin/Eyebrow.php:633
+#: src/Modules/Admin/Eyebrow.php:232 src/Modules/Admin/Eyebrow.php:640
 #, php-format
 msgid "%1$d module available · %2$d enabled"
 msgid_plural "%1$d modules available · %2$d enabled"
@@ -2571,12 +2571,12 @@ msgstr[2] "%1$d модулей доступно · %2$d включено"
 msgid "%1$d modules available · %2$d enabled"
 msgstr "Доступно модулей: %1$d · включено: %2$d"
 
-#: src/Modules/Admin/Eyebrow.php:330
+#: src/Modules/Admin/Eyebrow.php:337
 msgid "No item"
 msgstr "Нет элементов"
 
 #. translators: %d is the number of published items.
-#: src/Modules/Admin/Eyebrow.php:340
+#: src/Modules/Admin/Eyebrow.php:347
 #, php-format
 msgid "%d published"
 msgid_plural "%d published"
@@ -2585,7 +2585,7 @@ msgstr[1] "опубликовано: %d"
 msgstr[2] "опубликовано: %d"
 
 #. translators: %d is the number of drafts.
-#: src/Modules/Admin/Eyebrow.php:347
+#: src/Modules/Admin/Eyebrow.php:354
 #, php-format
 msgid "%d draft"
 msgid_plural "%d drafts"
@@ -2594,7 +2594,7 @@ msgstr[1] "%d черновика"
 msgstr[2] "%d черновиков"
 
 #. translators: %1$d is the item count, %2$s an optional breakdown suffix (e.g. " · 3 published, 1 draft").
-#: src/Modules/Admin/Eyebrow.php:355
+#: src/Modules/Admin/Eyebrow.php:362
 #, php-format
 msgid "%1$d item%2$s"
 msgid_plural "%1$d items%2$s"
@@ -2602,12 +2602,12 @@ msgstr[0] "%1$d элемент%2$s"
 msgstr[1] "%1$d элемента%2$s"
 msgstr[2] "%1$d элементов%2$s"
 
-#: src/Modules/Admin/Eyebrow.php:387
+#: src/Modules/Admin/Eyebrow.php:394
 msgid "No order"
 msgstr "Нет заказов"
 
 #. translators: %d is the number of completed orders.
-#: src/Modules/Admin/Eyebrow.php:395
+#: src/Modules/Admin/Eyebrow.php:402
 #, php-format
 msgid "%d completed"
 msgid_plural "%d completed"
@@ -2616,7 +2616,7 @@ msgstr[1] "выполнено: %d"
 msgstr[2] "выполнено: %d"
 
 #. translators: %d is the number of processing orders.
-#: src/Modules/Admin/Eyebrow.php:402
+#: src/Modules/Admin/Eyebrow.php:409
 #, php-format
 msgid "%d processing"
 msgid_plural "%d processing"
@@ -2625,7 +2625,7 @@ msgstr[1] "в обработке: %d"
 msgstr[2] "в обработке: %d"
 
 #. translators: %1$d is the order count, %2$s an optional breakdown suffix (e.g. " · 2 completed, 1 processing").
-#: src/Modules/Admin/Eyebrow.php:410
+#: src/Modules/Admin/Eyebrow.php:417
 #, php-format
 msgid "%1$d order%2$s"
 msgid_plural "%1$d orders%2$s"
@@ -2633,12 +2633,12 @@ msgstr[0] "%1$d заказ%2$s"
 msgstr[1] "%1$d заказа%2$s"
 msgstr[2] "%1$d заказов%2$s"
 
-#: src/Modules/Admin/Eyebrow.php:450
+#: src/Modules/Admin/Eyebrow.php:457
 msgid "No media"
 msgstr "Нет медиафайлов"
 
 #. translators: %d is the number of media items.
-#: src/Modules/Admin/Eyebrow.php:456
+#: src/Modules/Admin/Eyebrow.php:463
 #, php-format
 msgid "%d media"
 msgid_plural "%d media"
@@ -2646,12 +2646,12 @@ msgstr[0] "%d медиафайл"
 msgstr[1] "%d медиафайла"
 msgstr[2] "%d медиафайлов"
 
-#: src/Modules/Admin/Eyebrow.php:480
+#: src/Modules/Admin/Eyebrow.php:487
 msgid "No term"
 msgstr "Нет элементов таксономии"
 
 #. translators: %d is the number of terms.
-#: src/Modules/Admin/Eyebrow.php:484
+#: src/Modules/Admin/Eyebrow.php:491
 #, php-format
 msgid "%d term"
 msgid_plural "%d terms"
@@ -2660,7 +2660,7 @@ msgstr[1] "%d элемента таксономии"
 msgstr[2] "%d элементов таксономии"
 
 #. translators: %1$d is the number of pending comments, %2$d the number approved.
-#: src/Modules/Admin/Eyebrow.php:496
+#: src/Modules/Admin/Eyebrow.php:503
 #, php-format
 msgid "%1$d pending · %2$d approved"
 msgid_plural "%1$d pending · %2$d approved"
@@ -2669,7 +2669,7 @@ msgstr[1] "на утверждении: %1$d · одобрено: %2$d"
 msgstr[2] "на утверждении: %1$d · одобрено: %2$d"
 
 #. translators: %d is the number of approved comments.
-#: src/Modules/Admin/Eyebrow.php:503
+#: src/Modules/Admin/Eyebrow.php:510
 #, php-format
 msgid "%d approved comment"
 msgid_plural "%d approved comments"
@@ -2677,16 +2677,16 @@ msgstr[0] "%d одобренный комментарий"
 msgstr[1] "%d одобренных комментария"
 msgstr[2] "%d одобренных комментариев"
 
-#: src/Modules/Admin/Eyebrow.php:507
+#: src/Modules/Admin/Eyebrow.php:514
 msgid "No comments"
 msgstr "Без комментариев"
 
-#: src/Modules/Admin/Eyebrow.php:515
+#: src/Modules/Admin/Eyebrow.php:522
 msgid "No users"
 msgstr "Нет пользователей"
 
 #. translators: %1$d is the number of users, %2$d the number of distinct roles.
-#: src/Modules/Admin/Eyebrow.php:520
+#: src/Modules/Admin/Eyebrow.php:527
 #, php-format
 msgid "%1$d user · %2$d role"
 msgid_plural "%1$d users · %2$d roles"
@@ -2695,7 +2695,7 @@ msgstr[1] "%1$d пользователя · %2$d роли"
 msgstr[2] "%1$d пользователей · %2$d ролей"
 
 #. translators: %d is the number of users.
-#: src/Modules/Admin/Eyebrow.php:531
+#: src/Modules/Admin/Eyebrow.php:538
 #, php-format
 msgid "%d user"
 msgid_plural "%d users"
@@ -2703,12 +2703,12 @@ msgstr[0] "%d пользователь"
 msgstr[1] "%d пользователя"
 msgstr[2] "%d пользователей"
 
-#: src/Modules/Admin/Eyebrow.php:562
+#: src/Modules/Admin/Eyebrow.php:569
 msgid "No extension"
 msgstr "Нет плагинов"
 
 #. translators: %1$d is the number of active plugins, %2$d the number installed.
-#: src/Modules/Admin/Eyebrow.php:567
+#: src/Modules/Admin/Eyebrow.php:574
 #, php-format
 msgid "%1$d active out of %2$d installed"
 msgid_plural "%1$d active out of %2$d installed"
@@ -2717,7 +2717,7 @@ msgstr[1] "Активно %1$d из %2$d установленных"
 msgstr[2] "Активно %1$d из %2$d установленных"
 
 #. translators: %1$s is the active theme name, %2$d the total number of installed themes.
-#: src/Modules/Admin/Eyebrow.php:583
+#: src/Modules/Admin/Eyebrow.php:590
 #, php-format
 msgid "%1$s active · %2$d theme installed"
 msgid_plural "%1$s active · %2$d themes installed"
@@ -2726,13 +2726,13 @@ msgstr[1] "%1$s активна · установлено %2$d темы"
 msgstr[2] "%1$s активна · установлено %2$d тем"
 
 #. translators: %1$s is the post status label, %2$s a human-readable time difference (e.g. "3 hours").
-#: src/Modules/Admin/Eyebrow.php:614
+#: src/Modules/Admin/Eyebrow.php:621
 #, php-format
 msgid "%1$s · Modified %2$s ago"
 msgstr "%1$s · Изменено %2$s назад"
 
 #. translators: %1$d is the number of publications, %2$d the number of approved comments.
-#: src/Modules/Admin/Eyebrow.php:678
+#: src/Modules/Admin/Eyebrow.php:685
 #, php-format
 msgid "%1$d publication · %2$d approved comment"
 msgstr "Публикаций: %1$d · одобренных комментариев: %2$d"
@@ -2780,12 +2780,12 @@ msgid "Reorder"
 msgstr "Упорядочить"
 
 #: src/Modules/Admin/PostOrdering.php:217 src/Modules/Admin/Settings.php:343
-#: src/Modules/Admin/Tables/TablesReimagined.php:466
+#: src/Modules/Admin/Tables/TablesReimagined.php:489
 msgid "Drag to reorder"
 msgstr "Перетащите, чтобы изменить порядок"
 
 #: src/Modules/Admin/PostOrdering.php:264
-#: src/Modules/Admin/Tables/TablesReimagined.php:477
+#: src/Modules/Admin/Tables/TablesReimagined.php:500
 msgid "Reorder failed. Please refresh."
 msgstr "Не удалось изменить порядок. Обновите страницу."
 
@@ -2877,11 +2877,11 @@ msgstr "Конфигурации по ролям"
 msgid "Dashboard"
 msgstr "Консоль"
 
-#: src/Modules/Admin/Rail.php:839
+#: src/Modules/Admin/Rail.php:841
 msgid "Resize navigation"
 msgstr "Изменить ширину навигации"
 
-#: src/Modules/Admin/Rail.php:840
+#: src/Modules/Admin/Rail.php:842
 msgid "Toggle navigation width"
 msgstr "Переключить ширину навигации"
 
@@ -3525,154 +3525,154 @@ msgstr "Новые столбцы, добавленные плагином: %s."
 msgid "Hide the ones you do not need from the table gear."
 msgstr "Скройте ненужные через значок шестерёнки таблицы."
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:446
+#: src/Modules/Admin/Tables/TablesReimagined.php:469
 msgid "Trash"
 msgstr "Корзина"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:451
+#: src/Modules/Admin/Tables/TablesReimagined.php:474
 msgid "Select all"
 msgstr "Выделить всё"
 
 #. translators: %d = number of columns shown
-#: src/Modules/Admin/Tables/TablesReimagined.php:457
+#: src/Modules/Admin/Tables/TablesReimagined.php:480
 #, php-format
 msgid "%d columns"
 msgstr "Столбцов: %d"
 
 #. translators: %d = recommended maximum number of columns
-#: src/Modules/Admin/Tables/TablesReimagined.php:459
+#: src/Modules/Admin/Tables/TablesReimagined.php:482
 #, php-format
 msgid "%d recommended max for readability"
 msgstr "Рекомендуется не больше %d для удобства чтения"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:462
+#: src/Modules/Admin/Tables/TablesReimagined.php:485
 msgid "Expand"
 msgstr "Развернуть"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:463
+#: src/Modules/Admin/Tables/TablesReimagined.php:486
 msgid "Collapse"
 msgstr "Свернуть"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:464
+#: src/Modules/Admin/Tables/TablesReimagined.php:487
 msgid "Move up"
 msgstr "Переместить вверх"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:465
+#: src/Modules/Admin/Tables/TablesReimagined.php:488
 msgid "Move down"
 msgstr "Переместить вниз"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:468
+#: src/Modules/Admin/Tables/TablesReimagined.php:491
 msgid "Plugin action"
 msgstr "Действие плагина"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:470
+#: src/Modules/Admin/Tables/TablesReimagined.php:493
 msgid "Filters"
 msgstr "Фильтры"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:471
+#: src/Modules/Admin/Tables/TablesReimagined.php:494
 msgid "Reset all"
 msgstr "Сбросить всё"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:472
+#: src/Modules/Admin/Tables/TablesReimagined.php:495
 msgid "selected"
 msgstr "выбрано"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:474
+#: src/Modules/Admin/Tables/TablesReimagined.php:497
 msgid "Add New"
 msgstr "Добавить"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:475
+#: src/Modules/Admin/Tables/TablesReimagined.php:498
 msgid "Search…"
 msgstr "Поиск…"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:478
+#: src/Modules/Admin/Tables/TablesReimagined.php:501
 msgid "Home"
 msgstr "Главная"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:484
+#: src/Modules/Admin/Tables/TablesReimagined.php:507
 msgid "Slug"
 msgstr "Ярлык"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:485
+#: src/Modules/Admin/Tables/TablesReimagined.php:508
 msgid "Status"
 msgstr "Статус"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:486
+#: src/Modules/Admin/Tables/TablesReimagined.php:509
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:142
 msgid "Date"
 msgstr "Дата"
 
 #. translators: %s = column names added since the last visit
-#: src/Modules/Admin/Tables/TablesReimagined.php:490
+#: src/Modules/Admin/Tables/TablesReimagined.php:513
 #, php-format
 msgid "New columns: %s"
 msgstr "Новые столбцы: %s"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:494
+#: src/Modules/Admin/Tables/TablesReimagined.php:517
 msgid "Sort"
 msgstr "Сортировка"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:495
+#: src/Modules/Admin/Tables/TablesReimagined.php:518
 msgid "Sorted ascending"
 msgstr "По возрастанию"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:496
+#: src/Modules/Admin/Tables/TablesReimagined.php:519
 msgid "Sorted descending"
 msgstr "По убыванию"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:499
+#: src/Modules/Admin/Tables/TablesReimagined.php:522
 msgid "Update"
 msgstr "Обновить"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:500
+#: src/Modules/Admin/Tables/TablesReimagined.php:523
 msgid "Updating…"
 msgstr "Обновление…"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:501
+#: src/Modules/Admin/Tables/TablesReimagined.php:524
 msgid "Updated"
 msgstr "Обновлено"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:502
+#: src/Modules/Admin/Tables/TablesReimagined.php:525
 msgid "Update failed"
 msgstr "Ошибка обновления"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:504
+#: src/Modules/Admin/Tables/TablesReimagined.php:527
 msgid "1 update available"
 msgstr "Доступно 1 обновление"
 
 #. translators: %d = number of plugins with an update available
-#: src/Modules/Admin/Tables/TablesReimagined.php:506
+#: src/Modules/Admin/Tables/TablesReimagined.php:529
 #, php-format
 msgid "%d updates available"
 msgstr "Доступно обновлений: %d"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:507
+#: src/Modules/Admin/Tables/TablesReimagined.php:530
 msgid "Update all"
 msgstr "Обновить все"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:508
+#: src/Modules/Admin/Tables/TablesReimagined.php:531
 msgid "Auto-updates"
 msgstr "Автообновления"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:509
+#: src/Modules/Admin/Tables/TablesReimagined.php:532
 msgid "More"
 msgstr "Ещё"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:510
+#: src/Modules/Admin/Tables/TablesReimagined.php:533
 msgid "No plugin matches your search."
 msgstr "Нет плагинов, соответствующих запросу."
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:511
+#: src/Modules/Admin/Tables/TablesReimagined.php:534
 msgctxt "plugins list group"
 msgid "Active"
 msgstr "Активные"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:512
+#: src/Modules/Admin/Tables/TablesReimagined.php:535
 msgctxt "plugins list group"
 msgid "Inactive"
 msgstr "Неактивные"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:513
+#: src/Modules/Admin/Tables/TablesReimagined.php:536
 msgctxt "one plugin"
 msgid "Inactive"
 msgstr "Неактивен"

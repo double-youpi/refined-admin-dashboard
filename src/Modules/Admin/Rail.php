@@ -660,7 +660,9 @@ JS;
 		$logo_url   = $settings->logo_url();
 		$dashboard  = esc_url( admin_url( 'index.php' ) );
 		$home_label = esc_attr__( 'Dashboard', 'doubleyoupi-refined-admin-dashboard' );
-		$brand_name = esc_html__( 'Admin', 'doubleyoupi-refined-admin-dashboard' );
+		// A logo of one's own is the brand: it takes the rail's width and the
+		// "Admin" word steps aside (Adrian's request, 10/12/2026, RAD 1.2.7).
+		$brand_name = $logo_url ? '' : esc_html__( 'Admin', 'doubleyoupi-refined-admin-dashboard' );
 
 		$inner = $logo_url
 			? '<img src="' . esc_url( $logo_url ) . '" alt="" />'
@@ -668,11 +670,11 @@ JS;
 
 		// Concatenation (not heredoc: PluginCheck.CodeAnalysis.Heredoc.NotAllowed).
 		// Values escaped at insertion; $inner is markup built with esc_url above.
-		return '<a class="dy-rail-brand" href="' . esc_url( $dashboard ) . '"'
+		return '<a class="dy-rail-brand' . ( $logo_url ? ' dy-rail-brand--custom' : '' ) . '" href="' . esc_url( $dashboard ) . '"'
 			// The name starts with the visible text (WCAG 2.5.3, audit of 21/10/2026).
 			. ' aria-label="' . esc_attr( '' !== trim( $brand_name ) ? $brand_name . ', ' . $home_label : $home_label ) . '" title="' . esc_attr( $home_label ) . '">'
 			. '<span class="dy-rail-logo" aria-hidden="true">' . $inner . '</span>'
-			. '<span class="dy-rail-brand-name">' . esc_html( $brand_name ) . '</span>'
+			. ( '' !== $brand_name ? '<span class="dy-rail-brand-name">' . esc_html( $brand_name ) . '</span>' : '' )
 			. '</a>';
 	}
 

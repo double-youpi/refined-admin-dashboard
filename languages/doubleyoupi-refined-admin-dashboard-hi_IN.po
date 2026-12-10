@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-02T04:49:09+00:00\n"
+"POT-Creation-Date: 2026-12-10T11:13:33+00:00\n"
 "Language: hi_IN\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -217,7 +217,7 @@ msgstr "%s के साथ देखा गया"
 #: src/Admin/Feedback.php:404
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:404
 #: src/Modules/Admin/Settings.php:375
-#: src/Modules/Admin/Tables/TablesReimagined.php:491
+#: src/Modules/Admin/Tables/TablesReimagined.php:514
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:74
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:32
 msgid "Cancel"
@@ -467,7 +467,7 @@ msgid "In preparation"
 msgstr "तैयारी में"
 
 #: src/Admin/OverviewPage.php:654 src/Modules/Admin/Settings.php:1198
-#: src/Modules/Admin/Tables/TablesReimagined.php:480
+#: src/Modules/Admin/Tables/TablesReimagined.php:503
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:24
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:158
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:207
@@ -586,7 +586,7 @@ msgstr ""
 "फ़ोल्डर और संग्रह, ड्रैग एंड ड्रॉप, त्वरित पूर्वावलोकन, डुप्लिकेट और अनाथ फ़ाइलों की सफ़ाई, "
 "और अपलोड पर WebP/AVIF रूपांतरण।"
 
-#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:663
+#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:665
 msgid "Admin"
 msgstr "एडमिन"
 
@@ -605,22 +605,22 @@ msgid "Configure →"
 msgstr "कॉन्फ़िगर करें →"
 
 #: src/Modules/Admin/Admin.php:376
-#: src/Modules/Admin/Tables/TablesReimagined.php:454
+#: src/Modules/Admin/Tables/TablesReimagined.php:477
 msgid "Screen options"
 msgstr "स्क्रीन विकल्प"
 
 #: src/Modules/Admin/Admin.php:377
-#: src/Modules/Admin/Tables/TablesReimagined.php:455
+#: src/Modules/Admin/Tables/TablesReimagined.php:478
 msgid "Columns"
 msgstr "कॉलम"
 
 #: src/Modules/Admin/Admin.php:378
-#: src/Modules/Admin/Tables/TablesReimagined.php:460
+#: src/Modules/Admin/Tables/TablesReimagined.php:483
 msgid "Pagination"
 msgstr "पेजिनेशन"
 
 #: src/Modules/Admin/Admin.php:379
-#: src/Modules/Admin/Tables/TablesReimagined.php:461
+#: src/Modules/Admin/Tables/TablesReimagined.php:484
 msgid "Items per page"
 msgstr "प्रति पृष्ठ आइटम"
 
@@ -769,7 +769,7 @@ msgstr "वर्तमान स्क्रीन"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:366
 #: src/Modules/Admin/Dashboard/Widgets/Data/ContactWidget.php:50
-#: src/Modules/Admin/Tables/TablesReimagined.php:483
+#: src/Modules/Admin/Tables/TablesReimagined.php:506
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:148
 msgid "Title"
 msgstr "शीर्षक"
@@ -911,7 +911,7 @@ msgstr "नया डिस्पोज़िशन"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:403
 #: src/Modules/Admin/Settings.php:380 src/Modules/Admin/Settings.php:1138
-#: src/Modules/Admin/Tables/TablesReimagined.php:492
+#: src/Modules/Admin/Tables/TablesReimagined.php:515
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:167
 msgid "Save"
 msgstr "सहेजें"
@@ -971,14 +971,14 @@ msgid "Imported disposition"
 msgstr "आयातित डिस्पोज़िशन"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:421
-#: src/Modules/Admin/Tables/TablesReimagined.php:467
+#: src/Modules/Admin/Tables/TablesReimagined.php:490
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:40
 msgid "More actions"
 msgstr "अधिक क्रियाएँ"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:422
 #: src/Modules/Admin/Settings.php:770
-#: src/Modules/Admin/Tables/TablesReimagined.php:473
+#: src/Modules/Admin/Tables/TablesReimagined.php:496
 msgid "Apply"
 msgstr "लागू करें"
 
@@ -1757,7 +1757,7 @@ msgid "db"
 msgstr "db"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/EditListWidget.php:53
-#: src/Modules/Admin/Tables/TablesReimagined.php:481
+#: src/Modules/Admin/Tables/TablesReimagined.php:504
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:168
 msgid "Edit"
 msgstr "संपादित करें"
@@ -1813,7 +1813,7 @@ msgid "Title (optional)"
 msgstr "शीर्षक (वैकल्पिक)"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/EditListWidget.php:187
-#: src/Modules/Admin/Tables/TablesReimagined.php:476
+#: src/Modules/Admin/Tables/TablesReimagined.php:499
 msgid "All"
 msgstr "सभी"
 
@@ -1899,7 +1899,7 @@ msgstr ""
 "सबसे ज़्यादा इस्तेमाल होने वाली एडमिन क्रियाओं के लिए त्वरित बटन। ड्रॉपडाउन से जोड़ें।"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/QuickActionsWidget.php:72
-#: src/Modules/Admin/Tables/TablesReimagined.php:469
+#: src/Modules/Admin/Tables/TablesReimagined.php:492
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:210
 msgid "Actions"
 msgstr "क्रियाएँ"
@@ -1935,7 +1935,7 @@ msgstr "+ उपयोगकर्ता"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/QuickActionsWidget.php:134
 #: src/Modules/Admin/Dashboard/Widgets/Data/ShortcutsWidget.php:58
-#: src/Modules/Admin/Tables/TablesReimagined.php:488
+#: src/Modules/Admin/Tables/TablesReimagined.php:511
 msgid "Comments"
 msgstr "टिप्पणियाँ"
 
@@ -2077,7 +2077,7 @@ msgid "up to date"
 msgstr "अद्यतन"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/SiteStateWidget.php:84
-#: src/Modules/Admin/Tables/TablesReimagined.php:503
+#: src/Modules/Admin/Tables/TablesReimagined.php:526
 msgid "Update available"
 msgstr "अपडेट उपलब्ध"
 
@@ -2148,7 +2148,7 @@ msgstr "ड्राफ्ट"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/TodoWidget.php:67
 #: src/Modules/Admin/Editor/EditorReimagined.php:236
-#: src/Modules/Admin/Tables/TablesReimagined.php:442
+#: src/Modules/Admin/Tables/TablesReimagined.php:465
 msgid "Scheduled"
 msgstr "अनुसूचित"
 
@@ -2440,12 +2440,12 @@ msgid "Signatures must be an array."
 msgstr "हस्ताक्षर एक ऐरे होने चाहिए।"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:224
-#: src/Modules/Admin/Tables/TablesReimagined.php:449
+#: src/Modules/Admin/Tables/TablesReimagined.php:472
 msgid "Native view"
 msgstr "मूल दृश्य"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:225
-#: src/Modules/Admin/Tables/TablesReimagined.php:450
+#: src/Modules/Admin/Tables/TablesReimagined.php:473
 msgid "Redesigned view"
 msgstr "पुनः डिज़ाइन किया गया दृश्य"
 
@@ -2471,39 +2471,39 @@ msgid "Add a title"
 msgstr "शीर्षक जोड़ें"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:232
-#: src/Modules/Admin/Tables/TablesReimagined.php:452
+#: src/Modules/Admin/Tables/TablesReimagined.php:475
 msgid "Switch to native view"
 msgstr "मूल दृश्य पर स्विच करें"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:233
-#: src/Modules/Admin/Tables/TablesReimagined.php:453
+#: src/Modules/Admin/Tables/TablesReimagined.php:476
 msgid "Switch to redesigned view"
 msgstr "पुनः डिज़ाइन किए गए दृश्य पर स्विच करें"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:235
-#: src/Modules/Admin/Tables/TablesReimagined.php:441
+#: src/Modules/Admin/Tables/TablesReimagined.php:464
 msgid "Published"
 msgstr "प्रकाशित"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:237
 #: src/Modules/Admin/Editor/EditorReimagined.php:240
-#: src/Modules/Admin/Tables/TablesReimagined.php:443
+#: src/Modules/Admin/Tables/TablesReimagined.php:466
 msgid "Draft"
 msgstr "ड्राफ़्ट"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:238
-#: src/Modules/Admin/Tables/TablesReimagined.php:444
+#: src/Modules/Admin/Tables/TablesReimagined.php:467
 msgid "Pending"
 msgstr "लंबित"
 
 #: src/Modules/Admin/Editor/EditorReimagined.php:239
-#: src/Modules/Admin/Tables/TablesReimagined.php:445
+#: src/Modules/Admin/Tables/TablesReimagined.php:468
 msgid "Private"
 msgstr "निजी"
 
 #. translators: %1$d is the number of available modules, %2$d the number enabled.
 #. translators: %1$d = available modules, %2$d = enabled modules
-#: src/Modules/Admin/Eyebrow.php:232 src/Modules/Admin/Eyebrow.php:633
+#: src/Modules/Admin/Eyebrow.php:232 src/Modules/Admin/Eyebrow.php:640
 #, php-format
 msgid "%1$d module available · %2$d enabled"
 msgid_plural "%1$d modules available · %2$d enabled"
@@ -2516,12 +2516,12 @@ msgstr[1] "%1$d मॉड्यूल उपलब्ध · %2$d सक्रि
 msgid "%1$d modules available · %2$d enabled"
 msgstr "%1$d मॉड्यूल उपलब्ध · %2$d सक्रिय"
 
-#: src/Modules/Admin/Eyebrow.php:330
+#: src/Modules/Admin/Eyebrow.php:337
 msgid "No item"
 msgstr "कोई आइटम नहीं"
 
 #. translators: %d is the number of published items.
-#: src/Modules/Admin/Eyebrow.php:340
+#: src/Modules/Admin/Eyebrow.php:347
 #, php-format
 msgid "%d published"
 msgid_plural "%d published"
@@ -2529,7 +2529,7 @@ msgstr[0] "%d प्रकाशित"
 msgstr[1] "%d प्रकाशित"
 
 #. translators: %d is the number of drafts.
-#: src/Modules/Admin/Eyebrow.php:347
+#: src/Modules/Admin/Eyebrow.php:354
 #, php-format
 msgid "%d draft"
 msgid_plural "%d drafts"
@@ -2537,19 +2537,19 @@ msgstr[0] "%d ड्राफ्ट"
 msgstr[1] "%d ड्राफ्ट"
 
 #. translators: %1$d is the item count, %2$s an optional breakdown suffix (e.g. " · 3 published, 1 draft").
-#: src/Modules/Admin/Eyebrow.php:355
+#: src/Modules/Admin/Eyebrow.php:362
 #, php-format
 msgid "%1$d item%2$s"
 msgid_plural "%1$d items%2$s"
 msgstr[0] "%1$d आइटम%2$s"
 msgstr[1] "%1$d आइटम%2$s"
 
-#: src/Modules/Admin/Eyebrow.php:387
+#: src/Modules/Admin/Eyebrow.php:394
 msgid "No order"
 msgstr "कोई ऑर्डर नहीं"
 
 #. translators: %d is the number of completed orders.
-#: src/Modules/Admin/Eyebrow.php:395
+#: src/Modules/Admin/Eyebrow.php:402
 #, php-format
 msgid "%d completed"
 msgid_plural "%d completed"
@@ -2557,7 +2557,7 @@ msgstr[0] "%d पूर्ण"
 msgstr[1] "%d पूर्ण"
 
 #. translators: %d is the number of processing orders.
-#: src/Modules/Admin/Eyebrow.php:402
+#: src/Modules/Admin/Eyebrow.php:409
 #, php-format
 msgid "%d processing"
 msgid_plural "%d processing"
@@ -2565,31 +2565,31 @@ msgstr[0] "%d प्रक्रियाधीन"
 msgstr[1] "%d प्रक्रियाधीन"
 
 #. translators: %1$d is the order count, %2$s an optional breakdown suffix (e.g. " · 2 completed, 1 processing").
-#: src/Modules/Admin/Eyebrow.php:410
+#: src/Modules/Admin/Eyebrow.php:417
 #, php-format
 msgid "%1$d order%2$s"
 msgid_plural "%1$d orders%2$s"
 msgstr[0] "%1$d ऑर्डर%2$s"
 msgstr[1] "%1$d ऑर्डर%2$s"
 
-#: src/Modules/Admin/Eyebrow.php:450
+#: src/Modules/Admin/Eyebrow.php:457
 msgid "No media"
 msgstr "कोई मीडिया नहीं"
 
 #. translators: %d is the number of media items.
-#: src/Modules/Admin/Eyebrow.php:456
+#: src/Modules/Admin/Eyebrow.php:463
 #, php-format
 msgid "%d media"
 msgid_plural "%d media"
 msgstr[0] "%d मीडिया"
 msgstr[1] "%d मीडिया"
 
-#: src/Modules/Admin/Eyebrow.php:480
+#: src/Modules/Admin/Eyebrow.php:487
 msgid "No term"
 msgstr "कोई पद नहीं"
 
 #. translators: %d is the number of terms.
-#: src/Modules/Admin/Eyebrow.php:484
+#: src/Modules/Admin/Eyebrow.php:491
 #, php-format
 msgid "%d term"
 msgid_plural "%d terms"
@@ -2597,7 +2597,7 @@ msgstr[0] "%d पद"
 msgstr[1] "%d पद"
 
 #. translators: %1$d is the number of pending comments, %2$d the number approved.
-#: src/Modules/Admin/Eyebrow.php:496
+#: src/Modules/Admin/Eyebrow.php:503
 #, php-format
 msgid "%1$d pending · %2$d approved"
 msgid_plural "%1$d pending · %2$d approved"
@@ -2605,23 +2605,23 @@ msgstr[0] "%1$d लंबित · %2$d स्वीकृत"
 msgstr[1] "%1$d लंबित · %2$d स्वीकृत"
 
 #. translators: %d is the number of approved comments.
-#: src/Modules/Admin/Eyebrow.php:503
+#: src/Modules/Admin/Eyebrow.php:510
 #, php-format
 msgid "%d approved comment"
 msgid_plural "%d approved comments"
 msgstr[0] "%d अनुमोदित टिप्पणी"
 msgstr[1] "%d अनुमोदित टिप्पणियाँ"
 
-#: src/Modules/Admin/Eyebrow.php:507
+#: src/Modules/Admin/Eyebrow.php:514
 msgid "No comments"
 msgstr "कोई टिप्पणी नहीं"
 
-#: src/Modules/Admin/Eyebrow.php:515
+#: src/Modules/Admin/Eyebrow.php:522
 msgid "No users"
 msgstr "कोई उपयोगकर्ता नहीं"
 
 #. translators: %1$d is the number of users, %2$d the number of distinct roles.
-#: src/Modules/Admin/Eyebrow.php:520
+#: src/Modules/Admin/Eyebrow.php:527
 #, php-format
 msgid "%1$d user · %2$d role"
 msgid_plural "%1$d users · %2$d roles"
@@ -2629,19 +2629,19 @@ msgstr[0] "%1$d उपयोगकर्ता · %2$d भूमिका"
 msgstr[1] "%1$d उपयोगकर्ता · %2$d भूमिकाएँ"
 
 #. translators: %d is the number of users.
-#: src/Modules/Admin/Eyebrow.php:531
+#: src/Modules/Admin/Eyebrow.php:538
 #, php-format
 msgid "%d user"
 msgid_plural "%d users"
 msgstr[0] "%d उपयोगकर्ता"
 msgstr[1] "%d उपयोगकर्ता"
 
-#: src/Modules/Admin/Eyebrow.php:562
+#: src/Modules/Admin/Eyebrow.php:569
 msgid "No extension"
 msgstr "कोई एक्सटेंशन नहीं"
 
 #. translators: %1$d is the number of active plugins, %2$d the number installed.
-#: src/Modules/Admin/Eyebrow.php:567
+#: src/Modules/Admin/Eyebrow.php:574
 #, php-format
 msgid "%1$d active out of %2$d installed"
 msgid_plural "%1$d active out of %2$d installed"
@@ -2649,7 +2649,7 @@ msgstr[0] "%1$d सक्रिय / %2$d स्थापित"
 msgstr[1] "%1$d सक्रिय / %2$d स्थापित"
 
 #. translators: %1$s is the active theme name, %2$d the total number of installed themes.
-#: src/Modules/Admin/Eyebrow.php:583
+#: src/Modules/Admin/Eyebrow.php:590
 #, php-format
 msgid "%1$s active · %2$d theme installed"
 msgid_plural "%1$s active · %2$d themes installed"
@@ -2657,13 +2657,13 @@ msgstr[0] "%1$s सक्रिय · %2$d थीम स्थापित"
 msgstr[1] "%1$s सक्रिय · %2$d थीम स्थापित"
 
 #. translators: %1$s is the post status label, %2$s a human-readable time difference (e.g. "3 hours").
-#: src/Modules/Admin/Eyebrow.php:614
+#: src/Modules/Admin/Eyebrow.php:621
 #, php-format
 msgid "%1$s · Modified %2$s ago"
 msgstr "%1$s · %2$s पहले संशोधित"
 
 #. translators: %1$d is the number of publications, %2$d the number of approved comments.
-#: src/Modules/Admin/Eyebrow.php:678
+#: src/Modules/Admin/Eyebrow.php:685
 #, php-format
 msgid "%1$d publication · %2$d approved comment"
 msgstr "%1$d प्रकाशन · %2$d अनुमोदित टिप्पणी"
@@ -2710,12 +2710,12 @@ msgid "Reorder"
 msgstr "पुनः व्यवस्थित करें"
 
 #: src/Modules/Admin/PostOrdering.php:217 src/Modules/Admin/Settings.php:343
-#: src/Modules/Admin/Tables/TablesReimagined.php:466
+#: src/Modules/Admin/Tables/TablesReimagined.php:489
 msgid "Drag to reorder"
 msgstr "पुनः व्यवस्थित करने के लिए खींचें"
 
 #: src/Modules/Admin/PostOrdering.php:264
-#: src/Modules/Admin/Tables/TablesReimagined.php:477
+#: src/Modules/Admin/Tables/TablesReimagined.php:500
 msgid "Reorder failed. Please refresh."
 msgstr "पुनःक्रम विफल. कृपया रिफ़्रेश करें।"
 
@@ -2804,11 +2804,11 @@ msgstr "भूमिका के अनुसार कॉन्फ़िगर
 msgid "Dashboard"
 msgstr "डैशबोर्ड"
 
-#: src/Modules/Admin/Rail.php:839
+#: src/Modules/Admin/Rail.php:841
 msgid "Resize navigation"
 msgstr "नेविगेशन का आकार बदलें"
 
-#: src/Modules/Admin/Rail.php:840
+#: src/Modules/Admin/Rail.php:842
 msgid "Toggle navigation width"
 msgstr "नेविगेशन चौड़ाई बदलें"
 
@@ -3431,154 +3431,154 @@ msgstr "एक एक्सटेंशन ने नए कॉलम जोड�
 msgid "Hide the ones you do not need from the table gear."
 msgstr "जो नहीं चाहिए उन्हें तालिका के गियर से छिपाएँ।"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:446
+#: src/Modules/Admin/Tables/TablesReimagined.php:469
 msgid "Trash"
 msgstr "ट्रैश"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:451
+#: src/Modules/Admin/Tables/TablesReimagined.php:474
 msgid "Select all"
 msgstr "सभी चुनें"
 
 #. translators: %d = number of columns shown
-#: src/Modules/Admin/Tables/TablesReimagined.php:457
+#: src/Modules/Admin/Tables/TablesReimagined.php:480
 #, php-format
 msgid "%d columns"
 msgstr "%d कॉलम"
 
 #. translators: %d = recommended maximum number of columns
-#: src/Modules/Admin/Tables/TablesReimagined.php:459
+#: src/Modules/Admin/Tables/TablesReimagined.php:482
 #, php-format
 msgid "%d recommended max for readability"
 msgstr "%d पठनीयता के लिए अधिकतम अनुशंसित"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:462
+#: src/Modules/Admin/Tables/TablesReimagined.php:485
 msgid "Expand"
 msgstr "विस्तृत करें"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:463
+#: src/Modules/Admin/Tables/TablesReimagined.php:486
 msgid "Collapse"
 msgstr "संक्षिप्त करें"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:464
+#: src/Modules/Admin/Tables/TablesReimagined.php:487
 msgid "Move up"
 msgstr "ऊपर ले जाएँ"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:465
+#: src/Modules/Admin/Tables/TablesReimagined.php:488
 msgid "Move down"
 msgstr "नीचे ले जाएँ"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:468
+#: src/Modules/Admin/Tables/TablesReimagined.php:491
 msgid "Plugin action"
 msgstr "प्लगइन क्रिया"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:470
+#: src/Modules/Admin/Tables/TablesReimagined.php:493
 msgid "Filters"
 msgstr "फ़िल्टर"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:471
+#: src/Modules/Admin/Tables/TablesReimagined.php:494
 msgid "Reset all"
 msgstr "सभी रीसेट करें"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:472
+#: src/Modules/Admin/Tables/TablesReimagined.php:495
 msgid "selected"
 msgstr "चयनित"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:474
+#: src/Modules/Admin/Tables/TablesReimagined.php:497
 msgid "Add New"
 msgstr "नया जोड़ें"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:475
+#: src/Modules/Admin/Tables/TablesReimagined.php:498
 msgid "Search…"
 msgstr "खोजें…"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:478
+#: src/Modules/Admin/Tables/TablesReimagined.php:501
 msgid "Home"
 msgstr "होम"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:484
+#: src/Modules/Admin/Tables/TablesReimagined.php:507
 msgid "Slug"
 msgstr "स्लग"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:485
+#: src/Modules/Admin/Tables/TablesReimagined.php:508
 msgid "Status"
 msgstr "स्थिति"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:486
+#: src/Modules/Admin/Tables/TablesReimagined.php:509
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:142
 msgid "Date"
 msgstr "तारीख़"
 
 #. translators: %s = column names added since the last visit
-#: src/Modules/Admin/Tables/TablesReimagined.php:490
+#: src/Modules/Admin/Tables/TablesReimagined.php:513
 #, php-format
 msgid "New columns: %s"
 msgstr "नए कॉलम: %s"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:494
+#: src/Modules/Admin/Tables/TablesReimagined.php:517
 msgid "Sort"
 msgstr "क्रमबद्ध करें"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:495
+#: src/Modules/Admin/Tables/TablesReimagined.php:518
 msgid "Sorted ascending"
 msgstr "आरोही क्रम"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:496
+#: src/Modules/Admin/Tables/TablesReimagined.php:519
 msgid "Sorted descending"
 msgstr "अवरोही क्रम"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:499
+#: src/Modules/Admin/Tables/TablesReimagined.php:522
 msgid "Update"
 msgstr "अपडेट करें"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:500
+#: src/Modules/Admin/Tables/TablesReimagined.php:523
 msgid "Updating…"
 msgstr "अपडेट हो रहा है…"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:501
+#: src/Modules/Admin/Tables/TablesReimagined.php:524
 msgid "Updated"
 msgstr "अपडेट हो गया"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:502
+#: src/Modules/Admin/Tables/TablesReimagined.php:525
 msgid "Update failed"
 msgstr "अपडेट विफल"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:504
+#: src/Modules/Admin/Tables/TablesReimagined.php:527
 msgid "1 update available"
 msgstr "1 अपडेट उपलब्ध"
 
 #. translators: %d = number of plugins with an update available
-#: src/Modules/Admin/Tables/TablesReimagined.php:506
+#: src/Modules/Admin/Tables/TablesReimagined.php:529
 #, php-format
 msgid "%d updates available"
 msgstr "%d अपडेट उपलब्ध"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:507
+#: src/Modules/Admin/Tables/TablesReimagined.php:530
 msgid "Update all"
 msgstr "सभी अपडेट करें"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:508
+#: src/Modules/Admin/Tables/TablesReimagined.php:531
 msgid "Auto-updates"
 msgstr "ऑटो-अपडेट"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:509
+#: src/Modules/Admin/Tables/TablesReimagined.php:532
 msgid "More"
 msgstr "अधिक"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:510
+#: src/Modules/Admin/Tables/TablesReimagined.php:533
 msgid "No plugin matches your search."
 msgstr "आपकी खोज से कोई प्लगइन मेल नहीं खाता।"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:511
+#: src/Modules/Admin/Tables/TablesReimagined.php:534
 msgctxt "plugins list group"
 msgid "Active"
 msgstr "सक्रिय"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:512
+#: src/Modules/Admin/Tables/TablesReimagined.php:535
 msgctxt "plugins list group"
 msgid "Inactive"
 msgstr "निष्क्रिय"
 
-#: src/Modules/Admin/Tables/TablesReimagined.php:513
+#: src/Modules/Admin/Tables/TablesReimagined.php:536
 msgctxt "one plugin"
 msgid "Inactive"
 msgstr "निष्क्रिय"

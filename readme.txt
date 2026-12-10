@@ -2,9 +2,9 @@
 Contributors: doubleyoupi
 Tags: admin theme, dark mode, admin menu, dashboard, dark theme
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.6
+Stable tag: 1.2.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,7 +103,7 @@ No. This plugin includes the whole media library: folders, collections, the deta
 
 = I don't like the WordPress 7 admin. Does this change it? =
 
-Yes. It redraws every admin screen, in dark or light, and it is tested up to WordPress 7.1. Deactivate it and the admin is back as it was before.
+Yes. It redraws every admin screen, in dark or light, and it is tested up to WordPress 7.2. Deactivate it and the admin is back as it was before.
 
 = Does it have a dark mode for the whole admin? =
 
@@ -189,6 +189,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.2.7 =
+* Fix: WooCommerce orders kept in posts (High-Performance Order Storage off) get the redesigned order view too: customer name and order number instead of "Preview" on every row, order status labels and order columns.
+* New: in the redesigned order list, columns added by other plugins are shown and can be hidden or shown from the column settings, like the others; the choice is kept.
+* Change: with a logo of your own, the logo uses the width of the left menu and the "Admin" label is no longer shown; the login page footer shows your site name instead of Double Youpï.
+* Fix: the order list counter showed "No item" when orders are kept in posts; order list columns no longer shift when one is hidden or the window is narrow.
+
 = 1.2.6 =
 * New: Reorganize gets "Move to…" on every entry and sub-page, to send it to another group without dragging; the board scrolls by itself while dragging near its edges.
 * New: Reorganize can fold an entry's pages, or all of them with "Collapse all", to see every group at once.
@@ -209,12 +215,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 = 1.2.2 =
 * Fix: WS Form: the form editor's header (form name, Save, Publish) and its fields panel are no longer covered by the top bars.
 
-= 1.2.1 =
-* Fix: ACF and Secure Custom Fields: the Save button is back on the screens that edit a post type, a taxonomy or an options page. Only field groups kept it.
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.2.7 =
+WooCommerce orders kept in posts get the redesigned order view; other plugins' order columns are shown. A logo of your own takes the menu's width.
 
 = 1.2.6 =
 Reorganize: "Move to…", folding, and moves that stay put after saving. Permalink editing fixed in the classic editor.
@@ -230,6 +236,3 @@ A shorter changelog in the readme; the full history moves to changelog.txt.
 
 = 1.2.2 =
 WS Form: the form editor's header and Save button are visible again.
-
-= 1.2.1 =
-ACF: the Save button is back on post types, taxonomies and options pages.
