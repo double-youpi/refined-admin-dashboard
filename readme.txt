@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu, dashboard, dark theme
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.7
+Stable tag: 1.2.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -189,6 +189,9 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.2.8 =
+* Fix: text pasted into a dashboard Note (or a screen's title and paragraph) from Word, Google Keep or another document no longer brings its own colour along; it takes the dashboard's, so it stays readable in the dark theme.
+
 = 1.2.7 =
 * Fix: WooCommerce orders kept in posts (High-Performance Order Storage off) get the redesigned order view too: customer name and order number instead of "Preview" on every row, order status labels and order columns.
 * New: in the redesigned order list, columns added by other plugins are shown and can be hidden or shown from the column settings, like the others; the choice is kept.
@@ -212,12 +215,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 = 1.2.3 =
 * Change: this readme lists the latest versions only; the complete history is in changelog.txt, in the plugin folder, and on GitHub.
 
-= 1.2.2 =
-* Fix: WS Form: the form editor's header (form name, Save, Publish) and its fields panel are no longer covered by the top bars.
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.2.8 =
+Text pasted into a dashboard Note stays readable in the dark theme.
 
 = 1.2.7 =
 WooCommerce orders kept in posts get the redesigned order view; other plugins' order columns are shown. A logo of your own takes the menu's width.
@@ -233,6 +236,3 @@ The Trash shows titles again in the redesigned lists.
 
 = 1.2.3 =
 A shorter changelog in the readme; the full history moves to changelog.txt.
-
-= 1.2.2 =
-WS Form: the form editor's header and Save button are visible again.

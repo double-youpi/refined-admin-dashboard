@@ -2,6 +2,9 @@
 
 == Changelog ==
 
+= 1.2.8 =
+* Fix: text pasted into a dashboard Note (or a screen's title and paragraph) from Word, Google Keep or another document no longer brings its own colour along; it takes the dashboard's, so it stays readable in the dark theme.
+
 = 1.2.7 =
 * Fix: WooCommerce orders kept in posts (High-Performance Order Storage off) get the redesigned order view too: customer name and order number instead of "Preview" on every row, order status labels and order columns.
 * New: in the redesigned order list, columns added by other plugins are shown and can be hidden or shown from the column settings, like the others; the choice is kept.

@@ -3986,6 +3986,32 @@
 	// body in place), without going through the Customize panel. Reserved for
 	// users who can customize. Silent save on blur.
 	// ============================================================
+	// Paste as plain text into an editable field: these fields only keep
+	// text, and text pasted from Word or Keep brought its black colour along,
+	// unreadable on a dark background until a reload (RAD 1.2.8). One line
+	// for titles.
+	function plainPaste(el, singleLine) {
+		el.addEventListener('paste', (e) => {
+			const cd = e.clipboardData || window.clipboardData;
+			if (!cd) return;
+			e.preventDefault();
+			let text = cd.getData('text/plain') || '';
+			if (singleLine) text = text.replace(/\s*\n+\s*/g, ' ');
+			if (document.execCommand && document.execCommand('insertText', false, text)) return;
+			const sel = window.getSelection();
+			if (!sel || !sel.rangeCount) return;
+			const range = sel.getRangeAt(0);
+			range.deleteContents();
+			const node = document.createTextNode(text);
+			range.insertNode(node);
+			range.setStartAfter(node);
+			range.collapse(true);
+			sel.removeAllRanges();
+			sel.addRange(range);
+			el.dispatchEvent(new Event('input', { bubbles: true }));
+		});
+	}
+
 	const NoteEdit = {
 		init() {
 			if (!state.canCustomize || !dom.root) return;
@@ -4022,6 +4048,7 @@
 			const save = Util.debounce(() => this.save(slot), 500);
 			[titleEl, bodyEl].forEach(el => {
 				if (!el) return;
+				plainPaste(el, el === titleEl);
 				el.addEventListener('input', save);
 				el.addEventListener('blur', () => this.save(slot));
 			});
@@ -4152,6 +4179,7 @@
 			if (!el || el.dataset.steBound === '1') return;
 			el.dataset.steBound = '1';
 			const save = Util.debounce(() => this.save(screenEl), 280);
+			plainPaste(el, el.classList.contains('dy-dashboard__title'));
 			el.addEventListener('input', save);
 			el.addEventListener('blur', () => this.save(screenEl));
 		},
