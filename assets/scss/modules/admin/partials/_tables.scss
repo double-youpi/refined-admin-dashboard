@@ -169,6 +169,33 @@ body.dy-admin .tablenav br.clear { display: none; }
 // Safety net: the table holds a minimum width (set by JS) → it scrolls
 // horizontally instead of crushing cells into an unreadable mess.
 body.dy-admin .dy-table-wrapper.dy-cols-guarded { overflow-x: auto; }
+
+// ── WordPress 7.3 scroll viewport (`.wp-list-table-scroll`) ───────────
+// Inert before 7.3. The table keeps its own border, radius and paper: the
+// viewport loses WordPress's grey border and shadow, its edge fades take
+// the table's paper instead of white (white bars in the dark theme), and
+// its keyboard focus ring follows the accent (RAD 1.3.0).
+body.dy-admin .wp-list-table-scroll {
+  border: 0;
+  box-shadow: none;
+  border-radius: var(--dya-r-xl);
+}
+body.dy-admin .wp-list-table-scroll::before {
+  background-image: linear-gradient(to right, var(--dya-paper), transparent);
+}
+body.dy-admin .wp-list-table-scroll::after {
+  background-image: linear-gradient(to left, var(--dya-paper), transparent);
+}
+body.dy-admin.rtl .wp-list-table-scroll::before {
+  background-image: linear-gradient(to left, var(--dya-paper), transparent);
+}
+body.dy-admin.rtl .wp-list-table-scroll::after {
+  background-image: linear-gradient(to right, var(--dya-paper), transparent);
+}
+body.dy-admin .wp-list-table-scroll:focus-visible {
+  outline: 2px solid var(--dya-accent);
+  outline-offset: 2px;
+}
 // Column count indicator, injected at the end of .tablenav.top. Neutral by
 // default, RED beyond the recommended count (click → switches to reimagined view).
 body.dy-admin .dy-coltip {
@@ -400,7 +427,11 @@ body.dy-admin:has(.dy-subchipbar:not([hidden])) .wp-list-table thead {
 // container → the header overlaps the first rows (bug observed on native tables
 // that overflow: terms, etc.). In this specific context, thead is reverted to
 // normal flow (header at the top of the table, no offset).
-body.dy-admin .dy-cols-guarded .wp-list-table thead {
+// Same in WordPress 7.3's own scroll viewport (`.wp-list-table-scroll`,
+// `overflow-x: auto; overflow-y: hidden`), always present from 7.3 on: the
+// header landed over the first row (RAD 1.3.0).
+body.dy-admin .dy-cols-guarded .wp-list-table thead,
+body.dy-admin .wp-list-table-scroll > .wp-list-table thead {
   position: static !important;
   top: auto !important;
 }

@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-16T01:10:09+00:00\n"
+"POT-Creation-Date: 2026-12-16T10:53:36+00:00\n"
 "Language: de_DE\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -691,54 +691,54 @@ msgstr "Admin Columns behalten"
 msgid "Section navigation"
 msgstr "Bereichsnavigation"
 
-#: src/Modules/Admin/ColumnModel.php:709
+#: src/Modules/Admin/ColumnModel.php:729
 msgid "Theme Editor"
 msgstr "Theme-Editor"
 
-#: src/Modules/Admin/ColumnModel.php:710
+#: src/Modules/Admin/ColumnModel.php:730
 msgid "Plugin Editor"
 msgstr "Plugin-Editor"
 
-#: src/Modules/Admin/ColumnModel.php:711
+#: src/Modules/Admin/ColumnModel.php:731
 #: src/Modules/Admin/Dashboard/Widgets/Data/QuickActionsWidget.php:154
 #: src/Modules/Admin/Dashboard/Widgets/Data/ShortcutsWidget.php:68
 #: src/Modules/Admin/Dashboard/Widgets/Data/SiteHealthWidget.php:199
 msgid "Site Health"
 msgstr "Website-Zustand"
 
-#: src/Modules/Admin/ColumnModel.php:712
+#: src/Modules/Admin/ColumnModel.php:732
 #: src/Modules/Admin/Dashboard/Widgets/Data/SiteStateWidget.php:113
 #: src/Modules/Admin/Dashboard/Widgets/Data/TodoWidget.php:69
 msgid "Updates"
 msgstr "Aktualisierungen"
 
-#: src/Modules/Admin/ColumnModel.php:1049
+#: src/Modules/Admin/ColumnModel.php:1069
 msgid "Content"
 msgstr "Inhalt"
 
-#: src/Modules/Admin/ColumnModel.php:1050
+#: src/Modules/Admin/ColumnModel.php:1070
 msgid "Commerce"
 msgstr "Commerce"
 
-#: src/Modules/Admin/ColumnModel.php:1051
+#: src/Modules/Admin/ColumnModel.php:1071
 #: src/Modules/Admin/Dashboard/Widgets/Data/ShortcutsWidget.php:63
 msgid "Users"
 msgstr "Benutzer"
 
-#: src/Modules/Admin/ColumnModel.php:1052
+#: src/Modules/Admin/ColumnModel.php:1072
 msgid "Community"
 msgstr "Community"
 
-#: src/Modules/Admin/ColumnModel.php:1053
+#: src/Modules/Admin/ColumnModel.php:1073
 #: src/Modules/MediaLibrary/Settings.php:362
 msgid "Appearance"
 msgstr "Design"
 
-#: src/Modules/Admin/ColumnModel.php:1054 src/Modules/Admin/Settings.php:849
+#: src/Modules/Admin/ColumnModel.php:1074 src/Modules/Admin/Settings.php:849
 msgid "System"
 msgstr "System"
 
-#: src/Modules/Admin/ColumnModel.php:1055
+#: src/Modules/Admin/ColumnModel.php:1075
 msgid "Developer"
 msgstr "Entwickler"
 

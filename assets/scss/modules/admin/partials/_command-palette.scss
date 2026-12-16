@@ -130,6 +130,7 @@ body.dy-admin #wpadminbar {
 		#wp-admin-bar-command-palette {
 			.ab-item { padding: 0 !important; width: 40px; gap: 0; }
 			.ab-label { display: none; }
+			.ab-icon { width: 22px; height: 22px; }
 			.ab-icon::before { font-size: 22px; }
 			.ab-icon svg { width: 22px; height: 22px; }
 		}

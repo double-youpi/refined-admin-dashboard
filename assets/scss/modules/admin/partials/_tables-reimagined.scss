@@ -35,7 +35,10 @@
 
 // ── Reimagined mode: hide the native table, show the custom view ──────
 body.dy-admin.dy-tables-reimagined {
-  .wp-list-table { display: none; }
+  .wp-list-table,
+  // WordPress 7.3 scroll viewport around the table: hidden with it, or its
+  // border and fades stayed on screen (RAD 1.3.0).
+  .wp-list-table-scroll { display: none; }
   .dy-treimg { display: block; }
   // Native controls replaced by our bar (Direction A): statuses
   // (.subsubsub) → segmented; search (.search-box) → our field; top bar

@@ -269,6 +269,14 @@ html, body {
   height: 100%;
 }
 
+body.dy-admin .hidden,
+body.dy-admin.js .hide-if-js,
+body.dy-admin.js .wp-core-ui .hide-if-js,
+body.dy-admin.no-js .hide-if-no-js,
+body.dy-admin.no-js .wp-core-ui .hide-if-no-js {
+  display: none !important;
+}
+
 ::selection {
   background-color: var(--dya-line-color, var(--dya-line-content));
 }
@@ -722,6 +730,20 @@ body.dy-admin #wpadminbar .ab-icon svg {
   height: 14px;
 }
 
+body.dy-admin #wpadminbar .ab-icon.svg-icon {
+  overflow: visible;
+}
+
+@media screen and (max-width: 782px) {
+  body.dy-admin #wpadminbar .ab-icon.svg-icon svg {
+    width: 14px;
+    height: 14px;
+  }
+  body.dy-admin #wpadminbar #wp-admin-bar-command-palette .ab-icon.svg-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+}
 body.dy-admin #wpadminbar li:hover .ab-icon,
 body.dy-admin #wpadminbar li:hover .ab-icon::before,
 body.dy-admin #wpadminbar li.hover .ab-icon,
@@ -3242,6 +3264,10 @@ body.dy-admin #wpadminbar #wp-admin-bar-command-palette .ab-item:focus kbd {
   body.dy-admin #wpadminbar #wp-admin-bar-command-palette .ab-label {
     display: none;
   }
+  body.dy-admin #wpadminbar #wp-admin-bar-command-palette .ab-icon {
+    width: 22px;
+    height: 22px;
+  }
   body.dy-admin #wpadminbar #wp-admin-bar-command-palette .ab-icon::before {
     font-size: 22px;
   }
@@ -4463,6 +4489,33 @@ body.dy-admin .dy-table-wrapper.dy-cols-guarded {
   overflow-x: auto;
 }
 
+body.dy-admin .wp-list-table-scroll {
+  border: 0;
+  box-shadow: none;
+  border-radius: var(--dya-r-xl);
+}
+
+body.dy-admin .wp-list-table-scroll::before {
+  background-image: linear-gradient(to right, var(--dya-paper), transparent);
+}
+
+body.dy-admin .wp-list-table-scroll::after {
+  background-image: linear-gradient(to left, var(--dya-paper), transparent);
+}
+
+body.dy-admin.rtl .wp-list-table-scroll::before {
+  background-image: linear-gradient(to left, var(--dya-paper), transparent);
+}
+
+body.dy-admin.rtl .wp-list-table-scroll::after {
+  background-image: linear-gradient(to right, var(--dya-paper), transparent);
+}
+
+body.dy-admin .wp-list-table-scroll:focus-visible {
+  outline: 2px solid var(--dya-accent);
+  outline-offset: 2px;
+}
+
 body.dy-admin .dy-coltip {
   display: inline-flex;
   align-items: center;
@@ -4682,7 +4735,8 @@ body.dy-admin:has(.dy-subchipbar:not([hidden])) .wp-list-table thead {
   top: calc(var(--dya-chipbar-h) + 36px);
 }
 
-body.dy-admin .dy-cols-guarded .wp-list-table thead {
+body.dy-admin .dy-cols-guarded .wp-list-table thead,
+body.dy-admin .wp-list-table-scroll > .wp-list-table thead {
   position: static !important;
   top: auto !important;
 }
@@ -5525,7 +5579,8 @@ body.dy-admin .row-actions a[data-dy-primary="1"] {
     opacity: 0;
   }
 }
-body.dy-admin.dy-tables-reimagined .wp-list-table {
+body.dy-admin.dy-tables-reimagined .wp-list-table,
+body.dy-admin.dy-tables-reimagined .wp-list-table-scroll {
   display: none;
 }
 body.dy-admin.dy-tables-reimagined .dy-treimg {
@@ -24422,7 +24477,7 @@ body.dy-admin input[type=number]:focus-visible,
 body.dy-admin input[type=password]:focus-visible,
 body.dy-admin select:focus-visible,
 body.dy-admin textarea:focus-visible,
-body.dy-admin [tabindex]:focus-visible {
+body.dy-admin [tabindex]:not(.components-modal__frame):focus-visible {
   outline: 2px solid var(--dya-line-color, var(--dya-accent)) !important;
   outline-offset: 2px !important;
   box-shadow: none !important;

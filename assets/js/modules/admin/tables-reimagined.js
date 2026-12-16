@@ -3158,12 +3158,16 @@
     var n = countVisibleNativeCols();
     if (!n) return; // table hidden (reimagined mode) → nothing to do
     // (1) CONDITIONAL scroll rail (preserves sticky thead when it fits).
-    var wrapper = table.closest('.dy-table-wrapper');
+    // WordPress 7.3 scrolls the table itself (`.wp-list-table-scroll`): we
+    // only set the minimum width, its viewport does the scrolling.
+    var coreScroll = table.closest('.wp-list-table-scroll');
+    var wrapper = coreScroll || table.closest('.dy-table-wrapper');
     if (wrapper) {
       var need = 44 + Math.max(0, n - 1) * MINCOL_W;
       var avail = wrapper.clientWidth || wrapper.getBoundingClientRect().width;
-      if (need > avail + 1) { wrapper.classList.add('dy-cols-guarded'); table.style.minWidth = need + 'px'; }
-      else { wrapper.classList.remove('dy-cols-guarded'); table.style.minWidth = ''; }
+      var guard = need > avail + 1;
+      if (!coreScroll) wrapper.classList.toggle('dy-cols-guarded', guard);
+      table.style.minWidth = guard ? need + 'px' : '';
     }
     // (2) Native gear in the switchbar (built once).
     var bar = document.querySelector('.dy-treimg-switchbar');

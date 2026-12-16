@@ -64,6 +64,10 @@ final class LightIslands {
 		if (el.closest('.' + CLS) || el.matches(SKIP)) { return; }
 		var cs = getComputedStyle(el);
 		if (cs.display === 'none' || cs.visibility === 'hidden' || !light(cs.backgroundColor)) { return; }
+		// A gradient or an image paints over the colour: the ground is unknown,
+		// as in groundOf(). The dark banner of Gutenberg's new dashboard was
+		// taken for a light island and its text forced dark (RAD 1.3.0).
+		if (cs.backgroundImage && cs.backgroundImage !== 'none' && !/^url\("?data:image\/svg/.test(cs.backgroundImage)) { return; }
 		var r = el.getBoundingClientRect();
 		if (r.width < 160 || r.height < 40 || !el.textContent.trim()) { return; }
 		el.classList.add(CLS);

@@ -800,12 +800,17 @@
     // can be positioned relative to the TABLE, not relative to
     // a specific column cell. This keeps the gear visible even
     // when the user hides the Date column from the panel.
-    let tableWrapper = table.parentElement;
+    // WordPress 7.3 puts the table in its own scroll viewport
+    // (`.wp-list-table-scroll`): ours goes around it, not inside, so the
+    // redesigned view (anchored on our wrapper) stays out of its grid and
+    // its `overflow-y: hidden`, which clipped our menus (RAD 1.3.0).
+    const wrapTarget = table.closest('.wp-list-table-scroll') || table;
+    let tableWrapper = wrapTarget.parentElement;
     if (!tableWrapper || !tableWrapper.classList.contains('dy-table-wrapper')) {
       tableWrapper = document.createElement('div');
       tableWrapper.className = 'dy-table-wrapper';
-      table.parentNode.insertBefore(tableWrapper, table);
-      tableWrapper.appendChild(table);
+      wrapTarget.parentNode.insertBefore(tableWrapper, wrapTarget);
+      tableWrapper.appendChild(wrapTarget);
     }
     if (tableWrapper.querySelector(':scope > .dy-table-options')) return; // already injected
 

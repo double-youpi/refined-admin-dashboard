@@ -319,6 +319,18 @@ final class ColumnModel {
 		return $css;
 	}
 
+	/**
+	 * The SVG WordPress 7.2+ draws for a Dashicon in the admin menu, or ''.
+	 */
+	private static function admin_svg_for_dashicon( string $dashicon ): string {
+		if ( ! function_exists( 'wp_get_icon' ) || ! class_exists( '\\WP_Icons_Registry' )
+			|| ! method_exists( '\\WP_Icons_Registry', 'get_admin_icon_name_for_dashicon' ) ) {
+			return '';
+		}
+		$name = \WP_Icons_Registry::get_instance()->get_admin_icon_name_for_dashicon( $dashicon );
+		return is_string( $name ) && '' !== $name ? (string) wp_get_icon( $name, [ 'size' => 18 ] ) : '';
+	}
+
 	private static function native_icon_html( string $icon ): string {
 		$img   = '';
 		$class = ' dashicons-before';
@@ -340,6 +352,14 @@ final class ColumnModel {
 			} elseif ( str_starts_with( $icon, 'dashicons-' ) ) {
 				$img   = '<br />';
 				$class = ' dashicons-before ' . sanitize_html_class( $icon );
+				// WordPress 7.2 draws the Dashicons it has an SVG for as that SVG
+				// (`core-admin/*`): the rail shows the same icons as the native
+				// menu (RAD 1.3.0). Older versions keep the Dashicon.
+				$svg = self::admin_svg_for_dashicon( $icon );
+				if ( '' !== $svg ) {
+					$img   = $svg;
+					$class = ' dy-icon-api';
+				}
 			} elseif ( function_exists( 'wp_get_icon' ) && preg_match( '#^[a-z0-9_-]+/[a-z0-9_-]+$#i', $icon ) ) {
 				$svg = (string) wp_get_icon( $icon, [ 'size' => 18 ] );
 				if ( '' !== $svg ) {

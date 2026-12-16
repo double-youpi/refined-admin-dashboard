@@ -2,6 +2,14 @@
 
 == Changelog ==
 
+= 1.3.0 =
+* New: ready for WordPress 7.3. Its list tables scroll sideways inside their own frame: the redesigned lists stay outside it, and in the native view the header no longer covers the first row, the frame has no extra border and its edge fades follow the theme (no white bars in the dark theme).
+* New: in the native menu tree, WordPress's new SVG icons (WordPress 7.2+) replace the old Dashicons where WordPress has one.
+* Fix: elements WordPress hides stay hidden even when its stylesheets are moved into CSS layers, as the Gutenberg plugin is testing (a "Remove Site Icon" button showed with no icon).
+* Fix: dialogs no longer get a focus ring around the whole frame when they open.
+* Fix: a dark banner (Gutenberg's new dashboard) is no longer mistaken for a light block in the dark theme.
+* Fix: on small screens with WordPress 7.2, the site and search icons of the top bar are no longer cut.
+
 = 1.2.9 =
 * Fix: in the light theme, the left menu icons showed almost white and items of the top bar got a dark block on hover, with WordPress's default colour scheme ("Default", the scheme of new accounts since WordPress 7). The colour scheme no longer affects the redesigned admin.
 * Change: in the left menu, the label sits closer to its icon, and a label too long for one line wraps onto a second line instead of running under the section dot.

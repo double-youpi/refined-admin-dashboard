@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu, dashboard, dark theme
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.9
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -189,6 +189,14 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.3.0 =
+* New: ready for WordPress 7.3. Its list tables scroll sideways inside their own frame: the redesigned lists stay outside it, and in the native view the header no longer covers the first row, the frame has no extra border and its edge fades follow the theme (no white bars in the dark theme).
+* New: in the native menu tree, WordPress's new SVG icons (WordPress 7.2+) replace the old Dashicons where WordPress has one.
+* Fix: elements WordPress hides stay hidden even when its stylesheets are moved into CSS layers, as the Gutenberg plugin is testing (a "Remove Site Icon" button showed with no icon).
+* Fix: dialogs no longer get a focus ring around the whole frame when they open.
+* Fix: a dark banner (Gutenberg's new dashboard) is no longer mistaken for a light block in the dark theme.
+* Fix: on small screens with WordPress 7.2, the site and search icons of the top bar are no longer cut.
+
 = 1.2.9 =
 * Fix: in the light theme, the left menu icons showed almost white and items of the top bar got a dark block on hover, with WordPress's default colour scheme ("Default", the scheme of new accounts since WordPress 7). The colour scheme no longer affects the redesigned admin.
 * Change: in the left menu, the label sits closer to its icon, and a label too long for one line wraps onto a second line instead of running under the section dot.
@@ -215,12 +223,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 * Change: with WooCommerce, the Commerce section opens on what a shop is run with: Orders first, then Products, Customers, Analytics, Marketing and Payments, and "WooCommerce" (home, reports, settings, status) last. Orders and Customers are entries of their own instead of sitting under "WooCommerce".
 * Fix: WooCommerce Analytics and Marketing light their own entry, no longer "WooCommerce".
 
-= 1.2.4 =
-* Fix: in the redesigned lists, the Trash shows each item's title again; every row read "Restore".
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.3.0 =
+Ready for WordPress 7.3's scrolling list tables; WordPress's new menu icons in the native menu tree.
 
 = 1.2.9 =
 Light theme: readable menu icons and a clean top bar hover with WordPress's default colour scheme. The sub-menu bar stays on the SEOPress dashboard.
@@ -236,6 +244,3 @@ Reorganize: "Move to…", folding, and moves that stay put after saving. Permali
 
 = 1.2.5 =
 WooCommerce: Orders and Customers come first in the Commerce section.
-
-= 1.2.4 =
-The Trash shows titles again in the redesigned lists.

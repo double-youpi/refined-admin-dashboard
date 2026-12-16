@@ -9,6 +9,20 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; height: 100%; }
 
+// WordPress's hiding classes, restated here. Gutenberg is trying moving the
+// admin stylesheets into a CSS layer (`@layer wp-legacy`, experiment "Admin
+// design tokens"): a layered rule loses to any unlayered one, so our
+// `display` on buttons and fields showed what WordPress hides ("Remove Site
+// Icon" with no icon). Hiding classes must win (RAD 1.3.0). `.closed .inside`
+// keeps its own rule (_postbox.scss, with the folding animation).
+body.dy-admin .hidden,
+body.dy-admin.js .hide-if-js,
+body.dy-admin.js .wp-core-ui .hide-if-js,
+body.dy-admin.no-js .hide-if-no-js,
+body.dy-admin.no-js .wp-core-ui .hide-if-no-js {
+  display: none !important;
+}
+
 ::selection {
   background-color: var(--dya-line-color, var(--dya-line-content));
 }
