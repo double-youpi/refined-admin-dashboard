@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-16T10:53:36+00:00\n"
+"POT-Creation-Date: 2026-12-16T18:21:54+00:00\n"
 "Language: ru_RU\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
@@ -63,7 +63,7 @@ msgstr ""
 #: src/Modules/Admin/Dashboard/Widgets/Data/ToolkitWidget.php:120
 #: src/Modules/Admin/Editor/EditorReimagined.php:226
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:64
-#: src/Modules/MediaLibrary/MediaLibrary.php:210
+#: src/Modules/MediaLibrary/MediaLibrary.php:213
 msgid "Settings"
 msgstr "Настройки"
 
@@ -585,8 +585,8 @@ msgstr ""
 "навигация, обновлённые таблицы содержимого, тёмная тема и ваш фирменный "
 "стиль."
 
-#: src/Core/ModuleCatalog.php:49 src/Modules/MediaLibrary/MediaLibrary.php:141
-#: src/Modules/MediaLibrary/MediaLibrary.php:222
+#: src/Core/ModuleCatalog.php:49 src/Modules/MediaLibrary/MediaLibrary.php:144
+#: src/Modules/MediaLibrary/MediaLibrary.php:225
 msgid "Refined Media Library"
 msgstr "Refined Media Library"
 
@@ -598,7 +598,7 @@ msgstr ""
 "Папки и коллекции, перетаскивание, быстрый просмотр, очистка дубликатов и "
 "неиспользуемых медиафайлов, а также конвертация в WebP/AVIF при загрузке."
 
-#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:665
+#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:668
 msgid "Admin"
 msgstr "Admin"
 
@@ -636,11 +636,7 @@ msgstr "Разделение на страницы"
 msgid "Items per page"
 msgstr "Элементов на страницу"
 
-#: src/Modules/Admin/Admin.php:581
-msgid "Session"
-msgstr "Сеанс"
-
-#: src/Modules/Admin/Admin.php:583
+#: src/Modules/Admin/Admin.php:576
 msgid "Invert theme"
 msgstr "Переключить светлую или тёмную тему"
 
@@ -867,7 +863,7 @@ msgstr "Экспорт JSON"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:387
 #: src/Modules/Admin/Settings.php:1011
-#: src/Modules/MediaLibrary/MediaLibrary.php:218
+#: src/Modules/MediaLibrary/MediaLibrary.php:221
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:25
 msgid "Import"
 msgstr "Импорт"
@@ -2873,15 +2869,15 @@ msgstr "Общие макеты консоли и их роли"
 msgid "Configurations by role"
 msgstr "Конфигурации по ролям"
 
-#: src/Modules/Admin/Rail.php:662 src/Modules/Admin/Settings.php:1129
+#: src/Modules/Admin/Rail.php:665 src/Modules/Admin/Settings.php:1129
 msgid "Dashboard"
 msgstr "Консоль"
 
-#: src/Modules/Admin/Rail.php:841
+#: src/Modules/Admin/Rail.php:864
 msgid "Resize navigation"
 msgstr "Изменить ширину навигации"
 
-#: src/Modules/Admin/Rail.php:842
+#: src/Modules/Admin/Rail.php:865
 msgid "Toggle navigation width"
 msgstr "Переключить ширину навигации"
 
@@ -4391,11 +4387,11 @@ msgstr ""
 "Double Youpï Refined Media Library установлен и уступил место: активируйте "
 "его снова, если вам нужна только библиотека файлов без остального."
 
-#: src/Modules/MediaLibrary/MediaLibrary.php:142
+#: src/Modules/MediaLibrary/MediaLibrary.php:145
 msgid "Media Library"
 msgstr "Библиотека файлов"
 
-#: src/Modules/MediaLibrary/MediaLibrary.php:213
+#: src/Modules/MediaLibrary/MediaLibrary.php:216
 msgid "Unused media"
 msgstr "Неиспользуемые медиафайлы"
 

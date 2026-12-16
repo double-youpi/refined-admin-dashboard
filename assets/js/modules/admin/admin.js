@@ -279,6 +279,18 @@
   }
   syncLineBodyClass();
 
+  // ── 3bis. Custom logo of unknown size (SVG): centred when wide ──
+  // Rail::logo_shape() decides from the attachment's sizes; without
+  // them, the image is measured here (same ratio, RAD 1.3.1).
+  document.querySelectorAll('.dy-rail-brand--measure img').forEach(function (img) {
+    const decide = function () {
+      if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+        img.closest('.dy-rail-brand').classList.toggle('dy-rail-brand--wide', img.naturalWidth / img.naturalHeight >= 2);
+      }
+    };
+    if (img.complete) { decide(); } else { img.addEventListener('load', decide, { once: true }); }
+  });
+
   // ── 4. Resizable rail ────────────────────────────────
   // The rail's width is driven by the --dya-rail-w-current CSS variable.
   // It defaults to var(--dya-rail-w) (the fluid collapsed clamp) so on

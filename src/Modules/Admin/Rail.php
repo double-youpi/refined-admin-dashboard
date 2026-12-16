@@ -34,6 +34,9 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 final class Rail {
 
+	/** Width over height from which a custom logo is centred (see logo_shape; same value in admin.js). */
+	public const WIDE_LOGO_RATIO = 2.0;
+
 	/** Hides the native menu while the page parses (see output_rail_template()). */
 	private const PRE_PAINT_CSS = 'body.js #adminmenuwrap{visibility:hidden}body.js #adminmenuwrap.dy-admin-ready{visibility:visible}';
 
@@ -670,12 +673,32 @@ JS;
 
 		// Concatenation (not heredoc: PluginCheck.CodeAnalysis.Heredoc.NotAllowed).
 		// Values escaped at insertion; $inner is markup built with esc_url above.
-		return '<a class="dy-rail-brand' . ( $logo_url ? ' dy-rail-brand--custom' : '' ) . '" href="' . esc_url( $dashboard ) . '"'
+		$classes = 'dy-rail-brand';
+		if ( $logo_url ) {
+			$shape    = self::logo_shape( $settings->logo_id() );
+			$classes .= ' dy-rail-brand--custom' . ( 'wide' === $shape ? ' dy-rail-brand--wide' : '' ) . ( '' === $shape ? ' dy-rail-brand--measure' : '' );
+		}
+
+		return '<a class="' . esc_attr( $classes ) . '" href="' . esc_url( $dashboard ) . '"'
 			// The name starts with the visible text (WCAG 2.5.3, audit of 21/10/2026).
 			. ' aria-label="' . esc_attr( '' !== trim( $brand_name ) ? $brand_name . ', ' . $home_label : $home_label ) . '" title="' . esc_attr( $home_label ) . '">'
 			. '<span class="dy-rail-logo" aria-hidden="true">' . $inner . '</span>'
 			. ( '' !== $brand_name ? '<span class="dy-rail-brand-name">' . esc_html( $brand_name ) . '</span>' : '' )
 			. '</a>';
+	}
+
+	/**
+	 * A logo at least twice as wide as tall is centred in the open rail
+	 * (Raphaël, RAD 1.3.1); a squarer one stays on the icons' axis.
+	 * 'wide' or 'narrow' from the attachment's sizes; '' when they are
+	 * unknown (an SVG, a logo without attachment): admin.js measures it.
+	 */
+	private static function logo_shape( int $logo_id ): string {
+		$src = $logo_id > 0 ? wp_get_attachment_image_src( $logo_id, 'full' ) : false;
+		if ( ! is_array( $src ) || empty( $src[1] ) || empty( $src[2] ) || (int) $src[1] <= 1 || (int) $src[2] <= 1 ) {
+			return '';
+		}
+		return ( (int) $src[1] / (int) $src[2] ) >= self::WIDE_LOGO_RATIO ? 'wide' : 'narrow';
 	}
 
 	public static function default_logo_svg(): string {

@@ -34,7 +34,9 @@ body.dy-admin #adminmenuwrap {
   gap: 2px;
   z-index: 25;
   overflow-y: auto;
-  overflow-x: visible;           // drag handle hit area sticks out
+  // `visible` beside `auto` computes to `auto`: the handle's hit area
+  // sticking out made the rail scroll sideways (RAD 1.3.1). It now stays inside.
+  overflow-x: hidden;
   width: var(--dya-rail-w-current);
 
   &::-webkit-scrollbar { width: 0; }
@@ -151,6 +153,11 @@ body.dy-admin .dy-rail-brand--custom .dy-rail-logo {
   border-radius: 0;
 }
 body.dy-admin .dy-rail-brand--custom .dy-rail-logo img { object-position: left center; }
+// A wide logo (twice as wide as tall, Rail::logo_shape) sits in the middle
+// of the open rail (RAD 1.3.1); a squarer one stays on the icons' axis.
+// Collapsed, the box is the size of the logo tile: centring changes nothing.
+body.dy-admin .dy-rail-brand--wide .dy-rail-logo { justify-content: center; }
+body.dy-admin .dy-rail-brand--wide .dy-rail-logo img { object-position: center; }
 body.dy-admin .dy-rail-brand--custom:hover .dy-rail-logo,
 body.dy-admin .dy-rail-brand--custom:active .dy-rail-logo { transform: none; }
 
@@ -242,7 +249,7 @@ body.dy-admin #adminmenu li.menu-top > a {
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  gap: 14px;
+  gap: 10px;
   width: max(var(--dya-rail-icon-tile), calc(100% - var(--dya-rail-gutter) * 2));
   height: var(--dya-rail-icon-tile);
   padding: 0;
@@ -494,9 +501,9 @@ body.dy-admin #adminmenu li.menu-top > a .wp-menu-name {
   text-transform: none;
   flex: 1;
   min-width: 0;
-  // Left: 6px after the row's 14px gap (Raphaël, 16/12/2026; it was 20px).
+  // Left: 4px after the row's 10px gap (Raphaël, RAD 1.3.1; 20px, then 14 + 6).
   // Right: room for the section dot (5px, 10px from the edge).
-  padding: 0 22px 0 6px;
+  padding: 0 20px 0 4px;
   opacity: clamp(0,
             (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) /
             (var(--dya-rail-label-fade-end) - var(--dya-rail-label-fade-start)),
@@ -639,19 +646,18 @@ body.dy-admin #adminmenu li.dy-rail-divider.is-spacer {
 
 // ── Drag handle on the right edge ──────────────────────
 // Invisible at rest, a 2px accent line shows on hover or while
-// actively resizing. Hit area extends ±10px so the handle is
-// easy to grab without false-positive clicks inside the rail.
+// actively resizing. A 14px hit area along the rail's right edge.
 body.dy-admin .dy-rail-handle {
   position: absolute;
   top: 0;
-  right: -10px;
+  right: 0;
   bottom: 0;
-  width: 24px;            // 4px line + 10px each side hit area
+  width: 14px;            // inside the rail, which clips sideways; line at the edge
   cursor: col-resize;
   z-index: 30;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-end;
   pointer-events: auto;
   background: transparent;
   border: 0;

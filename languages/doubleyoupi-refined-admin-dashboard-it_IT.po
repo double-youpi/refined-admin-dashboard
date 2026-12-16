@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-16T10:53:36+00:00\n"
+"POT-Creation-Date: 2026-12-16T18:21:54+00:00\n"
 "Language: it_IT\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -60,7 +60,7 @@ msgstr ""
 #: src/Modules/Admin/Dashboard/Widgets/Data/ToolkitWidget.php:120
 #: src/Modules/Admin/Editor/EditorReimagined.php:226
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:64
-#: src/Modules/MediaLibrary/MediaLibrary.php:210
+#: src/Modules/MediaLibrary/MediaLibrary.php:213
 msgid "Settings"
 msgstr "Impostazioni"
 
@@ -583,8 +583,8 @@ msgstr ""
 "intelligente, navigazione rivista, tabelle dei contenuti ridisegnate, "
 "modalità scura e il tuo brand."
 
-#: src/Core/ModuleCatalog.php:49 src/Modules/MediaLibrary/MediaLibrary.php:141
-#: src/Modules/MediaLibrary/MediaLibrary.php:222
+#: src/Core/ModuleCatalog.php:49 src/Modules/MediaLibrary/MediaLibrary.php:144
+#: src/Modules/MediaLibrary/MediaLibrary.php:225
 msgid "Refined Media Library"
 msgstr "Refined Media Library"
 
@@ -596,7 +596,7 @@ msgstr ""
 "Cartelle e raccolte, drag & drop, anteprima rapida, pulizia di duplicati e "
 "file orfani, più conversione WebP/AVIF al caricamento."
 
-#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:665
+#: src/Modules/Admin/Admin.php:134 src/Modules/Admin/Rail.php:668
 msgid "Admin"
 msgstr "Admin"
 
@@ -635,11 +635,7 @@ msgstr "Impaginazione"
 msgid "Items per page"
 msgstr "Elementi per pagina"
 
-#: src/Modules/Admin/Admin.php:581
-msgid "Session"
-msgstr "Sessione"
-
-#: src/Modules/Admin/Admin.php:583
+#: src/Modules/Admin/Admin.php:576
 msgid "Invert theme"
 msgstr "Inverti il tema"
 
@@ -866,7 +862,7 @@ msgstr "Esporta JSON"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:387
 #: src/Modules/Admin/Settings.php:1011
-#: src/Modules/MediaLibrary/MediaLibrary.php:218
+#: src/Modules/MediaLibrary/MediaLibrary.php:221
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:25
 msgid "Import"
 msgstr "Importa"
@@ -2848,15 +2844,15 @@ msgstr "Disposizioni condivise della bacheca e i loro ruoli"
 msgid "Configurations by role"
 msgstr "Configurazioni per ruolo"
 
-#: src/Modules/Admin/Rail.php:662 src/Modules/Admin/Settings.php:1129
+#: src/Modules/Admin/Rail.php:665 src/Modules/Admin/Settings.php:1129
 msgid "Dashboard"
 msgstr "Bacheca"
 
-#: src/Modules/Admin/Rail.php:841
+#: src/Modules/Admin/Rail.php:864
 msgid "Resize navigation"
 msgstr "Ridimensiona la navigazione"
 
-#: src/Modules/Admin/Rail.php:842
+#: src/Modules/Admin/Rail.php:865
 msgid "Toggle navigation width"
 msgstr "Cambia larghezza della navigazione"
 
@@ -4378,11 +4374,11 @@ msgstr ""
 "Double Youpï Refined Media Library è installato e si è fatto da parte: "
 "riattivalo se vuoi la libreria multimediale senza il resto."
 
-#: src/Modules/MediaLibrary/MediaLibrary.php:142
+#: src/Modules/MediaLibrary/MediaLibrary.php:145
 msgid "Media Library"
 msgstr "Libreria multimediale"
 
-#: src/Modules/MediaLibrary/MediaLibrary.php:213
+#: src/Modules/MediaLibrary/MediaLibrary.php:216
 msgid "Unused media"
 msgstr "Media inutilizzati"
 

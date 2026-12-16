@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu, dashboard, dark theme
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -189,6 +189,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.3.1 =
+* Change: a more compact left menu on wide screens: lower rows, the icon closer to its label, slimmer side margins.
+* Change: a wide logo of your own (twice as wide as tall or more) is centred in the open menu; a squarer one stays aligned with the icons.
+* Fix: the left menu no longer scrolls sideways.
+* Change: the login page is lighter. The small site label at the top left is gone, and with a logo of your own, the logo alone names the site (no site name under it).
+
 = 1.3.0 =
 * New: ready for WordPress 7.3. Its list tables scroll sideways inside their own frame: the redesigned lists stay outside it, and in the native view the header no longer covers the first row, the frame has no extra border and its edge fades follow the theme (no white bars in the dark theme).
 * New: in the native menu tree, WordPress's new SVG icons (WordPress 7.2+) replace the old Dashicons where WordPress has one.
@@ -219,13 +225,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 * Fix: in the redesigned classic editor, the permalink "Edit" button works again, for every content type; on new content the permalink shows as soon as WordPress creates it.
 * Fix: in the redesigned lists, columns from other plugins keep their own styling (the SEOPress score ring showed empty and made rows very tall).
 
-= 1.2.5 =
-* Change: with WooCommerce, the Commerce section opens on what a shop is run with: Orders first, then Products, Customers, Analytics, Marketing and Payments, and "WooCommerce" (home, reports, settings, status) last. Orders and Customers are entries of their own instead of sitting under "WooCommerce".
-* Fix: WooCommerce Analytics and Marketing light their own entry, no longer "WooCommerce".
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.3.1 =
+A more compact left menu, a centred wide logo, and a lighter login page.
 
 = 1.3.0 =
 Ready for WordPress 7.3's scrolling list tables; WordPress's new menu icons in the native menu tree.
@@ -241,6 +246,3 @@ WooCommerce orders kept in posts get the redesigned order view; other plugins' o
 
 = 1.2.6 =
 Reorganize: "Move to…", folding, and moves that stay put after saving. Permalink editing fixed in the classic editor.
-
-= 1.2.5 =
-WooCommerce: Orders and Customers come first in the Commerce section.

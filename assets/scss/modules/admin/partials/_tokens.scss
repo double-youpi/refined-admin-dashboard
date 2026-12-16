@@ -209,7 +209,8 @@
   // Small-screen overrides live in _responsive.scss.
   --dya-rail-w:           clamp(64px, 4.8vw, 96px);
   --dya-rail-w-tight:     clamp(56px, 4.2vw, 86px);
-  --dya-rail-icon-tile:   clamp(40px, 2.9vw, 58px);
+  // Capped at 48px (RAD 1.3.1, Raphaël): 58px made tall rows on wide screens.
+  --dya-rail-icon-tile:   clamp(40px, 2.5vw, 48px);
   --dya-rail-icon-glyph:  clamp(18px, 1.25vw, 24px);
 
   --dya-topbar-h:         clamp(44px, 2.7vw, 54px);
@@ -245,10 +246,10 @@
   --dya-rail-logo-size:   32px;
 
   // Symmetric gutter between rail edge and tile/logo edge. Capped at
-  // 19px in expanded state, naturally shrinks to (rail - tile) / 2
+  // 14px in expanded state (19px before RAD 1.3.1), naturally shrinks to (rail - tile) / 2
   // in collapsed state. Single source of truth for tile margins,
   // brand row, active-line ribbon and drag-handle calculations.
-  --dya-rail-gutter:      min(19px, calc((var(--dya-rail-w-current) - var(--dya-rail-icon-tile)) / 2));
+  --dya-rail-gutter:      min(14px, calc((var(--dya-rail-w-current) - var(--dya-rail-icon-tile)) / 2));
 
   // Label fade range — opacity 0 below fade-start, 1 above fade-end,
   // linear interpolation between. Window above the natural collapsed

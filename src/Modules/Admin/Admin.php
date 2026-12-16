@@ -555,14 +555,13 @@ JS;
 	}
 
 	/**
-	 * Renders the DY brand block (mono eyebrow + logo + accent rail) at the top of
+	 * Renders the DY brand block (logo + accent rail) at the top of
 	 * <div id="login">. WP fires `login_header` IMMEDIATELY after `<div id="login">`,
 	 * so we prepend our markup to the container (the native WP H1
 	 * follows and is hidden via CSS).
 	 *
 	 * Structure:
 	 *   - vertical rail (CSS only, position fixed left)
-	 *   - mono eyebrow CAPS top-left
 	 *   - theme toggle top-right
 	 *   - brand hero: logo (image OR letter) + site name
 	 *   - signature footer at the bottom
@@ -574,19 +573,15 @@ JS;
 		$year     = (string) gmdate( 'Y' );
 		?>
 <div class="dy-login-rail" aria-hidden="true"></div>
-<div class="dy-login-eyebrow">
-	<span class="dy-login-eyebrow__dot" aria-hidden="true"></span>
-	<span class="dy-login-eyebrow__label"><?php echo esc_html( $site ); ?></span>
-	<span class="dy-login-eyebrow__sep" aria-hidden="true">/</span>
-	<span class="dy-login-eyebrow__system"><?php esc_html_e( 'Session', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
-</div>
 <button type="button" class="dy-login-theme-toggle" data-dy-login-theme-toggle aria-label="<?php esc_attr_e( 'Invert theme', 'doubleyoupi-refined-admin-dashboard' ); ?>" aria-pressed="false">
 	<svg class="dy-login-theme-toggle__icon dy-login-theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
 	<svg class="dy-login-theme-toggle__icon dy-login-theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
 </button>
 <div class="dy-login-brand">
 	<div class="dy-login-logo"><?php echo wp_kses( $logo, Kses::ui_tags() ); ?></div>
+	<?php if ( '' === $settings->logo_url() ) : // A logo of one's own already names the site (RAD 1.3.0). ?>
 	<div class="dy-login-title"><?php echo esc_html( $site ); ?></div>
+	<?php endif; ?>
 </div>
 <footer class="dy-login-signature" aria-hidden="true">
 	<?php // With a logo of one's own, the site signs the page, not Double Youpï (RAD 1.2.7). ?>
