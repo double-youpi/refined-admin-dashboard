@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-15T16:22:13+00:00\n"
+"POT-Creation-Date: 2026-12-16T01:10:09+00:00\n"
 "Language: ru_RU\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
@@ -602,45 +602,45 @@ msgstr ""
 msgid "Admin"
 msgstr "Admin"
 
-#: src/Modules/Admin/Admin.php:323
+#: src/Modules/Admin/Admin.php:366
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:490
 #: src/Modules/Admin/Settings.php:725
 msgid "Accent color"
 msgstr "Акцентный цвет"
 
-#: src/Modules/Admin/Admin.php:324
+#: src/Modules/Admin/Admin.php:367
 msgid "The Double Youpï Admin module manages the administration palette."
 msgstr "Модуль Admin от Double Youpï управляет палитрой админ-панели."
 
-#: src/Modules/Admin/Admin.php:325
+#: src/Modules/Admin/Admin.php:368
 msgid "Configure →"
 msgstr "Настроить →"
 
-#: src/Modules/Admin/Admin.php:376
+#: src/Modules/Admin/Admin.php:419
 #: src/Modules/Admin/Tables/TablesReimagined.php:477
 msgid "Screen options"
 msgstr "Настройки экрана"
 
-#: src/Modules/Admin/Admin.php:377
+#: src/Modules/Admin/Admin.php:420
 #: src/Modules/Admin/Tables/TablesReimagined.php:478
 msgid "Columns"
 msgstr "Столбцы"
 
-#: src/Modules/Admin/Admin.php:378
+#: src/Modules/Admin/Admin.php:421
 #: src/Modules/Admin/Tables/TablesReimagined.php:483
 msgid "Pagination"
 msgstr "Разделение на страницы"
 
-#: src/Modules/Admin/Admin.php:379
+#: src/Modules/Admin/Admin.php:422
 #: src/Modules/Admin/Tables/TablesReimagined.php:484
 msgid "Items per page"
 msgstr "Элементов на страницу"
 
-#: src/Modules/Admin/Admin.php:538
+#: src/Modules/Admin/Admin.php:581
 msgid "Session"
 msgstr "Сеанс"
 
-#: src/Modules/Admin/Admin.php:540
+#: src/Modules/Admin/Admin.php:583
 msgid "Invert theme"
 msgstr "Переключить светлую или тёмную тему"
 

@@ -679,6 +679,18 @@ body.dy-admin #wpadminbar .ab-top-menu > li > .ab-item:hover {
   background: var(--dya-paper-2);
 }
 
+body.dy-admin #wpadminbar:not(.mobile) .ab-top-menu > li:hover,
+body.dy-admin #wpadminbar:not(.mobile) .ab-top-menu > li.hover,
+body.dy-admin #wpadminbar .ab-top-menu > li:focus-within {
+  background: transparent;
+}
+
+body.dy-admin #wpadminbar .ab-icon.svg-icon,
+body.dy-admin #wpadminbar > #wp-toolbar > #wp-admin-bar-root-default .ab-icon.svg-icon,
+body.dy-admin #wpadminbar > #wp-toolbar > #wp-admin-bar-top-secondary .ab-icon.svg-icon {
+  margin-right: 0;
+}
+
 body.dy-admin #wpadminbar .ab-item:focus {
   color: var(--dya-ink) !important;
 }
@@ -1916,6 +1928,7 @@ body.dy-admin #adminmenu li.menu-top > a .wp-menu-image {
   padding: 0;
   margin: 0;
   position: static;
+  color: inherit;
 }
 
 body.dy-admin #adminmenu li.menu-top > a .wp-menu-image svg {
@@ -1979,6 +1992,10 @@ body.dy-admin.dy-nav-native #adminmenu li.menu-top > a::after {
   display: none;
 }
 
+body.dy-admin.dy-nav-native #adminmenu li.menu-top > a .wp-menu-name {
+  padding-right: 6px;
+}
+
 body.dy-admin.dy-nav-native #adminmenu li.menu-top > a {
   height: calc(var(--dya-rail-icon-tile) - 6px);
 }
@@ -1994,17 +2011,22 @@ body.dy-admin #adminmenu li.menu-top > a .wp-menu-name {
   height: auto;
   overflow: hidden;
   font-size: 13px;
-  line-height: 1.4;
+  line-height: 1.2;
   font-family: var(--dya-font-body);
   font-weight: 500;
   letter-spacing: 0;
   color: inherit;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  white-space: normal;
+  hyphens: manual;
+  overflow-wrap: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
   text-transform: none;
   flex: 1;
   min-width: 0;
-  padding: 8px 6px 8px 20px;
+  padding: 0 22px 0 6px;
   opacity: clamp(0, (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) / (var(--dya-rail-label-fade-end) - var(--dya-rail-label-fade-start)), 1);
   transform: translateX(calc((1 - clamp(0, (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) / (var(--dya-rail-label-fade-end) - var(--dya-rail-label-fade-start)), 1)) * -4px));
 }

@@ -393,6 +393,10 @@ body.dy-admin #adminmenu li.menu-top > a .wp-menu-image {
   // edge and overlapped the icon. We stay `static` at all widths (our base
   // specificity (1,3,3) beats the native `.auto-fold` (1,2,1)).
   position: static;
+  // WordPress 7.2 colours the icon box itself (`#adminmenu div.wp-menu-image`,
+  // light grey, white with the "modern" scheme), meant for a dark menu: the
+  // icon follows its themed link instead (RAD 1.2.9).
+  color: inherit;
 }
 body.dy-admin #adminmenu li.menu-top > a .wp-menu-image svg {
   width:  var(--dya-rail-icon-glyph);
@@ -451,6 +455,8 @@ body.dy-admin.dy-theme-light.dy-nav-native #adminmenu li.menu-top > a .wp-menu-i
 // The section-colour dot at the right of each row says nothing here
 // (every entry would carry the accent): off.
 body.dy-admin.dy-nav-native #adminmenu li.menu-top > a::after { display: none; }
+// No dot, no room to keep for it.
+body.dy-admin.dy-nav-native #adminmenu li.menu-top > a .wp-menu-name { padding-right: 6px; }
 // Twenty-odd entries instead of seven: tighter rows so the tree fits.
 body.dy-admin.dy-nav-native #adminmenu li.menu-top > a { height: calc(var(--dya-rail-icon-tile) - 6px); }
 body.dy-admin.dy-nav-native #adminmenu li.dy-rail-divider { margin-block: 5px; }
@@ -469,17 +475,28 @@ body.dy-admin #adminmenu li.menu-top > a .wp-menu-name {
   height: auto;
   overflow: hidden;
   font-size: 13px;
-  line-height: 1.4;
+  // A long label wraps onto a second line instead of running under the
+  // section dot (RAD 1.2.9): two lines of 13px at 1.2 fit the shortest row
+  // (34px, native tree), hence no vertical padding.
+  line-height: 1.2;
   font-family: var(--dya-font-body);
   font-weight: 500;
   letter-spacing: 0;
   color: inherit;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  white-space: normal;
+  // Between words; a word is cut only when it cannot fit a line alone.
+  hyphens: manual;
+  overflow-wrap: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
   text-transform: none;
   flex: 1;
   min-width: 0;
-  padding: 8px 6px 8px 20px;
+  // Left: 6px after the row's 14px gap (Raphaël, 16/12/2026; it was 20px).
+  // Right: room for the section dot (5px, 10px from the edge).
+  padding: 0 22px 0 6px;
   opacity: clamp(0,
             (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) /
             (var(--dya-rail-label-fade-end) - var(--dya-rail-label-fade-start)),

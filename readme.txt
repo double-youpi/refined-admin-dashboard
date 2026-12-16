@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu, dashboard, dark theme
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.8
+Stable tag: 1.2.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -189,6 +189,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.2.9 =
+* Fix: in the light theme, the left menu icons showed almost white and items of the top bar got a dark block on hover, with WordPress's default colour scheme ("Default", the scheme of new accounts since WordPress 7). The colour scheme no longer affects the redesigned admin.
+* Change: in the left menu, the label sits closer to its icon, and a label too long for one line wraps onto a second line instead of running under the section dot.
+* Fix: with WordPress 7.2, the top bar icons no longer get extra space before their label.
+* Fix: the sub-menu bar no longer disappears on plugin pages that link to their own sections from the content (the SEOPress dashboard and its "Settings" links on each card). It still steps aside when a plugin shows its own tabs.
+
 = 1.2.8 =
 * Fix: text pasted into a dashboard Note (or a screen's title and paragraph) from Word, Google Keep or another document no longer brings its own colour along; it takes the dashboard's, so it stays readable in the dark theme.
 
@@ -212,12 +218,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 = 1.2.4 =
 * Fix: in the redesigned lists, the Trash shows each item's title again; every row read "Restore".
 
-= 1.2.3 =
-* Change: this readme lists the latest versions only; the complete history is in changelog.txt, in the plugin folder, and on GitHub.
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.2.9 =
+Light theme: readable menu icons and a clean top bar hover with WordPress's default colour scheme. The sub-menu bar stays on the SEOPress dashboard.
 
 = 1.2.8 =
 Text pasted into a dashboard Note stays readable in the dark theme.
@@ -233,6 +239,3 @@ WooCommerce: Orders and Customers come first in the Commerce section.
 
 = 1.2.4 =
 The Trash shows titles again in the redesigned lists.
-
-= 1.2.3 =
-A shorter changelog in the readme; the full history moves to changelog.txt.

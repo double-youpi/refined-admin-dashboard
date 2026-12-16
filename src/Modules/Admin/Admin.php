@@ -298,9 +298,52 @@ JS;
 		add_action( 'admin_head-profile.php',   [ $this, 'hide_admin_color_setting' ] );
 		add_action( 'admin_head-user-edit.php', [ $this, 'hide_admin_color_setting' ] );
 
+		// WordPress 7 made "modern" the default colour scheme, with its own
+		// stylesheet: white menu icons and a near-black toolbar hover meant
+		// for a dark menu, which beat ours in the light theme (fresh install,
+		// RAD 1.2.9). RAD draws the palette, so the scheme's stylesheet is not
+		// loaded and menu icons get the neutral "fresh" colours. The person's
+		// saved choice is left untouched for when RAD is off.
+		add_filter( 'style_loader_src', [ $this, 'drop_color_scheme_stylesheet' ], 20, 2 );
+		// Core adds its own printer in admin-filters.php, loaded after plugins.
+		add_action(
+			'admin_init',
+			static function (): void {
+				remove_action( 'admin_head', 'wp_color_scheme_settings' );
+			}
+		);
+		add_action( 'admin_head', [ $this, 'print_neutral_icon_colors' ] );
+
 		// Customizer (customize.php) — DY coverage breaks more than it helps
 		// (see user feedback about green tint in the preview iframe). We leave
 		// that screen fully native without intervention.
+	}
+
+	/**
+	 * No colour-scheme stylesheet under RAD (see boot()).
+	 *
+	 * @param string|false $src    Stylesheet URL.
+	 * @param string       $handle Style handle.
+	 * @return string|false
+	 */
+	public function drop_color_scheme_stylesheet( $src, $handle ) {
+		return in_array( $handle, [ 'colors', 'colors-rtl' ], true ) ? false : $src;
+	}
+
+	/**
+	 * Replaces core's wp_color_scheme_settings(): the icon colours of the
+	 * "fresh" scheme, whatever scheme the person chose (see boot()).
+	 */
+	public function print_neutral_icon_colors(): void {
+		global $_wp_admin_css_colors;
+		$icons = $_wp_admin_css_colors['fresh']->icon_colors ?? [];
+		if ( empty( $icons ) ) {
+			$icons = [ 'base' => '#a7aaad', 'focus' => '#72aee6', 'current' => '#fff' ];
+		}
+		wp_print_inline_script_tag(
+			'var _wpColorScheme = ' . wp_json_encode( [ 'icons' => $icons ], JSON_HEX_TAG | JSON_UNESCAPED_SLASHES ) . ';',
+			[ 'id' => 'doubleyoupi-color-scheme' ]
+		);
 	}
 
 	/**

@@ -5,7 +5,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-15T16:22:13+00:00\n"
+"POT-Creation-Date: 2026-12-16T01:10:09+00:00\n"
 "Language: fr_FR\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -606,45 +606,45 @@ msgstr ""
 msgid "Admin"
 msgstr "Admin"
 
-#: src/Modules/Admin/Admin.php:323
+#: src/Modules/Admin/Admin.php:366
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:490
 #: src/Modules/Admin/Settings.php:725
 msgid "Accent color"
 msgstr "Couleur d’accent"
 
-#: src/Modules/Admin/Admin.php:324
+#: src/Modules/Admin/Admin.php:367
 msgid "The Double Youpï Admin module manages the administration palette."
 msgstr "le module Admin de Double Youpï gère la palette de l’administration."
 
-#: src/Modules/Admin/Admin.php:325
+#: src/Modules/Admin/Admin.php:368
 msgid "Configure →"
 msgstr "Configurer →"
 
-#: src/Modules/Admin/Admin.php:376
+#: src/Modules/Admin/Admin.php:419
 #: src/Modules/Admin/Tables/TablesReimagined.php:477
 msgid "Screen options"
 msgstr "Options d’écran"
 
-#: src/Modules/Admin/Admin.php:377
+#: src/Modules/Admin/Admin.php:420
 #: src/Modules/Admin/Tables/TablesReimagined.php:478
 msgid "Columns"
 msgstr "Colonnes"
 
-#: src/Modules/Admin/Admin.php:378
+#: src/Modules/Admin/Admin.php:421
 #: src/Modules/Admin/Tables/TablesReimagined.php:483
 msgid "Pagination"
 msgstr "Pagination"
 
-#: src/Modules/Admin/Admin.php:379
+#: src/Modules/Admin/Admin.php:422
 #: src/Modules/Admin/Tables/TablesReimagined.php:484
 msgid "Items per page"
 msgstr "Éléments par page"
 
-#: src/Modules/Admin/Admin.php:538
+#: src/Modules/Admin/Admin.php:581
 msgid "Session"
 msgstr "Session"
 
-#: src/Modules/Admin/Admin.php:540
+#: src/Modules/Admin/Admin.php:583
 msgid "Invert theme"
 msgstr "Inverser le thème"
 

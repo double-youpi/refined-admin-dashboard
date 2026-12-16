@@ -62,6 +62,21 @@ body.dy-admin #wpadminbar .ab-top-menu > li > .ab-item:hover {
   color: var(--dya-ink);
   background: var(--dya-paper-2);
 }
+// WordPress 7.2 paints the whole item on hover
+// (`#wpadminbar:not(.mobile) .ab-top-menu > li:hover`, near black, meant for
+// its dark bar): a dark block around our light pill. Only the pill shows the
+// hover (RAD 1.2.9).
+body.dy-admin #wpadminbar:not(.mobile) .ab-top-menu > li:hover,
+body.dy-admin #wpadminbar:not(.mobile) .ab-top-menu > li.hover,
+body.dy-admin #wpadminbar .ab-top-menu > li:focus-within {
+  background: transparent;
+}
+// WordPress 7.2 SVG icons get a 4px right margin on top of our 6px gap.
+body.dy-admin #wpadminbar .ab-icon.svg-icon,
+body.dy-admin #wpadminbar > #wp-toolbar > #wp-admin-bar-root-default .ab-icon.svg-icon,
+body.dy-admin #wpadminbar > #wp-toolbar > #wp-admin-bar-top-secondary .ab-icon.svg-icon {
+  margin-right: 0;
+}
 
 // FOCUS color on bar items. The global focus reset
 // (_wp-production.scss : `body.dy-admin a:focus { color: inherit !important }`)

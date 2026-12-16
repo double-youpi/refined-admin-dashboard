@@ -110,12 +110,29 @@ final class Subchipbar {
 	var ours = [].map.call(nav.querySelectorAll('a.dy-subchip'), function (a) { return key(a.href); });
 	var uniq = ours.filter(function (k, i) { return ours.indexOf(k) === i; });
 	if (uniq.length < 2) { return; }
-	var theirs = {};
+	// Only links gathered in one compact block count: a tab bar (low) or a
+	// side menu (narrow). Links spread over the content do not: the SEOPress
+	// dashboard has a "Settings" link on each feature card, and the sub-bar
+	// stepped aside on a page with no navigation of its own (RAD 1.2.9).
+	var need = Math.max(2, Math.ceil(uniq.length * 0.7));
+	var groups = [];
 	[].forEach.call(body.querySelectorAll('a[href]'), function (a) {
-		if (!a.closest('.notice, .error, .updated, [id^="dy-"], [class^="dy-"]')) { theirs[key(a.href)] = 1; }
+		if (a.closest('.notice, .error, .updated, [id^="dy-"], [class^="dy-"]')) { return; }
+		var k = key(a.href);
+		if (uniq.indexOf(k) === -1) { return; }
+		for (var n = a.parentElement; n && n !== body; n = n.parentElement) {
+			var g = null;
+			for (var i = 0; i < groups.length; i++) { if (groups[i].el === n) { g = groups[i]; break; } }
+			if (!g) { g = { el: n, keys: {} }; groups.push(g); }
+			g.keys[k] = 1;
+		}
 	});
-	var hits = uniq.filter(function (k) { return theirs[k]; }).length;
-	if (hits >= Math.max(2, Math.ceil(uniq.length * 0.7))) {
+	var redundant = groups.some(function (g) {
+		if (Object.keys(g.keys).length < need) { return false; }
+		var r = g.el.getBoundingClientRect();
+		return r.width > 0 && r.height > 0 && (r.height <= 200 || r.width <= 360);
+	});
+	if (redundant) {
 		nav.hidden = true;
 		nav.setAttribute('aria-hidden', 'true');
 		document.body.classList.add('dy-subchipbar-redundant');
