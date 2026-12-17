@@ -1,6 +1,6 @@
 === Double Youpï Refined Admin Dashboard - Admin Theme with Dark Mode & Media Folders ===
 Contributors: doubleyoupi
-Tags: admin theme, dark mode, admin menu, dashboard, dark theme
+Tags: admin theme, dark mode, admin menu editor, dashboard, admin menu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
@@ -8,7 +8,7 @@ Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A free admin theme with dark mode for WordPress: every screen redrawn, a menu you can reorder, notices in one place, Refined Media Library built in.
+A free admin theme for WordPress: every screen redrawn in dark or light, an admin menu editor, notices in one place, a dashboard per role.
 
 == Description ==
 
@@ -22,9 +22,11 @@ The 4-minute film, shot on the real interface:
 
 https://www.youtube.com/watch?v=untjaB9-KSs
 
-**A dark theme that actually arrives dark**
+Raphaël talks about why he made it on WP Builds, episode 494: https://wpbuilds.com/2026/12/17/494-raphael-benitezs-vision-for-a-more-modern-wordpress-admin-experience/
 
-* Dark by default, light on demand, switched from the admin bar. Your choice is remembered and applied before the first paint, so you never see the old interface flash past.
+**Dark or light, without the flash**
+
+* Dark or light, like your computer, until you pick one from the admin bar. Your choice is remembered and applied before the first paint, so you never see the old interface flash past.
 * One design system across every screen. Tables, forms, metaboxes, notices, tabs, buttons and fields all speak the same language.
 * Your accent colour, picked once. Text contrast against it is computed for you, so it stays readable whatever you choose.
 * Your logo, in the admin and on the login screen.
@@ -107,7 +109,7 @@ Yes. It redraws every admin screen, in dark or light, and it is tested up to Wor
 
 = Does it have a dark mode for the whole admin? =
 
-Yes, and it is the default. Light is one click away in the admin bar. Your choice is applied before the page is drawn, so the old interface never flashes past.
+Yes. By default the admin follows your computer's light or dark setting, and anyone can pick dark or light from the admin bar. An administrator can also set the default to dark or light for everyone who has not chosen. The choice is applied before the page is drawn, so the old interface never flashes past.
 
 = Can I get rid of admin notices and plugin banners? =
 
@@ -140,6 +142,10 @@ Yes. It ships in English, French, Spanish, German, Italian, Brazilian Portuguese
 = Does it break my other plugins? =
 
 It shouldn't. The redesign styles WordPress's native components rather than replacing them, so a plugin that uses standard markup is styled along with everything else. A plugin that ships its own full interface is detected and left alone.
+
+= Can I give each role its own menu and dashboard? =
+
+Yes. Make a configuration per role (editors, shop managers, clients): its menu, its screens and its dashboard, and check the result with "View as…". Hiding a menu entry is not a permission, though: what a role can open is still decided by WordPress's roles and capabilities, and a hidden page stays reachable by its address for anyone allowed to see it.
 
 = Can I turn it off for some users? =
 
