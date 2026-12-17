@@ -106,6 +106,12 @@ Media files won’t be deleted, they will simply be removed from this collection
 			'folderDeleteFailed'      => __( 'Could not delete folder', 'doubleyoupi-refined-admin-dashboard' ),
 			'collectionDeleteFailed'  => __( 'Could not delete collection', 'doubleyoupi-refined-admin-dashboard' ),
 			'folderMoveFailed'        => __( 'Move failed', 'doubleyoupi-refined-admin-dashboard' ),
+			/* translators: 1: folder name, 2: name of the folder it was moved into. */
+			'folderMovedInto'         => __( '“%1$s” moved into “%2$s”', 'doubleyoupi-refined-admin-dashboard' ),
+			/* translators: %s: folder name. */
+			'folderMovedTop'          => __( '“%s” moved to the top level', 'doubleyoupi-refined-admin-dashboard' ),
+			'undo'                    => __( 'Undo', 'doubleyoupi-refined-admin-dashboard' ),
+			'subfolders'              => __( 'Subfolders', 'doubleyoupi-refined-admin-dashboard' ),
 			'collectionAddFailed'     => __( 'Add failed', 'doubleyoupi-refined-admin-dashboard' ),
 			'folderFallback'          => __( 'folder', 'doubleyoupi-refined-admin-dashboard' ),
 			'collectionFallback'      => __( 'collection', 'doubleyoupi-refined-admin-dashboard' ),

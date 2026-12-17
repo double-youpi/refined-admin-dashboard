@@ -8695,6 +8695,11 @@ body.dy-admin .nav-tab-active {
   background: transparent;
 }
 
+body.dy-admin:not(.dy-theme-light) :is(input[type=text], input[type=search], input[type=url], input[type=email], input[type=password], input[type=number], input[type=tel], input:not([type]), textarea):not([readonly]):not([disabled]),
+body.dy-admin-login:not(.dy-theme-light) :is(input[type=text], input[type=search], input[type=url], input[type=email], input[type=password], input[type=number], input[type=tel], input:not([type]), textarea):not([readonly]):not([disabled]) {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='24' viewBox='0 0 16 24'%3E%3Cpath d='M5 3h6M5 21h6M8 3v18' fill='none' stroke='%23000' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M5 3h6M5 21h6M8 3v18' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") 8 12, text;
+}
+
 body.dy-admin .button:where(:not(.dy-native-content #wpbody-content *, #rank_math_metabox > .inside *, #wpseo_meta > .inside *)),
 body.dy-admin .button-secondary:where(:not(.dy-native-content #wpbody-content *, #rank_math_metabox > .inside *, #wpseo_meta > .inside *)),
 body.dy-admin input[type=submit].button:where(:not(.dy-native-content #wpbody-content *, #rank_math_metabox > .inside *, #wpseo_meta > .inside *)),

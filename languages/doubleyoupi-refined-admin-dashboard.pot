@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Double Youpï Refined Admin Dashboard 1.3.1\n"
+"Project-Id-Version: Double Youpï Refined Admin Dashboard 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-refined-admin-dashboard\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-16T18:21:54+00:00\n"
+"POT-Creation-Date: 2026-12-17T14:25:50+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: doubleyoupi-refined-admin-dashboard\n"
@@ -84,7 +84,7 @@ msgstr ""
 #: src/Admin/Feedback.php:411
 #: src/Admin/OverviewPage.php:680
 #: src/Modules/Admin/Notices.php:135
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:137
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:143
 msgid "Close"
 msgstr ""
 
@@ -182,9 +182,9 @@ msgid "or paste an image here (Ctrl/Cmd + V)"
 msgstr ""
 
 #: src/Admin/Feedback.php:379
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:375
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:396
 #: src/Modules/Admin/Settings.php:806
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:165
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:171
 #: src/Modules/Toolkit/Features/LocalAvatars.php:374
 msgid "Remove"
 msgstr ""
@@ -208,7 +208,7 @@ msgid "Seen with %s"
 msgstr ""
 
 #: src/Admin/Feedback.php:404
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:404
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:425
 #: src/Modules/Admin/Settings.php:375
 #: src/Modules/Admin/Tables/TablesReimagined.php:514
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:74
@@ -399,7 +399,7 @@ msgstr ""
 
 #: src/Admin/OverviewPage.php:184
 #: src/Admin/OverviewPage.php:224
-#: src/Modules/MediaLibrary/FolderService.php:252
+#: src/Modules/MediaLibrary/FolderService.php:267
 #: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:159
 #: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:187
 #: src/Modules/Toolkit/Features/DuplicatePosts.php:133
@@ -446,7 +446,7 @@ msgid "Coming soon"
 msgstr ""
 
 #: src/Admin/OverviewPage.php:573
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:392
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:413
 #: src/Modules/Admin/Settings.php:1227
 #: src/Modules/MediaLibrary/Settings.php:482
 #: src/Modules/MediaLibrary/Settings.php:509
@@ -479,12 +479,12 @@ msgid "In the suite"
 msgstr ""
 
 #: src/Admin/OverviewPage.php:689
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:135
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:141
 msgid "Previous"
 msgstr ""
 
 #: src/Admin/OverviewPage.php:691
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:136
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:142
 msgid "Next"
 msgstr ""
 
@@ -561,7 +561,7 @@ msgid "Admin"
 msgstr ""
 
 #: src/Modules/Admin/Admin.php:366
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:490
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:511
 #: src/Modules/Admin/Settings.php:725
 msgid "Accent color"
 msgstr ""
@@ -628,7 +628,7 @@ msgstr ""
 
 #: src/Modules/Admin/Chipbar.php:121
 #: src/Modules/Admin/Chipbar.php:163
-#: src/Modules/Admin/Chipbar.php:248
+#: src/Modules/Admin/Chipbar.php:244
 msgid "Section navigation"
 msgstr ""
 
@@ -713,12 +713,12 @@ msgstr ""
 msgid "Double Youpï Dashboard"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:362
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:383
 #: src/Modules/Admin/Dashboard/Renderer.php:455
 msgid "Customize"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:363
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:384
 #: src/Modules/Admin/Notices.php:109
 #: src/Modules/Admin/Notices.php:111
 #: src/Modules/Admin/Notices.php:130
@@ -726,463 +726,464 @@ msgstr ""
 msgid "Notifications"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:364
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:385
 msgid "Close customize panel"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:365
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:386
 msgid "Current screen"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:366
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:387
 #: src/Modules/Admin/Dashboard/Widgets/Data/ContactWidget.php:50
 #: src/Modules/Admin/Tables/TablesReimagined.php:506
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:148
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:154
 msgid "Title"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:367
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:388
 #: src/Modules/Admin/Dashboard/Widgets/Content/ParagraphWidget.php:31
 msgid "Paragraph"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:368
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:389
 #: src/Modules/Admin/Dashboard/Widgets/Data/QuickActionsWidget.php:149
 #: src/Modules/Admin/Dashboard/Widgets/Data/ShortcutsWidget.php:61
 msgid "Widgets"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:369
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:390
 msgid "Layout"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:370
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:391
 msgid "Screens"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:371
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:392
 msgid "Advanced"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:372
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:393
 msgid "Widget"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:373
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:394
 msgid "This widget has no settings."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:374
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:395
 msgid "+ Add"
 msgstr ""
 
 #. translators: %d: maximum number of items
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:377
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:398
 #, php-format
 msgid "Maximum %d items."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:378
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:399
 msgid "Note title"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:379
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:400
 #: src/Modules/Admin/Dashboard/Widgets/Data/NoteWidget.php:72
 msgid "Click to write your note…"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:380
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:401
 msgid "Backup started."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:381
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:402
 msgid "Could not start the backup."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:382
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:403
 msgid "Drag a tile onto the current screen, or click it to add it."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:383
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:404
 msgid "Assign to role"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:384
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:405
 msgid "None"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:385
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:406
 msgid "Lock the layout"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:386
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:407
 msgid "Export JSON"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:387
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:408
 #: src/Modules/Admin/Settings.php:1011
 #: src/Modules/MediaLibrary/MediaLibrary.php:221
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:25
 msgid "Import"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:388
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:409
 msgid "+ Add a screen"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:389
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:410
 msgid "Show the WordPress screen (last)"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:390
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:411
 msgid "Auto-sync"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:391
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:170
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:412
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:176
 msgid "Saving…"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:393
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:414
 msgid "Reset"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:394
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:415
 msgid "Insert dynamic content"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:397
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:418
 #: src/Modules/Admin/Settings.php:341
 msgid "Custom"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:398
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:419
 msgid "Your current settings"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:399
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:420
 msgid "Save as disposition"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:400
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:421
 msgid "Disposition name:"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:401
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:422
 msgid "Disposition name"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:402
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:423
 msgid "New disposition"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:403
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:424
 #: src/Modules/Admin/Settings.php:380
 #: src/Modules/Admin/Settings.php:1138
 #: src/Modules/Admin/Tables/TablesReimagined.php:515
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:167
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:173
 msgid "Save"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:405
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:426
 msgid "Delete this disposition"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:406
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:427
 msgid "Disposition saved."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:407
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:428
 msgid "Disposition updated."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:408
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:429
 msgid "Disposition deleted."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:409
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:430
 msgid "Not styled yet"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:410
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:431
 msgid "From your plugins"
 msgstr ""
 
 #. translators: %s: disposition name
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:412
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:433
 #, php-format
 msgid "Delete the disposition “%s”?"
 msgstr ""
 
 #. translators: %s: disposition name
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:414
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:435
 #, php-format
 msgid "Replace the current layout with “%s”? Unsaved changes will be lost."
 msgstr ""
 
 #. translators: %s: disposition name
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:416
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:437
 #, php-format
 msgid "Update “%s” with the current settings?"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:417
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:438
 msgid "Clear everything and start from a single blank screen?"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:418
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:439
 msgid "This file is not a valid disposition export."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:419
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:440
 msgid "Imported disposition"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:421
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:442
 #: src/Modules/Admin/Tables/TablesReimagined.php:490
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:40
 msgid "More actions"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:422
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:443
 #: src/Modules/Admin/Settings.php:770
 #: src/Modules/Admin/Tables/TablesReimagined.php:496
 msgid "Apply"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:423
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:444
 msgid "Update with current settings"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:424
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:445
 #: src/Modules/Admin/Settings.php:999
 msgid "Export"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:425
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:446
 #: src/Modules/Admin/Settings.php:1150
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:78
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:169
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:175
 msgid "Delete"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:426
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:447
 msgid "Clear everything"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:427
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:448
 msgid "Save as new disposition"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:428
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:449
 msgid "Import a disposition"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:429
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:450
 msgid "Assign to role(s)…"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:430
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:451
 msgid "Lock"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:431
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:452
 msgid "Unlock"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:432
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:453
 msgid "Layout locked."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:433
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:454
 msgid "Layout unlocked."
 msgstr ""
 
 #. translators: %s: disposition name
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:436
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:457
 #, php-format
 msgid "Assign “%s” to roles"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:437
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:458
 msgid "Users with these roles will see this disposition (read-only)."
 msgstr ""
 
 #. translators: %s: another disposition name
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:439
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:460
 #, php-format
 msgid "already on %s"
 msgstr ""
 
 #. translators: %s: disposition name used by default for this role
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:441
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:462
 #, php-format
 msgid "default: %s"
 msgstr ""
 
 #. translators: %s: list of roles and their current disposition
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:443
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:464
 #, php-format
 msgid "These roles are already assigned to another disposition: %s. Switch them to this one?"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:444
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:465
 msgid "Roles assigned."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:445
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:466
 msgid "Impose on these roles"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:446
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:467
 msgid "They see this disposition even if they had customized their dashboard, and cannot change it. Accounts that manage Double Youpï are never held."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:447
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:468
 msgid "Clear their customized dashboards"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:448
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:469
 msgid "Dashboards already customized by people with these roles are removed: they get this disposition."
 msgstr ""
 
 #. translators: %d: number of dashboards cleared.
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:450
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:471
 #, php-format
 msgid "Roles assigned. Customized dashboards cleared: %d."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:453
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:474
 msgid "Remove this widget"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:454
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:475
 msgid "Delete this screen"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:455
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:476
 msgid "Widget added."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:456
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:477
 msgid "Widget removed."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:457
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:478
 msgid "Position updated."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:458
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:479
 msgid "Cannot drop on this screen."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:459
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:480
 msgid "No room left on the target screen."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:460
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:481
 msgid "No room left on this screen (6 slots max)."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:461
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:482
 msgid "Render error"
 msgstr ""
 
 #. translators: %d: screen number
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:465
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:486
 #, php-format
 msgid "Screen %d"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:466
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:487
 msgid "Insert a screen here"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:467
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:488
 msgid "Add a screen"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:468
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:489
 msgid "Back to square one"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:470
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:491
 msgid "A fresh canvas"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:471
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:492
 msgid "Room to breathe"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:472
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:493
 msgid "The next chapter"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:473
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:494
 msgid "Terra incognita"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:474
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:495
 msgid "Something new"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:475
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:496
 msgid "At least one user screen is required."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:476
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:497
 msgid "Delete this screen?"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:477
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:498
 msgid "Reset to the standard layout? All customizations will be lost."
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:478
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:499
 msgid "Layout exported"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:479
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:500
 msgid "Invalid JSON"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:480
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:501
 msgid "Save failed"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:481
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:502
 msgid "Error"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:483
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:504
 msgid "History"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:484
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:505
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:113
 msgid "Undo"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:485
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:506
 msgid "Redo"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:487
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:508
 msgid "Screen title"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:488
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:509
 msgid "Add a paragraph…"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:491
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:512
 msgid "Background color"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:492
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:513
 msgid "Global"
 msgstr ""
 
-#: src/Modules/Admin/Dashboard/DashboardOverride.php:493
+#: src/Modules/Admin/Dashboard/DashboardOverride.php:514
 msgid "Reset to global color"
 msgstr ""
 
@@ -1705,7 +1706,7 @@ msgstr ""
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/EditListWidget.php:53
 #: src/Modules/Admin/Tables/TablesReimagined.php:504
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:168
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:174
 msgid "Edit"
 msgstr ""
 
@@ -3352,7 +3353,7 @@ msgid "Status"
 msgstr ""
 
 #: src/Modules/Admin/Tables/TablesReimagined.php:509
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:142
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:148
 msgid "Date"
 msgstr ""
 
@@ -3557,14 +3558,29 @@ msgstr ""
 msgid "Add to collection…"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManager.php:629
-#: src/Modules/MediaLibrary/FolderManager.php:665
+#: src/Modules/MediaLibrary/FolderManager.php:624
+#: src/Modules/MediaLibrary/FolderService.php:151
+#: src/Modules/MediaLibrary/FolderService.php:154
+#: src/Modules/MediaLibrary/FolderService.php:180
+#: src/Modules/MediaLibrary/FolderService.php:199
+#: src/Modules/MediaLibrary/FolderService.php:235
+#: src/Modules/MediaLibrary/FolderService.php:270
+#: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:259
+#: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:271
+#: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:286
+#: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:393
+#: src/Modules/MediaLibrary/Migration/MigrationI18n.php:43
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Modules/MediaLibrary/FolderManager.php:637
+#: src/Modules/MediaLibrary/FolderManager.php:679
 #: src/Modules/MediaLibrary/FolderService.php:202
 msgid "A folder cannot be moved into itself or one of its subfolders."
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManager.php:690
-#: src/Modules/MediaLibrary/FolderService.php:241
+#: src/Modules/MediaLibrary/FolderManager.php:714
+#: src/Modules/MediaLibrary/FolderService.php:247
 msgid "Could not delete folder."
 msgstr ""
 
@@ -3596,7 +3612,7 @@ msgid "Delete this folder? Media files will not be deleted."
 msgstr ""
 
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:44
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:162
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:168
 #: src/Modules/MediaLibrary/FolderTaxonomy.php:195
 msgid "No folder"
 msgstr ""
@@ -3760,313 +3776,315 @@ msgstr ""
 msgid "Move failed"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:109
+#. translators: 1: folder name, 2: name of the folder it was moved into.
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:110
+#, php-format
+msgid "“%1$s” moved into “%2$s”"
+msgstr ""
+
+#. translators: %s: folder name.
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:112
+#, php-format
+msgid "“%s” moved to the top level"
+msgstr ""
+
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:114
+msgid "Subfolders"
+msgstr ""
+
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:115
 msgid "Add failed"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:110
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:116
 msgid "folder"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:111
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:117
 msgid "collection"
 msgstr ""
 
 #. translators: %s: folder name.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:114
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:120
 #, php-format
 msgid "1 file moved to “%s”"
 msgstr ""
 
 #. translators: %1$d: number of files; %2$s: folder name.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:116
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:122
 #, php-format
 msgid "%1$d files moved to “%2$s”"
 msgstr ""
 
 #. translators: %s: collection name.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:118
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:124
 #, php-format
 msgid "1 file added to “%s”"
 msgstr ""
 
 #. translators: %1$d: number of files; %2$s: collection name.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:120
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:126
 #, php-format
 msgid "%1$d files added to “%2$s”"
 msgstr ""
 
 #. translators: %s: collection name.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:122
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:128
 #, php-format
 msgid "Already in “%s”"
 msgstr ""
 
 #. translators: %s: collection name.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:124
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:130
 #, php-format
 msgid "All already in “%s”"
 msgstr ""
 
 #. translators: %1$d: number of files moved; %2$d: number already present.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:126
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:132
 #, php-format
 msgid "%1$d moved, %2$d already present"
 msgstr ""
 
 #. translators: %1$d: number of files added; %2$d: number already present.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:128
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:134
 #, php-format
 msgid "%1$d added, %2$d already present"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:131
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:133
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:137
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:139
 msgid "Loading…"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:132
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:138
 msgid "Loading details…"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:134
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:140
 msgid "Loading error."
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:138
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:144
 msgid "Drag to resize"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:139
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:145
 msgid "View full size"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:141
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:147
 msgid "Information"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:143
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:149
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:160
 msgid "Type"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:144
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:150
 msgid "Dimensions"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:145
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:151
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:161
 msgid "Size"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:146
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:152
 msgid "Alternative text"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:147
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:153
 msgid "Describe the image for accessibility…"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:152
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:158
 msgid "Caption"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:153
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:159
 msgid "Description"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:156
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:162
 msgid "You can view this file but not edit it."
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:157
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:163
 msgid "File URL"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:158
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:164
 msgid "Copy"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:159
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:165
 msgid "Copied!"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:161
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:167
 #: src/Modules/MediaLibrary/FolderTaxonomy.php:64
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:44
 msgid "Folder"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:163
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:169
 msgid "+ Add to a collection"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:164
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:170
 msgid "No collection"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:171
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:177
 msgid "Saved ✓"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:172
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:178
 msgid "Error, try again"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:174
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:180
 msgid "Not used in content."
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:175
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:181
 msgid "(untitled)"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:177
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:183
 msgid "Permanently delete this file? This action cannot be undone."
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:178
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:184
 msgid "Could not delete this file."
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:179
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:185
 msgid "Unsaved changes will be lost. Continue?"
 msgstr ""
 
 #. translators: shown after the panel saved pending edits on its own when the user moved to another media file.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:182
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:188
 msgid "Changes saved"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:183
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:189
 msgid "Could not save your changes"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:184
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:190
 msgid "You have unsaved changes"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:190
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:196
 msgid "B"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:191
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:197
 msgid "KB"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:192
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:198
 msgid "MB"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:195
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:201
 msgid "All types"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:196
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:202
 msgid "Images"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:197
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:203
 msgid "Videos"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:198
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:204
 msgid "Audio"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:199
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:205
 msgid "Documents"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:200
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:206
 msgid "SVG"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:201
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:207
 msgid "Mine"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:204
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:210
 msgid "Search"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:207
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:213
 msgid "No media selected."
 msgstr ""
 
 #. translators: %d: number of selected media files.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:211
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:217
 #, php-format
 msgid "Edit metadata (%d)"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:212
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:218
 msgid "Bulk edit"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:213
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:219
 msgid "1 file selected"
 msgstr ""
 
 #. translators: %d: number of selected media files.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:215
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:221
 #, php-format
 msgid "%d files selected"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:216
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:222
 msgid "Leave a field empty to keep each file’s existing value unchanged."
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:217
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:223
 msgid "Alt text"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:218
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:224
 msgid "Describe the image…"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:219
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:225
 msgid "File title…"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:220
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:226
 msgid "Apply to 1 file"
 msgstr ""
 
 #. translators: %d: number of selected media files.
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:222
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:228
 #, php-format
 msgid "Apply to %d files"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:223
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:229
 msgid "Applying…"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:224
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:230
 msgid "Retry"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderManagerI18n.php:227
+#: src/Modules/MediaLibrary/FolderManagerI18n.php:233
 msgid "More fields"
 msgstr ""
 
-#: src/Modules/MediaLibrary/FolderService.php:151
-#: src/Modules/MediaLibrary/FolderService.php:154
-#: src/Modules/MediaLibrary/FolderService.php:180
-#: src/Modules/MediaLibrary/FolderService.php:199
-#: src/Modules/MediaLibrary/FolderService.php:235
-#: src/Modules/MediaLibrary/FolderService.php:255
-#: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:259
-#: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:271
-#: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:286
-#: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:393
-#: src/Modules/MediaLibrary/Migration/MigrationI18n.php:43
-msgid "Something went wrong. Please try again."
-msgstr ""
-
-#: src/Modules/MediaLibrary/FolderService.php:278
+#: src/Modules/MediaLibrary/FolderService.php:293
 #: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:413
 msgid "A folder or collection with this name already exists here."
 msgstr ""

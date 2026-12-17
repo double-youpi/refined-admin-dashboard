@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu, dashboard, dark theme
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -189,6 +189,14 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.3.2 =
+* New: in the media library, a folder you move is shown where it landed (its parent opens, it lights up), with a message and an Undo button; a folder that holds subfolders lists them above the grid.
+* Fix: in the media library, dropping a folder on "Show all media" no longer leaves the "Drop files to upload" window over the whole screen.
+* Fix: in the media library, a move or a rename can no longer put two folders of the same name side by side; "Move to..." indents subfolders; deleting a folder keeps its subfolders in its place.
+* Fix: in the dark theme, the mouse pointer over a text field is light, so it no longer vanishes on dark fields.
+* Fix: on the dashboard, a screen with its own background or accent colour shows it from the first frame, instead of the general accent for a second.
+* Change: sub-pages in the bar under the top bar and in the menu's hover card all carry the section dot. Plugin icons (white, grey or missing next to WordPress's own pages) are gone; icons stay on the menu's top level.
+
 = 1.3.1 =
 * Change: a more compact left menu on wide screens: lower rows, the icon closer to its label, slimmer side margins.
 * Change: a wide logo of your own (twice as wide as tall or more) is centred in the open menu; a squarer one stays aligned with the icons.
@@ -218,16 +226,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 * Change: with a logo of your own, the logo uses the width of the left menu and the "Admin" label is no longer shown; the login page footer shows your site name instead of Double Youpï.
 * Fix: the order list counter showed "No item" when orders are kept in posts; order list columns no longer shift when one is hidden or the window is narrow.
 
-= 1.2.6 =
-* New: Reorganize gets "Move to…" on every entry and sub-page, to send it to another group without dragging; the board scrolls by itself while dragging near its edges.
-* New: Reorganize can fold an entry's pages, or all of them with "Collapse all", to see every group at once.
-* Fix: Reorganize, while editing a configuration, could put a moved entry back where it was after "Save".
-* Fix: in the redesigned classic editor, the permalink "Edit" button works again, for every content type; on new content the permalink shows as soon as WordPress creates it.
-* Fix: in the redesigned lists, columns from other plugins keep their own styling (the SEOPress score ring showed empty and made rows very tall).
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.3.2 =
+Media library folders are easier to find again after a move, with Undo.
 
 = 1.3.1 =
 A more compact left menu, a centred wide logo, and a lighter login page.
@@ -243,6 +247,3 @@ Text pasted into a dashboard Note stays readable in the dark theme.
 
 = 1.2.7 =
 WooCommerce orders kept in posts get the redesigned order view; other plugins' order columns are shown. A logo of your own takes the menu's width.
-
-= 1.2.6 =
-Reorganize: "Move to…", folding, and moves that stay put after saving. Permalink editing fixed in the classic editor.

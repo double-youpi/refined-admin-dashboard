@@ -181,19 +181,15 @@ JS;
 	}
 
 	/**
-	 * Icon of a chip: the curated sprite symbol; else the plugin's own menu
-	 * icon (registered icon name via the Icon API, distinctive Dashicon, or
-	 * image; ready for the 7.2 `core/xxx` menu icons); else the neutral dot.
-	 * Shared by the chipbar and the rail flyout. Author-controlled markup
-	 * whose only variable is escaped.
+	 * Mark of a chip, in the chipbar and the rail flyout: the section dot,
+	 * for every sub-page (RAD 1.3.2, Raphaël's call). Plugin icons came
+	 * white, grey or as Dashicons next to native pages that have none: a
+	 * sub-page is read by its label, and the dot carries the section colour.
+	 * The icons stay at the top level, in the rail.
 	 */
 	public static function chip_icon_html( string $slug ): string {
-		$custom_icon = PluginMap::chip_icon( $slug );
-		if ( $custom_icon ) {
-			return '<svg class="dy-chip-icon" width="14" height="14" aria-hidden="true"><use href="#' . esc_attr( $custom_icon ) . '"/></svg>';
-		}
-		$icon_html = PluginMap::is_native( $slug ) ? '' : CoreCapabilities::menu_icon_html( PluginMap::menu_icon( $slug ) );
-		return '' === $icon_html ? '<span class="dot" aria-hidden="true"></span>' : $icon_html;
+		unset( $slug );
+		return '<span class="dot" aria-hidden="true"></span>';
 	}
 
 	/**

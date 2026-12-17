@@ -2,6 +2,14 @@
 
 == Changelog ==
 
+= 1.3.2 =
+* New: in the media library, a folder you move is shown where it landed (its parent opens, it lights up), with a message and an Undo button; a folder that holds subfolders lists them above the grid.
+* Fix: in the media library, dropping a folder on "Show all media" no longer leaves the "Drop files to upload" window over the whole screen.
+* Fix: in the media library, a move or a rename can no longer put two folders of the same name side by side; "Move to..." indents subfolders; deleting a folder keeps its subfolders in its place.
+* Fix: in the dark theme, the mouse pointer over a text field is light, so it no longer vanishes on dark fields.
+* Fix: on the dashboard, a screen with its own background or accent colour shows it from the first frame, instead of the general accent for a second.
+* Change: sub-pages in the bar under the top bar and in the menu's hover card all carry the section dot. Plugin icons (white, grey or missing next to WordPress's own pages) are gone; icons stay on the menu's top level.
+
 = 1.3.1 =
 * Change: a more compact left menu on wide screens: lower rows, the icon closer to its label, slimmer side margins.
 * Change: a wide logo of your own (twice as wide as tall or more) is centred in the open menu; a squarer one stays aligned with the icons.

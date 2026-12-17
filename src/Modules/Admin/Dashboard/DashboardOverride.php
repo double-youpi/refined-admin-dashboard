@@ -251,17 +251,38 @@ CSS;
 		// as soon as the screen markup is parsed. We read the same sessionStorage key
 		// as Nav ("dy-dash-screen:<pathname>") and set the scroll to the target
 		// screen's offsetLeft (exact, no width calculation needed).
+		// Same moment, the screen's COLOURS (RAD 1.3.2): dashboard.js used to
+		// set the background tint (`data-screen-bg`) and the screen accent
+		// (`data-screen-accent`) only once loaded, so for a second the
+		// dashboard showed the general accent, then the chosen colour. The
+		// global accent is frozen first (`--dy-global-accent`, as dashboard.js
+		// does), so a screen accent on the root never leaks into the default tint.
 		$restore = '(function(){try{'
-			. 'var k="dy-dash-screen:"+location.pathname;'
-			. 'var i=parseInt(sessionStorage.getItem(k),10);'
-			. 'if(!i||i<0)return;'
-			. 'var vp=document.querySelector("#dy-dashboard-root .dy-dashboard__viewport");'
-			. 'if(!vp||vp.scrollWidth<=vp.clientWidth+4)return;' // vertical layout (mobile) → nothing
+			. 'var root=document.getElementById("dy-dashboard-root");'
+			. 'var vp=root&&root.querySelector(".dy-dashboard__viewport");'
+			. 'if(!vp)return;'
 			. 'var s=vp.querySelectorAll(":scope > .dy-dashboard__screen");'
-			. 'if(i>=s.length)return;'
+			. 'var i=0;try{i=parseInt(sessionStorage.getItem("dy-dash-screen:"+location.pathname),10)||0;}catch(e){}'
+			. 'if(i<0||i>=s.length)i=0;'
+			. 'if(i>0&&vp.scrollWidth>vp.clientWidth+4){' // vertical layout (mobile): no scroll to restore
 			. 'vp.style.scrollBehavior="auto";'
 			. 'vp.scrollLeft=s[i].offsetLeft;'
 			. 'vp.setAttribute("data-restored-screen",String(i));'
+			. '}'
+			. 'var u=vp.querySelectorAll(":scope > .dy-dashboard__screen[data-screen-kind=\\"user\\"]");'
+			. 'if(!u.length)return;'
+			. 'var sc=u[Math.min(i,u.length-1)];' // the native screen keeps the last user screen's tint
+			. 'var ga=getComputedStyle(document.body).getPropertyValue("--dya-accent").trim();'
+			. 'if(ga)root.style.setProperty("--dy-global-accent",ga);'
+			. 'var bg=sc.getAttribute("data-screen-bg"),ac=sc.getAttribute("data-screen-accent"),re=/^#[0-9a-f]{6}$/i;'
+			. 'var amb=root.querySelector(".dy-dashboard__ambient");'
+			. 'if(amb&&bg&&re.test(bg))amb.style.setProperty("--dy-amb-accent",bg);'
+			. 'if(ac&&re.test(ac)&&i<u.length){'
+			. 'var c=[1,3,5].map(function(k){return parseInt(ac.substr(k,2),16);});'
+			. 'var L=c.map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});'
+			. 'root.style.setProperty("--dya-accent",ac);'
+			. 'root.style.setProperty("--dya-accent-rgb",c.join(", "));'
+			. 'root.style.setProperty("--dya-accent-on",(0.2126*L[0]+0.7152*L[1]+0.0722*L[2])>0.45?"#10131a":"#ffffff");}'
 			. '}catch(e){}})();';
 		wp_print_inline_script_tag( $restore, [ 'id' => 'doubleyoupi-dashboard-restore-screen' ] );
 
