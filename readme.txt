@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu editor, dashboard, admin menu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.4
+Stable tag: 1.3.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.3.5 =
+* New: in the media library, a parent folder can show the media of all its subfolders (layers button beside "+", kept for you), with cumulative counts and each tile naming its folder.
+* New: in the media library, files without a preview are solid blocks in their type's colour; files with a preview (PDF first page, audio cover) get their extension as a label.
+* Change: in the media library, the veil under a tile's title follows the image behind it, light or dark.
+* Fix: in the media library, hovering a tile on the edge of the grid no longer cuts its outline, and the search field keeps room for its placeholder.
+
 = 1.3.4 =
 * New: with a wide logo of your own, the collapsed menu shows your site icon instead (Settings > General > Site Icon), or your site's initial if there is none. The two cross-fade as the menu opens or closes. A squarer logo shows in both.
 * Fix: while you drag the menu's edge, or while it opens or closes, labels keep their lines and fade out at the edge, instead of breaking onto two or three lines at every step.
@@ -235,15 +241,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 * Fix: a dark banner (Gutenberg's new dashboard) is no longer mistaken for a light block in the dark theme.
 * Fix: on small screens with WordPress 7.2, the site and search icons of the top bar are no longer cut.
 
-= 1.2.9 =
-* Fix: in the light theme, the left menu icons showed almost white and items of the top bar got a dark block on hover, with WordPress's default colour scheme ("Default", the scheme of new accounts since WordPress 7). The colour scheme no longer affects the redesigned admin.
-* Change: in the left menu, the label sits closer to its icon, and a label too long for one line wraps onto a second line instead of running under the section dot.
-* Fix: with WordPress 7.2, the top bar icons no longer get extra space before their label.
-* Fix: the sub-menu bar no longer disappears on plugin pages that link to their own sections from the content (the SEOPress dashboard and its "Settings" links on each card). It still steps aside when a plugin shows its own tabs.
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.3.5 =
+Media library: subfolder media in parent folders, solid file tiles, an adaptive title veil.
 
 = 1.3.4 =
 Your site icon in the collapsed menu when your logo is wide; smoother menu resizing.
@@ -259,6 +262,3 @@ A more compact left menu, a centred wide logo, and a lighter login page.
 
 = 1.3.0 =
 Ready for WordPress 7.3's scrolling list tables; WordPress's new menu icons in the native menu tree.
-
-= 1.2.9 =
-Light theme: readable menu icons and a clean top bar hover with WordPress's default colour scheme. The sub-menu bar stays on the SEOPress dashboard.
