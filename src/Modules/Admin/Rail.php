@@ -667,8 +667,12 @@ JS;
 		// "Admin" word steps aside (Adrian's request, 10/12/2026, RAD 1.2.7).
 		$brand_name = $logo_url ? '' : esc_html__( 'Admin', 'doubleyoupi-refined-admin-dashboard' );
 
+		// A wide logo cannot shrink to the collapsed rail's square: there, the
+		// site icon (WordPress's own square image) takes over, or the site's
+		// initial on an accent tile. No setting (RAD 1.3.4). The swap follows
+		// the rail's width, like the labels; a squarer logo shows in both states.
 		$inner = $logo_url
-			? '<img src="' . esc_url( $logo_url ) . '" alt="" />'
+			? '<img class="dy-rail-logo__full" src="' . esc_url( $logo_url ) . '" alt="" />' . self::compact_logo_html()
 			: self::default_logo_svg();
 
 		// Concatenation (not heredoc: PluginCheck.CodeAnalysis.Heredoc.NotAllowed).
@@ -685,6 +689,19 @@ JS;
 			. '<span class="dy-rail-logo" aria-hidden="true">' . $inner . '</span>'
 			. ( '' !== $brand_name ? '<span class="dy-rail-brand-name">' . esc_html( $brand_name ) . '</span>' : '' )
 			. '</a>';
+	}
+
+	/**
+	 * Mark of the collapsed rail when the logo is wide: the site icon, or the
+	 * first letter of the site's name. Shown only with `.dy-rail-brand--wide`.
+	 */
+	private static function compact_logo_html(): string {
+		if ( function_exists( 'has_site_icon' ) && has_site_icon() ) {
+			return '<span class="dy-rail-logo__compact"><img src="' . esc_url( get_site_icon_url( 64 ) ) . '" alt="" /></span>';
+		}
+		$name   = trim( wp_strip_all_tags( (string) get_bloginfo( 'name' ) ) );
+		$letter = '' !== $name ? mb_strtoupper( mb_substr( $name, 0, 1 ) ) : '';
+		return '<span class="dy-rail-logo__compact dy-rail-logo__compact--letter">' . esc_html( $letter ) . '</span>';
 	}
 
 	/**

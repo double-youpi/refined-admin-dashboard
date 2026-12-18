@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu editor, dashboard, admin menu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.2
+Stable tag: 1.3.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -135,6 +135,10 @@ It is free and it will stay free. There is no Pro version, nothing held back, no
 
 It was built and run on real sites, mostly with Bricks, and works with Bricks, Elementor, the block editor, WooCommerce, Yoast SEO, Rank Math, ACF and WPForms. Page builders keep their own interface: they are detected and left alone. With WooCommerce active, the dashboard offers widgets for this month's revenue, orders to process, low stock, best sellers and the last 7 days of sales.
 
+= Can I lay out my ACF fields? =
+
+Two classes do it, typed in the "Wrapper attributes > Class" setting of a field. `dy-half` keeps the field on its own row but limits its input to half the width. `dy-choice` goes on a choice (radio buttons, a true/false) followed by the fields it shows or hides: no rule between them, so they read as one question. Fields with a width set side by side get their help text under the input, so inputs on one row stay aligned.
+
 = Is the interface translated? =
 
 Yes. It ships in English, French, Spanish, German, Italian, Brazilian Portuguese, Hindi and Russian, plus British English.
@@ -195,6 +199,20 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.3.4 =
+* New: with a wide logo of your own, the collapsed menu shows your site icon instead (Settings > General > Site Icon), or your site's initial if there is none. The two cross-fade as the menu opens or closes. A squarer logo shows in both.
+* Fix: while you drag the menu's edge, or while it opens or closes, labels keep their lines and fade out at the edge, instead of breaking onto two or three lines at every step.
+* Fix: in the command palette (Ctrl/Cmd + K), the category of the chosen row ("View", "Edit"...) is readable on the accent colour.
+
+= 1.3.3 =
+* Fix: on ACF's screens (field groups, post types, options pages...), the entries of the menu's hover card no longer turn blue.
+* Fix: ACF forms show which tab is open again: the active tab is underlined in the accent colour, on a tab bar that sits on a band. Many tabs wrap whole.
+* Fix: ACF choices laid side by side (radio buttons, checkboxes) no longer touch each other in the redesigned editor.
+* Fix: ACF tabs placed on the left are readable in the dark theme: their column no longer stays light grey, and the open tab gets an accent bar.
+* Change: ACF fields set side by side show their help text under the input, so inputs on one row stay aligned. An empty repeater shows only its add button, an empty gallery takes 120px instead of 400px, and block repeaters get a clear line between rows.
+* New: with Bricks, rich text fields (ACF WYSIWYG, the classic editor) write in the site's text font, detected from the Bricks theme style.
+* New: two classes to lay out ACF fields, dy-half and dy-choice (see the FAQ).
+
 = 1.3.2 =
 * New: in the media library, a folder you move is shown where it landed (its parent opens, it lights up), with a message and an Undo button; a folder that holds subfolders lists them above the grid.
 * Fix: in the media library, dropping a folder on "Show all media" no longer leaves the "Drop files to upload" window over the whole screen.
@@ -223,18 +241,15 @@ Privacy policy: https://doubleyoupi.com/privacy
 * Fix: with WordPress 7.2, the top bar icons no longer get extra space before their label.
 * Fix: the sub-menu bar no longer disappears on plugin pages that link to their own sections from the content (the SEOPress dashboard and its "Settings" links on each card). It still steps aside when a plugin shows its own tabs.
 
-= 1.2.8 =
-* Fix: text pasted into a dashboard Note (or a screen's title and paragraph) from Word, Google Keep or another document no longer brings its own colour along; it takes the dashboard's, so it stays readable in the dark theme.
-
-= 1.2.7 =
-* Fix: WooCommerce orders kept in posts (High-Performance Order Storage off) get the redesigned order view too: customer name and order number instead of "Preview" on every row, order status labels and order columns.
-* New: in the redesigned order list, columns added by other plugins are shown and can be hidden or shown from the column settings, like the others; the choice is kept.
-* Change: with a logo of your own, the logo uses the width of the left menu and the "Admin" label is no longer shown; the login page footer shows your site name instead of Double Youpï.
-* Fix: the order list counter showed "No item" when orders are kept in posts; order list columns no longer shift when one is hidden or the window is narrow.
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.3.4 =
+Your site icon in the collapsed menu when your logo is wide; smoother menu resizing.
+
+= 1.3.3 =
+Cleaner ACF forms: visible active tab, aligned fields, the site's font in rich text fields.
 
 = 1.3.2 =
 Media library folders are easier to find again after a move, with Undo.
@@ -247,9 +262,3 @@ Ready for WordPress 7.3's scrolling list tables; WordPress's new menu icons in t
 
 = 1.2.9 =
 Light theme: readable menu icons and a clean top bar hover with WordPress's default colour scheme. The sub-menu bar stays on the SEOPress dashboard.
-
-= 1.2.8 =
-Text pasted into a dashboard Note stays readable in the dark theme.
-
-= 1.2.7 =
-WooCommerce orders kept in posts get the redesigned order view; other plugins' order columns are shown. A logo of your own takes the menu's width.

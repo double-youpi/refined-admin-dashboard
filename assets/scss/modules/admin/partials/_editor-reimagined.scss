@@ -730,6 +730,9 @@ body.dy-admin.dy-editor-reimagined {
   .acf-button-group label { background:transparent; color:var(--dya-ink-soft); border:0; border-right:1px solid var(--dya-line); padding:7px 14px; font-size:12.5px; box-shadow:none; }
   .acf-button-group label.selected { background:var(--dya-accent); color:var(--dya-accent-on); }
   .acf-radio-list li, .acf-checkbox-list li { margin:0 0 7px; }
+  // Choices laid side by side (`.acf-hl`) keep room between them: the
+  // stacked spacing above glued Information, Yellow, Orange, Red together.
+  .acf-radio-list.acf-hl li, .acf-checkbox-list.acf-hl li { margin:0 28px 4px 0; }
   .acf-radio-list label, .acf-checkbox-list label { color:var(--dya-ink-soft); font-size:13px; display:inline-flex; align-items:center; gap:8px; }
   .acf-radio-list input, .acf-checkbox-list input { accent-color:var(--dya-accent); }
 

@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-17T14:25:50+00:00\n"
+"POT-Creation-Date: 2026-12-18T00:57:41+00:00\n"
 "Language: de_DE\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -609,41 +609,41 @@ msgstr ""
 msgid "Admin"
 msgstr "Admin"
 
-#: src/Modules/Admin/Admin.php:366
+#: src/Modules/Admin/Admin.php:368
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:511
 #: src/Modules/Admin/Settings.php:725
 msgid "Accent color"
 msgstr "Akzentfarbe"
 
-#: src/Modules/Admin/Admin.php:367
+#: src/Modules/Admin/Admin.php:369
 msgid "The Double Youpï Admin module manages the administration palette."
 msgstr "Das Admin-Modul von Double Youpï verwaltet die Verwaltungs-Palette."
 
-#: src/Modules/Admin/Admin.php:368
+#: src/Modules/Admin/Admin.php:370
 msgid "Configure →"
 msgstr "Konfigurieren →"
 
-#: src/Modules/Admin/Admin.php:419
+#: src/Modules/Admin/Admin.php:421
 #: src/Modules/Admin/Tables/TablesReimagined.php:477
 msgid "Screen options"
 msgstr "Anzeigeoptionen"
 
-#: src/Modules/Admin/Admin.php:420
+#: src/Modules/Admin/Admin.php:422
 #: src/Modules/Admin/Tables/TablesReimagined.php:478
 msgid "Columns"
 msgstr "Spalten"
 
-#: src/Modules/Admin/Admin.php:421
+#: src/Modules/Admin/Admin.php:423
 #: src/Modules/Admin/Tables/TablesReimagined.php:483
 msgid "Pagination"
 msgstr "Seitennummerierung"
 
-#: src/Modules/Admin/Admin.php:422
+#: src/Modules/Admin/Admin.php:424
 #: src/Modules/Admin/Tables/TablesReimagined.php:484
 msgid "Items per page"
 msgstr "Einträge pro Seite"
 
-#: src/Modules/Admin/Admin.php:576
+#: src/Modules/Admin/Admin.php:578
 msgid "Invert theme"
 msgstr "Theme umkehren"
 
@@ -2870,11 +2870,11 @@ msgstr "Konfigurationen nach Rolle"
 msgid "Dashboard"
 msgstr "Dashboard"
 
-#: src/Modules/Admin/Rail.php:864
+#: src/Modules/Admin/Rail.php:881
 msgid "Resize navigation"
 msgstr "Navigation skalieren"
 
-#: src/Modules/Admin/Rail.php:865
+#: src/Modules/Admin/Rail.php:882
 msgid "Toggle navigation width"
 msgstr "Navigationsbreite umschalten"
 

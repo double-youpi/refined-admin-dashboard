@@ -97,3 +97,16 @@ body.dy-theme-light .dy-rail-fly {
 @media (prefers-reduced-motion: reduce) {
   .dy-rail-fly { transition: none; }
 }
+
+// Colours held by the cards' host (RAD 1.3.3). The cards live under <body>,
+// where a plugin's page-wide link rule beats a single class: ACF's
+// `.acf-admin-page a { color: #0783be }` turned every entry blue on its
+// screens. One id outranks any such rule, the states included.
+// Order as above: the current entry comes last, so it keeps its section
+// colour on hover. (The attachment-screen patch in _07-universal-dark.scss
+// is now covered by these rules.)
+#dy-rail-flyouts .dy-rail-fly__item { color: var(--dya-ink); }
+#dy-rail-flyouts .dy-rail-fly__subitem { color: var(--dya-ink-mute); }
+#dy-rail-flyouts .dy-rail-fly__item:hover, #dy-rail-flyouts .dy-rail-fly__item:focus-visible,
+#dy-rail-flyouts .dy-rail-fly__subitem:hover, #dy-rail-flyouts .dy-rail-fly__subitem:focus-visible { color: var(--dya-ink); }
+#dy-rail-flyouts .dy-rail-fly__item.is-current { color: var(--dyf-ink); }

@@ -238,6 +238,8 @@ JS;
 		( new Chipbar( $this->rail ) )->boot();
 		( new Subchipbar( $this->rail ) )->boot();
 		( new Adminbar() )->boot();
+		// The site's text font in TinyMCE canvases (ACF WYSIWYG), Bricks only.
+		( new EditorSiteFont() )->boot();
 		( new Notices() )->boot();
 		// One review request after a week of use, inside the notifications
 		// centre (see ReviewAsk): booted here so it only exists where the

@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Double Youpi 0.9.40-dev\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-17T14:25:50+00:00\n"
+"POT-Creation-Date: 2026-12-18T00:57:41+00:00\n"
 "PO-Revision-Date: 2026-05-20 22:31+0000\n"
 "Last-Translator: Double Youpï\n"
 "Language-Team: Double Youpï (English (United States))\n"
@@ -577,41 +577,41 @@ msgstr ""
 msgid "Admin"
 msgstr "Admin"
 
-#: src/Modules/Admin/Admin.php:366
+#: src/Modules/Admin/Admin.php:368
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:511
 #: src/Modules/Admin/Settings.php:725
 msgid "Accent color"
 msgstr "Accent color"
 
-#: src/Modules/Admin/Admin.php:367
+#: src/Modules/Admin/Admin.php:369
 msgid "The Double Youpï Admin module manages the administration palette."
 msgstr "The Double Youpï Admin module manages the administration palette."
 
-#: src/Modules/Admin/Admin.php:368
+#: src/Modules/Admin/Admin.php:370
 msgid "Configure →"
 msgstr "Configure →"
 
-#: src/Modules/Admin/Admin.php:419
+#: src/Modules/Admin/Admin.php:421
 #: src/Modules/Admin/Tables/TablesReimagined.php:477
 msgid "Screen options"
 msgstr "Screen options"
 
-#: src/Modules/Admin/Admin.php:420
+#: src/Modules/Admin/Admin.php:422
 #: src/Modules/Admin/Tables/TablesReimagined.php:478
 msgid "Columns"
 msgstr "Columns"
 
-#: src/Modules/Admin/Admin.php:421
+#: src/Modules/Admin/Admin.php:423
 #: src/Modules/Admin/Tables/TablesReimagined.php:483
 msgid "Pagination"
 msgstr "Pagination"
 
-#: src/Modules/Admin/Admin.php:422
+#: src/Modules/Admin/Admin.php:424
 #: src/Modules/Admin/Tables/TablesReimagined.php:484
 msgid "Items per page"
 msgstr "Items per page"
 
-#: src/Modules/Admin/Admin.php:576
+#: src/Modules/Admin/Admin.php:578
 msgid "Invert theme"
 msgstr "Invert theme"
 
@@ -2797,11 +2797,11 @@ msgstr "Configurations by role"
 msgid "Dashboard"
 msgstr "Dashboard"
 
-#: src/Modules/Admin/Rail.php:864
+#: src/Modules/Admin/Rail.php:881
 msgid "Resize navigation"
 msgstr "Resize navigation"
 
-#: src/Modules/Admin/Rail.php:865
+#: src/Modules/Admin/Rail.php:882
 msgid "Toggle navigation width"
 msgstr "Toggle navigation width"
 

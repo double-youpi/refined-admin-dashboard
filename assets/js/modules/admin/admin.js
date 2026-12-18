@@ -282,7 +282,7 @@
   // ── 3bis. Custom logo of unknown size (SVG): centred when wide ──
   // Rail::logo_shape() decides from the attachment's sizes; without
   // them, the image is measured here (same ratio, RAD 1.3.1).
-  document.querySelectorAll('.dy-rail-brand--measure img').forEach(function (img) {
+  document.querySelectorAll('.dy-rail-brand--measure .dy-rail-logo__full').forEach(function (img) {
     const decide = function () {
       if (img.naturalWidth > 0 && img.naturalHeight > 0) {
         img.closest('.dy-rail-brand').classList.toggle('dy-rail-brand--wide', img.naturalWidth / img.naturalHeight >= 2);

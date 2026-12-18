@@ -158,6 +158,44 @@ body.dy-admin .dy-rail-brand--custom .dy-rail-logo img { object-position: left c
 // Collapsed, the box is the size of the logo tile: centring changes nothing.
 body.dy-admin .dy-rail-brand--wide .dy-rail-logo { justify-content: center; }
 body.dy-admin .dy-rail-brand--wide .dy-rail-logo img { object-position: center; }
+// Wide logo, collapsed rail (RAD 1.3.4): the site icon or the site's initial
+// takes the logo's place in the leading square, and the two cross-fade with
+// the rail's width, on the labels' fade. A squarer logo keeps showing alone.
+body.dy-admin .dy-rail-brand--custom .dy-rail-logo { position: relative; }
+body.dy-admin .dy-rail-logo__compact { display: none; }
+body.dy-admin .dy-rail-brand--wide .dy-rail-logo__compact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: var(--dya-rail-logo-size);
+  height: var(--dya-rail-logo-size);
+  transform: translateY(-50%);
+  border-radius: var(--dya-r-md);
+  overflow: hidden;
+  pointer-events: none;
+  opacity: calc(1 - clamp(0,
+            (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) /
+            (var(--dya-rail-label-fade-end) - var(--dya-rail-label-fade-start)),
+            1));
+}
+body.dy-admin .dy-rail-brand--wide .dy-rail-logo__compact--letter {
+  background: color-mix(in srgb, var(--dya-accent) 14%, var(--dya-paper));
+  color: var(--dya-accent-text, var(--dya-accent));
+  font-family: var(--dya-font-display);
+  font-size: calc(var(--dya-rail-logo-size) * 0.5);
+  font-weight: 600;
+  line-height: 1;
+}
+body.dy-admin .dy-rail-brand--wide .dy-rail-logo__full {
+  opacity: clamp(0,
+            (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) /
+            (var(--dya-rail-label-fade-end) - var(--dya-rail-label-fade-start)),
+            1);
+}
+
 body.dy-admin .dy-rail-brand--custom:hover .dy-rail-logo,
 body.dy-admin .dy-rail-brand--custom:active .dy-rail-logo { transform: none; }
 
@@ -874,3 +912,24 @@ body.dy-admin[data-rail-state="expanded"] .dy-rail-tip {
 
 // ── WP "collapse menu" handle — removed ──────────────────
 body.dy-admin #collapse-menu { display: none; }
+
+// ── Labels while the rail resizes (RAD 1.3.4) ─────────────
+// Labels wrap onto two lines when long (1.2.9). While the rail was dragged
+// or animated between its two widths, each label reflowed at every pixel,
+// jumping to two or three lines on the way. During the gesture, a label
+// keeps the width it has in the open rail, so its lines never change, and
+// the rail's right edge fades it out instead of cutting it. Back at rest,
+// the label takes its normal box again, at the same width.
+body.dy-admin.is-resizing #adminmenu li.menu-top > a .wp-menu-name,
+body.dy-admin #wpwrap.is-animating #adminmenu li.menu-top > a .wp-menu-name {
+  flex: none;
+  box-sizing: border-box;
+  width: calc(var(--dya-rail-w-expanded) - 28px
+    - (var(--dya-rail-icon-tile) - var(--dya-rail-icon-glyph)) / 2
+    - var(--dya-rail-icon-glyph) - 10px);
+}
+body.dy-admin.is-resizing #adminmenu,
+body.dy-admin #wpwrap.is-animating #adminmenu {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+}
