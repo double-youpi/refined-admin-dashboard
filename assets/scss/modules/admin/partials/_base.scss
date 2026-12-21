@@ -15,7 +15,12 @@ html, body { margin: 0; padding: 0; height: 100%; }
 // `display` on buttons and fields showed what WordPress hides ("Remove Site
 // Icon" with no icon). Hiding classes must win (RAD 1.3.0). `.closed .inside`
 // keeps its own rule (_postbox.scss, with the folding animation).
-body.dy-admin .hidden,
+// Not on an element that also carries a class with a colon: that is a
+// Tailwind responsive pair, `hidden lg:flex`, where `hidden` is only the
+// small-screen state. Forced, it hid SureContact's whole top navigation on
+// every screen size (Chris, 19/12/2026, RAD 1.3.6). WordPress never puts a
+// colon in a class name.
+body.dy-admin .hidden:not([class*=":"]),
 body.dy-admin.js .hide-if-js,
 body.dy-admin.js .wp-core-ui .hide-if-js,
 body.dy-admin.no-js .hide-if-no-js,

@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu editor, dashboard, admin menu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.5
+Stable tag: 1.3.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,10 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.3.6 =
+* Fix: plugins built with Tailwind that show a part of their screen only on wide screens (the "hidden lg:flex" pattern) display it again. SureContact's top navigation was missing on every screen size since 1.3.0.
+* Change: the theme file editor is back among the Appearance pages and the plugin file editor among the Plugins pages, where WordPress puts them. Both stay in the Developer section too.
+
 = 1.3.5 =
 * New: in the media library, a parent folder can show the media of all its subfolders (layers button beside "+", kept for you), with cumulative counts and each tile naming its folder.
 * New: in the media library, files without a preview are solid blocks in their type's colour; files with a preview (PDF first page, audio cover) get their extension as a label.
@@ -233,17 +237,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 * Fix: the left menu no longer scrolls sideways.
 * Change: the login page is lighter. The small site label at the top left is gone, and with a logo of your own, the logo alone names the site (no site name under it).
 
-= 1.3.0 =
-* New: ready for WordPress 7.3. Its list tables scroll sideways inside their own frame: the redesigned lists stay outside it, and in the native view the header no longer covers the first row, the frame has no extra border and its edge fades follow the theme (no white bars in the dark theme).
-* New: in the native menu tree, WordPress's new SVG icons (WordPress 7.2+) replace the old Dashicons where WordPress has one.
-* Fix: elements WordPress hides stay hidden even when its stylesheets are moved into CSS layers, as the Gutenberg plugin is testing (a "Remove Site Icon" button showed with no icon).
-* Fix: dialogs no longer get a focus ring around the whole frame when they open.
-* Fix: a dark banner (Gutenberg's new dashboard) is no longer mistaken for a light block in the dark theme.
-* Fix: on small screens with WordPress 7.2, the site and search icons of the top bar are no longer cut.
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.3.6 =
+SureContact's navigation (and other Tailwind-built screens) shows again; the theme file editor is back under Appearance.
 
 = 1.3.5 =
 Media library: subfolder media in parent folders, solid file tiles, an adaptive title veil.
@@ -259,6 +258,3 @@ Media library folders are easier to find again after a move, with Undo.
 
 = 1.3.1 =
 A more compact left menu, a centred wide logo, and a lighter login page.
-
-= 1.3.0 =
-Ready for WordPress 7.3's scrolling list tables; WordPress's new menu icons in the native menu tree.

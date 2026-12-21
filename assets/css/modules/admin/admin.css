@@ -269,7 +269,7 @@ html, body {
   height: 100%;
 }
 
-body.dy-admin .hidden,
+body.dy-admin .hidden:not([class*=":"]),
 body.dy-admin.js .hide-if-js,
 body.dy-admin.js .wp-core-ui .hide-if-js,
 body.dy-admin.no-js .hide-if-no-js,

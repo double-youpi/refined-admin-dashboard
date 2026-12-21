@@ -566,10 +566,13 @@ final class ColumnModel {
 		$disabled = ScreenDisabler::get_disabled();
 		$reparent = NavigationOverrides::subitem_reparent();
 
+		// The file editors stay among their parent's sub-pages, where WordPress
+		// puts them (Appearance, Plugins), as well as in the Developer section:
+		// people look for the theme editor from the Themes screen (asitaithal,
+		// twice, 07/12 and 19/12/2026, RAD 1.3.6).
 		$skip_starts = [
 			'post-new.php', 'user-new.php', 'media-new.php', 'link-add.php',
 			'customize.php', 'plugin-install.php', 'theme-install.php',
-			'theme-editor.php', 'plugin-editor.php',
 		];
 
 		if ( is_array( $submenu ) && ! empty( $submenu[ $parent_slug ] ) ) {
@@ -818,7 +821,14 @@ final class ColumnModel {
 			if ( self::has_chip( $line_chips[ $line ], $child_slug ) ) {
 				continue;
 			}
-			$line_chips[ $line ][] = self::make_chip( $child_slug, (string) $child['label'], (string) $child['url'] );
+			$chip = self::make_chip( $child_slug, (string) $child['label'], (string) $child['url'] );
+			// The theme file editor closes the Appearance pages, as in
+			// WordPress; its own weight (80) places it after Tools in the
+			// Developer section. A user's ordering still wins.
+			if ( 'theme-editor.php' === $child_slug ) {
+				$chip['weight'] = NavigationOverrides::apply_to_weight( $child_slug, 190 );
+			}
+			$line_chips[ $line ][] = $chip;
 		}
 	}
 
