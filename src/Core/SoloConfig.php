@@ -20,7 +20,7 @@ final class SoloConfig {
 	}
 
 	public static function version(): string {
-		return '1.3.6';
+		return '1.3.7';
 	}
 
 	public static function installed_version_option(): string {

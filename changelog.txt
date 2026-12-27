@@ -2,6 +2,10 @@
 
 == Changelog ==
 
+= 1.3.7 =
+* Fix: on a user's profile, "Set New Password" opens the password field again. Since 1.3.0, elements WordPress reveals with a script (the "hide-if-js" ones) stayed hidden.
+* Fix: in the redesigned lists, the "Edit" bulk action opens WordPress's bulk edit panel again (change the author, category or status of several posts, pages or products at once). It used to reload the page instead.
+
 = 1.3.6 =
 * Fix: plugins built with Tailwind that show a part of their screen only on wide screens (the "hidden lg:flex" pattern) display it again. SureContact's top navigation was missing on every screen size since 1.3.0.
 * Change: the theme file editor is back among the Appearance pages and the plugin file editor among the Plugins pages, where WordPress puts them. Both stay in the Developer section too.

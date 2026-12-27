@@ -274,7 +274,7 @@ body.dy-admin.js .hide-if-js,
 body.dy-admin.js .wp-core-ui .hide-if-js,
 body.dy-admin.no-js .hide-if-no-js,
 body.dy-admin.no-js .wp-core-ui .hide-if-no-js {
-  display: none !important;
+  display: none;
 }
 
 ::selection {
@@ -5667,6 +5667,18 @@ body.dy-admin.dy-tables-reimagined .tablenav.top {
   display: none;
 }
 body.dy-admin.dy-tables-reimagined .dy-table-wrapper > .dy-table-options {
+  display: none;
+}
+
+body.dy-admin.dy-tables-reimagined.dy-bulk-editing .wp-list-table-scroll {
+  display: block;
+}
+body.dy-admin.dy-tables-reimagined.dy-bulk-editing .wp-list-table {
+  display: table;
+}
+body.dy-admin.dy-tables-reimagined.dy-bulk-editing .wp-list-table > thead,
+body.dy-admin.dy-tables-reimagined.dy-bulk-editing .wp-list-table > tfoot,
+body.dy-admin.dy-tables-reimagined.dy-bulk-editing #the-list > tr:not(#bulk-edit) {
   display: none;
 }
 

@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu editor, dashboard, admin menu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.6
+Stable tag: 1.3.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,10 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.3.7 =
+* Fix: on a user's profile, "Set New Password" opens the password field again. Since 1.3.0, elements WordPress reveals with a script (the "hide-if-js" ones) stayed hidden.
+* Fix: in the redesigned lists, the "Edit" bulk action opens WordPress's bulk edit panel again (change the author, category or status of several posts, pages or products at once). It used to reload the page instead.
+
 = 1.3.6 =
 * Fix: plugins built with Tailwind that show a part of their screen only on wide screens (the "hidden lg:flex" pattern) display it again. SureContact's top navigation was missing on every screen size since 1.3.0.
 * Change: the theme file editor is back among the Appearance pages and the plugin file editor among the Plugins pages, where WordPress puts them. Both stay in the Developer section too.
@@ -231,15 +235,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 * Fix: on the dashboard, a screen with its own background or accent colour shows it from the first frame, instead of the general accent for a second.
 * Change: sub-pages in the bar under the top bar and in the menu's hover card all carry the section dot. Plugin icons (white, grey or missing next to WordPress's own pages) are gone; icons stay on the menu's top level.
 
-= 1.3.1 =
-* Change: a more compact left menu on wide screens: lower rows, the icon closer to its label, slimmer side margins.
-* Change: a wide logo of your own (twice as wide as tall or more) is centred in the open menu; a squarer one stays aligned with the icons.
-* Fix: the left menu no longer scrolls sideways.
-* Change: the login page is lighter. The small site label at the top left is gone, and with a logo of your own, the logo alone names the site (no site name under it).
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.3.7 =
+The new password field opens again on user profiles; bulk edit works in the redesigned lists.
 
 = 1.3.6 =
 SureContact's navigation (and other Tailwind-built screens) shows again; the theme file editor is back under Appearance.
@@ -255,6 +256,3 @@ Cleaner ACF forms: visible active tab, aligned fields, the site's font in rich t
 
 = 1.3.2 =
 Media library folders are easier to find again after a move, with Undo.
-
-= 1.3.1 =
-A more compact left menu, a centred wide logo, and a lighter login page.

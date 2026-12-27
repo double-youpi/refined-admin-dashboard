@@ -53,6 +53,16 @@ body.dy-admin.dy-tables-reimagined {
   // .dy-treimg__bar, outside the wrapper, so it is unaffected.
   .dy-table-wrapper > .dy-table-options { display: none; }
 }
+// Bulk edit open in the reimagined view (RAD 1.3.7): WordPress puts its
+// panel in a row of the native table, so the table shows again with that
+// row alone, until the panel is cancelled (inlineEditPost.revert) or saved.
+body.dy-admin.dy-tables-reimagined.dy-bulk-editing {
+  .wp-list-table-scroll { display: block; }
+  .wp-list-table { display: table; }
+  .wp-list-table > thead,
+  .wp-list-table > tfoot,
+  #the-list > tr:not(#bulk-edit) { display: none; }
+}
 // The view is injected in both modes but hidden in native mode.
 body.dy-admin.dy-tables-native .dy-treimg { display: none; }
 

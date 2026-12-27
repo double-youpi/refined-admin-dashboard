@@ -20,12 +20,16 @@ html, body { margin: 0; padding: 0; height: 100%; }
 // small-screen state. Forced, it hid SureContact's whole top navigation on
 // every screen size (Chris, 19/12/2026, RAD 1.3.6). WordPress never puts a
 // colon in a class name.
+// No `!important`: the selector's weight beats our display rules, while
+// WordPress still reveals these elements with an inline style (jQuery
+// show()). Forced, the new password field of a user's profile never opened
+// ("Set New Password", `.wp-pwd.hide-if-js`; Chris, 26/12/2026, RAD 1.3.7).
 body.dy-admin .hidden:not([class*=":"]),
 body.dy-admin.js .hide-if-js,
 body.dy-admin.js .wp-core-ui .hide-if-js,
 body.dy-admin.no-js .hide-if-no-js,
 body.dy-admin.no-js .wp-core-ui .hide-if-no-js {
-  display: none !important;
+  display: none;
 }
 
 ::selection {

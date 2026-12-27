@@ -1949,11 +1949,37 @@
       // button (AJAX bulk update / delete, credentials modal, confirm).
       // A form.submit() would bypass it → click the button instead.
       if (KIND === 'plugins' && applyBtn) { applyBtn.click(); return; }
+      // Bulk edit (posts, pages, products): WordPress opens its panel on the
+      // CLICK on its own "Apply" (inline-edit-post.js), inside the native
+      // table we hide. A submit reloaded the page and the panel never
+      // showed: no way to change the author or category of several items
+      // (site feedback, 24/12/2026, RAD 1.3.7). Click it, then show the
+      // panel's row alone until it is cancelled or saved.
+      if (ourSel.value === 'edit' && applyBtn && window.inlineEditPost) {
+        applyBtn.click();
+        if (document.querySelector('#the-list #bulk-edit')) openBulkEdit();
+        return;
+      }
       form.submit();
     });
     bar.appendChild(count); bar.appendChild(ourSel); bar.appendChild(apply);
     bar.__count = count;
     return bar;
+  }
+
+  function openBulkEdit() {
+    document.body.classList.add('dy-bulk-editing');
+    var row = document.getElementById('bulk-edit');
+    if (row) row.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    var iep = window.inlineEditPost;
+    if (iep && !iep.__dyBulkWrapped && typeof iep.revert === 'function') {
+      var revert = iep.revert;
+      iep.revert = function () {
+        document.body.classList.remove('dy-bulk-editing');
+        return revert.apply(this, arguments);
+      };
+      iep.__dyBulkWrapped = true;
+    }
   }
 
   // ---------------------------------------------------------------------
