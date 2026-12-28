@@ -441,7 +441,7 @@ class Settings extends AbstractModule {
 		}
 		?>
 		<p class="dy-mlset__sibling">
-			<?php esc_html_e( 'Double Youpï Refined Admin Dashboard includes this media library, and redraws the rest of the admin the same way. It is free too.', 'doubleyoupi-refined-admin-dashboard' ); ?>
+			<?php esc_html_e( 'Double Youpï Refined Admin Dashboard includes this media library, and restyles the rest of the admin the same way. It is free too.', 'doubleyoupi-refined-admin-dashboard' ); ?>
 			<a href="<?php echo esc_url( $url ); ?>" rel="noopener"><?php esc_html_e( 'Read about it', 'doubleyoupi-refined-admin-dashboard' ); ?></a>
 		</p>
 		<?php

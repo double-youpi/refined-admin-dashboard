@@ -5,7 +5,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-27T17:38:01+00:00\n"
+"POT-Creation-Date: 2026-12-28T17:19:34+00:00\n"
 "Language: fr_FR\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -441,10 +441,11 @@ msgstr ""
 
 #: src/Admin/OverviewPage.php:350
 msgid ""
-"Your whole WordPress admin, redrawn. Each part can be turned on or off below."
+"A new design for your whole WordPress admin. Each part can be turned on or "
+"off below."
 msgstr ""
-"Toute votre administration WordPress, redessinée. Chaque partie s’allume ou "
-"s’éteint ci-dessous."
+"Un nouveau design pour toute votre administration WordPress. Chaque partie "
+"s’allume ou s’éteint ci-dessous."
 
 #: src/Admin/OverviewPage.php:379
 msgid "Plugin information"
@@ -586,8 +587,8 @@ msgid ""
 "redesigned content tables, dark mode, and your branding."
 msgstr ""
 "Une refonte complète de l’administration WordPress : tableau de bord "
-"intelligent, navigation retravaillée, tableaux de contenu redessinés, mode "
-"sombre et votre identité visuelle."
+"intelligent, navigation retravaillée, tableaux de contenu au nouveau design, "
+"mode sombre et votre identité visuelle."
 
 #: src/Core/ModuleCatalog.php:49 src/Modules/MediaLibrary/MediaLibrary.php:144
 #: src/Modules/MediaLibrary/MediaLibrary.php:225
@@ -1527,6 +1528,12 @@ msgstr "Articles et pages publiés ou modifiés ces 7 derniers jours."
 #, php-format
 msgid "#%d (untitled)"
 msgstr "#%d (sans titre)"
+
+#: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:99
+#: src/Modules/Admin/Dashboard/Widgets/Data/WcSalesTrendWidget.php:122
+msgctxt "short for: the last 7 days"
+msgid "7d"
+msgstr "7 j"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:103
 msgid "No recent activity."
@@ -3302,9 +3309,10 @@ msgid ""
 "Feedback or review requests. Locked out? Add "
 "define( 'DOUBLEYOUPI_UNLOCK_SETTINGS', true ); to wp-config.php."
 msgstr ""
-"Les autres comptes administrateur gardent l’administration redessinée, sans "
-"ces réglages, ni bouton de retour, ni demandes d’avis. Accès perdu ? Ajoutez "
-"define( 'DOUBLEYOUPI_UNLOCK_SETTINGS', true ); à wp-config.php."
+"Les autres comptes administrateur gardent le nouveau design de "
+"l’administration, sans ces réglages, ni bouton de retour, ni demandes "
+"d’avis. Accès perdu ? Ajoutez define( 'DOUBLEYOUPI_UNLOCK_SETTINGS', true ); "
+"à wp-config.php."
 
 #: src/Modules/Admin/Settings.php:987 src/Modules/MediaLibrary/Settings.php:408
 msgid "Save changes"
@@ -3761,15 +3769,15 @@ msgstr "Voilà ce qui a changé"
 
 #: src/Modules/Admin/Welcome.php:182
 msgid ""
-"The menu became a rail with seven sections, lists and the editor were "
-"redrawn, notices moved into one place, and the dashboard is modular. Each "
+"The menu became a rail with seven sections, lists and the editor have a new "
+"design, notices moved into one place, and the dashboard is modular. Each "
 "person picks a light or dark theme from the top bar, and everything else is "
 "automatic."
 msgstr ""
-"Le menu est devenu un rail à sept sections, les listes et l’éditeur ont été "
-"redessinés, les notifications sont regroupées au même endroit et le tableau "
-"de bord est modulaire. Chaque personne choisit son thème clair ou sombre "
-"depuis la barre du haut, et tout le reste est automatique."
+"Le menu est devenu un rail à sept sections, les listes et l’éditeur ont un "
+"nouveau design, les notifications sont regroupées au même endroit et le "
+"tableau de bord est modulaire. Chaque personne choisit son thème clair ou "
+"sombre depuis la barre du haut, et tout le reste est automatique."
 
 #: src/Modules/MediaLibrary/CollectionManager.php:170
 #: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:254
@@ -4864,10 +4872,11 @@ msgstr ""
 #: src/Modules/MediaLibrary/Settings.php:444
 msgid ""
 "Double Youpï Refined Admin Dashboard includes this media library, and "
-"redraws the rest of the admin the same way. It is free too."
+"restyles the rest of the admin the same way. It is free too."
 msgstr ""
-"Double Youpï Refined Admin Dashboard inclut cette médiathèque, et redessine "
-"le reste de l’administration de la même façon. Elle est gratuite elle aussi."
+"Double Youpï Refined Admin Dashboard inclut cette médiathèque, et change le "
+"design du reste de l’administration de la même façon. Elle est gratuite elle "
+"aussi."
 
 #: src/Modules/MediaLibrary/Settings.php:445
 msgid "Read about it"

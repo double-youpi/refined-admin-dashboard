@@ -2,6 +2,10 @@
 
 == Changelog ==
 
+= 1.3.8 =
+* Change: clearer wording on the overview page, the welcome card and the media library settings.
+* Fix: the "7d" label of the Recent activity and Sales widgets is translated (it read "7j" in every language).
+
 = 1.3.7 =
 * Fix: on a user's profile, "Set New Password" opens the password field again. Since 1.3.0, elements WordPress reveals with a script (the "hide-if-js" ones) stayed hidden.
 * Fix: in the redesigned lists, the "Edit" bulk action opens WordPress's bulk edit panel again (change the author, category or status of several posts, pages or products at once). It used to reload the page instead.

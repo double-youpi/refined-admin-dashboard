@@ -4,15 +4,15 @@ Tags: admin theme, dark mode, admin menu editor, dashboard, admin menu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.7
+Stable tag: 1.3.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A free admin theme for WordPress: every screen redrawn in dark or light, an admin menu editor, notices in one place, a dashboard per role.
+A free admin theme for WordPress: every screen restyled in dark or light, an admin menu editor, notices in one place, a dashboard per role.
 
 == Description ==
 
-Double Youpï Refined Admin Dashboard (RAD) is a free WordPress plugin, with no Pro version, that redraws the whole admin in dark or light using WordPress's own components, so your other plugins keep working. It includes Refined Media Library (RML), which adds folders and collections to the media library.
+Double Youpï Refined Admin Dashboard (RAD) is a free WordPress plugin, with no Pro version, that gives the whole admin a new design, in dark or light, using WordPress's own components, so your other plugins keep working. It includes Refined Media Library (RML), which adds folders and collections to the media library.
 
 You get a menu you can reorder, every notice in one place, a dashboard per role and a media library with folders. Deactivating it brings the admin back as it was.
 
@@ -58,7 +58,7 @@ Plugins compete for the top of your screen. All those notices are collected into
 
 **A media library with folders**
 
-Redrawing the admin and leaving the Media screen alone would have been a strange promise, so it is not the one made here.
+Restyling the admin and leaving the Media screen alone would have been a strange promise, so it is not the one made here.
 
 * Folders and collections, by drag and drop. A file can sit in one folder and in as many collections as you like.
 * A detail panel that opens beside the grid rather than over it, with the fields you actually edit.
@@ -105,7 +105,7 @@ No. This plugin includes the whole media library: folders, collections, the deta
 
 = I don't like the WordPress 7 admin. Does this change it? =
 
-Yes. It redraws every admin screen, in dark or light, and it is tested up to WordPress 7.2. Deactivate it and the admin is back as it was before.
+Yes. It restyles every admin screen, in dark or light, and it is tested up to WordPress 7.2. Deactivate it and the admin is back as it was before.
 
 = Does it have a dark mode for the whole admin? =
 
@@ -181,7 +181,7 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Screenshots ==
 
-1. The post list, redrawn. The menu became a rail of seven sections, with a second bar for the sub-pages of the screen you are on.
+1. The post list, in its new design. The menu became a rail of seven sections, with a second bar for the sub-pages of the screen you are on.
 2. The same screen in light. Your choice is remembered and applied before the first paint, so the old interface never flashes past.
 3. Hover a row and its actions line up beside the title: the native ones and those your plugins add, each shown once.
 4. Reorganise the navigation by dragging: move entries between sections, hide them, promote a sub-page to the top level.
@@ -192,12 +192,16 @@ Privacy policy: https://doubleyoupi.com/privacy
 9. Your plugins get the same treatment. WooCommerce here, with every native and third-party row action kept.
 10. One accent colour and your logo. The text contrast against your colour is computed for you, so it stays readable.
 11. Your logo and name on the login screen, in the same design as the admin.
-12. The media library comes included: folders and collections on the left, a filter by file type, the redrawn grid on the right.
+12. The media library comes included: folders and collections on the left, a filter by file type, the new grid on the right.
 13. Click a file and its panel opens beside the grid, with the preview, the folder, the collections and the fields you edit.
 14. Find the files nothing uses. Posts, pages, featured images and custom fields are checked first, and deleting sends files to the trash.
 15. Coming from FileBird or another folder plugin? Preview its folders, then import them in one click. The source plugin is never modified.
 
 == Changelog ==
+
+= 1.3.8 =
+* Change: clearer wording on the overview page, the welcome card and the media library settings.
+* Fix: the "7d" label of the Recent activity and Sales widgets is translated (it read "7j" in every language).
 
 = 1.3.7 =
 * Fix: on a user's profile, "Set New Password" opens the password field again. Since 1.3.0, elements WordPress reveals with a script (the "hide-if-js" ones) stayed hidden.
@@ -227,17 +231,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 * New: with Bricks, rich text fields (ACF WYSIWYG, the classic editor) write in the site's text font, detected from the Bricks theme style.
 * New: two classes to lay out ACF fields, dy-half and dy-choice (see the FAQ).
 
-= 1.3.2 =
-* New: in the media library, a folder you move is shown where it landed (its parent opens, it lights up), with a message and an Undo button; a folder that holds subfolders lists them above the grid.
-* Fix: in the media library, dropping a folder on "Show all media" no longer leaves the "Drop files to upload" window over the whole screen.
-* Fix: in the media library, a move or a rename can no longer put two folders of the same name side by side; "Move to..." indents subfolders; deleting a folder keeps its subfolders in its place.
-* Fix: in the dark theme, the mouse pointer over a text field is light, so it no longer vanishes on dark fields.
-* Fix: on the dashboard, a screen with its own background or accent colour shows it from the first frame, instead of the general accent for a second.
-* Change: sub-pages in the bar under the top bar and in the menu's hover card all carry the section dot. Plugin icons (white, grey or missing next to WordPress's own pages) are gone; icons stay on the menu's top level.
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.3.8 =
+Clearer wording in a few places; the dashboard's "7d" label is translated.
 
 = 1.3.7 =
 The new password field opens again on user profiles; bulk edit works in the redesigned lists.
@@ -253,6 +252,3 @@ Your site icon in the collapsed menu when your logo is wide; smoother menu resiz
 
 = 1.3.3 =
 Cleaner ACF forms: visible active tab, aligned fields, the site's font in rich text fields.
-
-= 1.3.2 =
-Media library folders are easier to find again after a move, with Undo.

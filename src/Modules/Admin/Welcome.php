@@ -179,7 +179,7 @@ JS;
 					<?php wp_nonce_field( self::NONCE ); ?>
 					<button type="submit" class="button button-primary"><?php esc_html_e( 'Got it', 'doubleyoupi-refined-admin-dashboard' ); ?></button>
 				</form>
-				<p class="dy-overview__welcome-text"><?php esc_html_e( 'The menu became a rail with seven sections, lists and the editor were redrawn, notices moved into one place, and the dashboard is modular. Each person picks a light or dark theme from the top bar, and everything else is automatic.', 'doubleyoupi-refined-admin-dashboard' ); ?></p>
+				<p class="dy-overview__welcome-text"><?php esc_html_e( 'The menu became a rail with seven sections, lists and the editor have a new design, notices moved into one place, and the dashboard is modular. Each person picks a light or dark theme from the top bar, and everything else is automatic.', 'doubleyoupi-refined-admin-dashboard' ); ?></p>
 			</div>
 			<div class="dy-overview__welcome-grid">
 				<?php foreach ( $items as $it ) : ?>

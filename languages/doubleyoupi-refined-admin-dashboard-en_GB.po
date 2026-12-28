@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Double Youpi 0.9.40-dev\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-27T17:38:01+00:00\n"
+"POT-Creation-Date: 2026-12-28T17:19:34+00:00\n"
 "PO-Revision-Date: 2026-05-20 22:34+0000\n"
 "Last-Translator: Double Youpï\n"
 "Language-Team: Double Youpï (English (United Kingdom))\n"
@@ -432,8 +432,11 @@ msgstr ""
 
 #: src/Admin/OverviewPage.php:350
 msgid ""
-"Your whole WordPress admin, redrawn. Each part can be turned on or off below."
+"A new design for your whole WordPress admin. Each part can be turned on or "
+"off below."
 msgstr ""
+"A new design for your whole WordPress admin. Each part can be turned on or "
+"off below."
 
 #: src/Admin/OverviewPage.php:379
 msgid "Plugin information"
@@ -1490,6 +1493,12 @@ msgstr "Posts and pages published or updated in the last 7 days."
 #, php-format
 msgid "#%d (untitled)"
 msgstr "#%d (untitled)"
+
+#: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:99
+#: src/Modules/Admin/Dashboard/Widgets/Data/WcSalesTrendWidget.php:122
+msgctxt "short for: the last 7 days"
+msgid "7d"
+msgstr "7d"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:103
 msgid "No recent activity."
@@ -3665,13 +3674,13 @@ msgstr "Here is what changed"
 
 #: src/Modules/Admin/Welcome.php:182
 msgid ""
-"The menu became a rail with seven sections, lists and the editor were "
-"redrawn, notices moved into one place, and the dashboard is modular. Each "
+"The menu became a rail with seven sections, lists and the editor have a new "
+"design, notices moved into one place, and the dashboard is modular. Each "
 "person picks a light or dark theme from the top bar, and everything else is "
 "automatic."
 msgstr ""
-"The menu became a rail with seven sections, lists and the editor were "
-"redrawn, notices moved into one place, and the dashboard is modular. Each "
+"The menu became a rail with seven sections, lists and the editor have a new "
+"design, notices moved into one place, and the dashboard is modular. Each "
 "person picks a light or dark theme from the top bar, and everything else is "
 "automatic."
 
@@ -4737,8 +4746,10 @@ msgstr ""
 #: src/Modules/MediaLibrary/Settings.php:444
 msgid ""
 "Double Youpï Refined Admin Dashboard includes this media library, and "
-"redraws the rest of the admin the same way. It is free too."
+"restyles the rest of the admin the same way. It is free too."
 msgstr ""
+"Double Youpï Refined Admin Dashboard includes this media library, and "
+"restyles the rest of the admin the same way. It is free too."
 
 #: src/Modules/MediaLibrary/Settings.php:445
 msgid "Read about it"

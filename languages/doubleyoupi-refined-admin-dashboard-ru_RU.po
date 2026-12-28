@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-27T17:38:01+00:00\n"
+"POT-Creation-Date: 2026-12-28T17:19:34+00:00\n"
 "Language: ru_RU\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
@@ -437,10 +437,11 @@ msgstr ""
 
 #: src/Admin/OverviewPage.php:350
 msgid ""
-"Your whole WordPress admin, redrawn. Each part can be turned on or off below."
+"A new design for your whole WordPress admin. Each part can be turned on or "
+"off below."
 msgstr ""
-"Вся ваша админ-панель WordPress, перерисованная заново. Каждую часть можно "
-"включить или отключить ниже."
+"Новый дизайн для всей админ-панели WordPress. Каждую часть можно включить "
+"или отключить ниже."
 
 #: src/Admin/OverviewPage.php:379
 msgid "Plugin information"
@@ -1522,6 +1523,12 @@ msgstr "Записи и страницы, опубликованные или о
 #, php-format
 msgid "#%d (untitled)"
 msgstr "#%d (без названия)"
+
+#: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:99
+#: src/Modules/Admin/Dashboard/Widgets/Data/WcSalesTrendWidget.php:122
+msgctxt "short for: the last 7 days"
+msgid "7d"
+msgstr "7 дн."
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:103
 msgid "No recent activity."
@@ -3766,15 +3773,15 @@ msgstr "Вот что изменилось"
 
 #: src/Modules/Admin/Welcome.php:182
 msgid ""
-"The menu became a rail with seven sections, lists and the editor were "
-"redrawn, notices moved into one place, and the dashboard is modular. Each "
+"The menu became a rail with seven sections, lists and the editor have a new "
+"design, notices moved into one place, and the dashboard is modular. Each "
 "person picks a light or dark theme from the top bar, and everything else is "
 "automatic."
 msgstr ""
 "Меню превратилось в боковую навигацию из семи разделов, списки и редактор "
-"перерисованы, уведомления собраны в одном месте, а консоль стала модульной. "
-"Каждый выбирает светлую или тёмную тему на верхней панели, всё остальное "
-"происходит автоматически."
+"получили новый дизайн, уведомления собраны в одном месте, а консоль стала "
+"модульной. Каждый выбирает светлую или тёмную тему на верхней панели, всё "
+"остальное происходит автоматически."
 
 #: src/Modules/MediaLibrary/CollectionManager.php:170
 #: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:254
@@ -4861,10 +4868,10 @@ msgstr ""
 #: src/Modules/MediaLibrary/Settings.php:444
 msgid ""
 "Double Youpï Refined Admin Dashboard includes this media library, and "
-"redraws the rest of the admin the same way. It is free too."
+"restyles the rest of the admin the same way. It is free too."
 msgstr ""
-"Double Youpï Refined Admin Dashboard включает эту библиотеку файлов и так же "
-"перерисовывает остальную часть админ-панели. Он тоже бесплатный."
+"Double Youpï Refined Admin Dashboard включает эту библиотеку файлов и в том "
+"же стиле меняет дизайн остальной админ-панели. Он тоже бесплатный."
 
 #: src/Modules/MediaLibrary/Settings.php:445
 msgid "Read about it"

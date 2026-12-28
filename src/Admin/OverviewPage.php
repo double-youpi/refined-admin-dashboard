@@ -347,7 +347,7 @@ final class OverviewPage {
 					$plugin_name = (string) $entry['name'];
 				}
 			} elseif ( ! empty( $present ) ) {
-				$tagline = __( 'Your whole WordPress admin, redrawn. Each part can be turned on or off below.', 'doubleyoupi-refined-admin-dashboard' );
+				$tagline = __( 'A new design for your whole WordPress admin. Each part can be turned on or off below.', 'doubleyoupi-refined-admin-dashboard' );
 			}
 			// Random quip in place of the "X / Y active modules" counter
 			// (meaningless in solo mode). Draws from a generic pool + module-specific ones.

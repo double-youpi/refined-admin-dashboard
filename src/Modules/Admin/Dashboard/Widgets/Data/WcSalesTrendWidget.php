@@ -119,7 +119,7 @@ final class WcSalesTrendWidget extends AbstractWcWidget {
 		?>
 		<div class="dy-dashboard__card-h">
 			<span class="dy-dashboard__card-title"><?php esc_html_e( 'Sales (7 days)', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
-			<span class="dy-dashboard__card-meta">7j</span>
+			<span class="dy-dashboard__card-meta"><?php echo esc_html_x( '7d', 'short for: the last 7 days', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
 		</div>
 		<div class="dy-dashboard__card-body">
 			<div class="dy-dashboard__row dy-dashboard__row--baseline">

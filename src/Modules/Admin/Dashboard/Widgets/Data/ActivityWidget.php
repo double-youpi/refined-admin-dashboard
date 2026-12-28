@@ -96,7 +96,7 @@ final class ActivityWidget extends AbstractDataWidget {
 		?>
 		<div class="dy-dashboard__card-h">
 			<span class="dy-dashboard__card-title"><?php esc_html_e( 'Recent activity', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
-			<span class="dy-dashboard__card-meta">7j</span>
+			<span class="dy-dashboard__card-meta"><?php echo esc_html_x( '7d', 'short for: the last 7 days', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
 		</div>
 		<div class="dy-dashboard__card-body">
 			<?php if ( empty( $items ) ) : ?>

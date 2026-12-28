@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-27T17:38:01+00:00\n"
+"POT-Creation-Date: 2026-12-28T17:19:34+00:00\n"
 "Language: it_IT\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -436,10 +436,11 @@ msgstr ""
 
 #: src/Admin/OverviewPage.php:350
 msgid ""
-"Your whole WordPress admin, redrawn. Each part can be turned on or off below."
+"A new design for your whole WordPress admin. Each part can be turned on or "
+"off below."
 msgstr ""
-"Tutta la tua amministrazione WordPress, ridisegnata. Ogni parte si attiva o "
-"si disattiva qui sotto."
+"Un nuovo design per tutta la tua amministrazione WordPress. Ogni parte si "
+"attiva o si disattiva qui sotto."
 
 #: src/Admin/OverviewPage.php:379
 msgid "Plugin information"
@@ -1522,6 +1523,12 @@ msgstr "Articoli e pagine pubblicati o aggiornati negli ultimi 7 giorni."
 #, php-format
 msgid "#%d (untitled)"
 msgstr "#%d (senza titolo)"
+
+#: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:99
+#: src/Modules/Admin/Dashboard/Widgets/Data/WcSalesTrendWidget.php:122
+msgctxt "short for: the last 7 days"
+msgid "7d"
+msgstr "7 g"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:103
 msgid "No recent activity."
@@ -3745,13 +3752,13 @@ msgstr "Ecco cosa è cambiato"
 
 #: src/Modules/Admin/Welcome.php:182
 msgid ""
-"The menu became a rail with seven sections, lists and the editor were "
-"redrawn, notices moved into one place, and the dashboard is modular. Each "
+"The menu became a rail with seven sections, lists and the editor have a new "
+"design, notices moved into one place, and the dashboard is modular. Each "
 "person picks a light or dark theme from the top bar, and everything else is "
 "automatic."
 msgstr ""
-"Il menu è diventato una barra con sette sezioni, elenchi ed editor sono "
-"stati ridisegnati, gli avvisi sono raccolti in un unico posto e la bacheca è "
+"Il menu è diventato una barra con sette sezioni, elenchi ed editor hanno un "
+"nuovo design, gli avvisi sono raccolti in un unico posto e la bacheca è "
 "modulare. Ogni persona sceglie un tema chiaro o scuro dalla barra superiore, "
 "e tutto il resto è automatico."
 
@@ -4850,7 +4857,7 @@ msgstr ""
 #: src/Modules/MediaLibrary/Settings.php:444
 msgid ""
 "Double Youpï Refined Admin Dashboard includes this media library, and "
-"redraws the rest of the admin the same way. It is free too."
+"restyles the rest of the admin the same way. It is free too."
 msgstr ""
 "Double Youpï Refined Admin Dashboard include questa libreria multimediale e "
 "ridisegna il resto dell’amministrazione allo stesso modo. È gratuito anche "

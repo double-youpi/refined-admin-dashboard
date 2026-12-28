@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-27T17:38:01+00:00\n"
+"POT-Creation-Date: 2026-12-28T17:19:34+00:00\n"
 "Language: hi_IN\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -429,10 +429,11 @@ msgstr ""
 
 #: src/Admin/OverviewPage.php:350
 msgid ""
-"Your whole WordPress admin, redrawn. Each part can be turned on or off below."
+"A new design for your whole WordPress admin. Each part can be turned on or "
+"off below."
 msgstr ""
-"आपका पूरा WordPress प्रशासन, नए सिरे से बनाया गया। हर हिस्सा नीचे चालू या बंद किया "
-"जा सकता है।"
+"आपके पूरे WordPress प्रशासन के लिए नया डिज़ाइन। हर हिस्सा नीचे चालू या बंद किया जा "
+"सकता है।"
 
 #: src/Admin/OverviewPage.php:379
 msgid "Plugin information"
@@ -1501,6 +1502,12 @@ msgstr "पिछले 7 दिनों में प्रकाशित य
 #, php-format
 msgid "#%d (untitled)"
 msgstr "#%d (शीर्षकहीन)"
+
+#: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:99
+#: src/Modules/Admin/Dashboard/Widgets/Data/WcSalesTrendWidget.php:122
+msgctxt "short for: the last 7 days"
+msgid "7d"
+msgstr "7 दिन"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ActivityWidget.php:103
 msgid "No recent activity."
@@ -3665,14 +3672,14 @@ msgstr "यह बदला है"
 
 #: src/Modules/Admin/Welcome.php:182
 msgid ""
-"The menu became a rail with seven sections, lists and the editor were "
-"redrawn, notices moved into one place, and the dashboard is modular. Each "
+"The menu became a rail with seven sections, lists and the editor have a new "
+"design, notices moved into one place, and the dashboard is modular. Each "
 "person picks a light or dark theme from the top bar, and everything else is "
 "automatic."
 msgstr ""
-"मेनू सात खंडों वाली रेल बन गया, सूचियाँ और संपादक नए सिरे से बने, सूचनाएँ एक जगह आ गईं और "
-"डैशबोर्ड मॉड्यूलर है। हर व्यक्ति ऊपरी बार से हल्की या गहरी थीम चुनता है, और बाकी सब "
-"स्वचालित है।"
+"मेनू सात खंडों वाली रेल बन गया, सूचियों और संपादक को नया डिज़ाइन मिला, सूचनाएँ एक जगह आ "
+"गईं और डैशबोर्ड मॉड्यूलर है। हर व्यक्ति ऊपरी बार से हल्की या गहरी थीम चुनता है, और बाकी "
+"सब स्वचालित है।"
 
 #: src/Modules/MediaLibrary/CollectionManager.php:170
 #: src/Modules/MediaLibrary/Integrations/BricksFolderProvider.php:254
@@ -4751,10 +4758,10 @@ msgstr ""
 #: src/Modules/MediaLibrary/Settings.php:444
 msgid ""
 "Double Youpï Refined Admin Dashboard includes this media library, and "
-"redraws the rest of the admin the same way. It is free too."
+"restyles the rest of the admin the same way. It is free too."
 msgstr ""
 "Double Youpï Refined Admin Dashboard में यह मीडिया लाइब्रेरी शामिल है, और यह बाकी "
-"प्रशासन को भी उसी तरह नए सिरे से बनाता है। यह भी निःशुल्क है।"
+"प्रशासन को भी उसी तरह नया डिज़ाइन देता है। यह भी निःशुल्क है।"
 
 #: src/Modules/MediaLibrary/Settings.php:445
 msgid "Read about it"
