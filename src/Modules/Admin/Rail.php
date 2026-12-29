@@ -660,26 +660,28 @@ JS;
 
 	private function markup_brand(): string {
 		$settings   = Settings::instance();
-		$logo_url   = $settings->logo_url();
+		$has_logo   = $settings->has_logo();
 		$dashboard  = esc_url( admin_url( 'index.php' ) );
 		$home_label = esc_attr__( 'Dashboard', 'doubleyoupi-refined-admin-dashboard' );
 		// A logo of one's own is the brand: it takes the rail's width and the
 		// "Admin" word steps aside (Adrian's request, 10/12/2026, RAD 1.2.7).
-		$brand_name = $logo_url ? '' : esc_html__( 'Admin', 'doubleyoupi-refined-admin-dashboard' );
+		$brand_name = $has_logo ? '' : esc_html__( 'Admin', 'doubleyoupi-refined-admin-dashboard' );
 
 		// A wide logo cannot shrink to the collapsed rail's square: there, the
 		// site icon (WordPress's own square image) takes over, or the site's
 		// initial on an accent tile. No setting (RAD 1.3.4). The swap follows
 		// the rail's width, like the labels; a squarer logo shows in both states.
-		$inner = $logo_url
-			? '<img class="dy-rail-logo__full" src="' . esc_url( $logo_url ) . '" alt="" />' . self::compact_logo_html()
+		$inner = $has_logo
+			// One <img> per theme when they differ (Settings::logo_img_html).
+			? $settings->logo_img_html( 'dy-rail-logo__full' ) . self::compact_logo_html()
 			: self::default_logo_svg();
 
 		// Concatenation (not heredoc: PluginCheck.CodeAnalysis.Heredoc.NotAllowed).
 		// Values escaped at insertion; $inner is markup built with esc_url above.
 		$classes = 'dy-rail-brand';
-		if ( $logo_url ) {
-			$shape    = self::logo_shape( $settings->logo_id() );
+		if ( $has_logo ) {
+			// Two versions of one brand share its shape: the dark one decides.
+			$shape    = self::logo_shape( $settings->logo_id_for( 'dark' ) );
 			$classes .= ' dy-rail-brand--custom' . ( 'wide' === $shape ? ' dy-rail-brand--wide' : '' ) . ( '' === $shape ? ' dy-rail-brand--measure' : '' );
 		}
 
@@ -692,16 +694,33 @@ JS;
 	}
 
 	/**
-	 * Mark of the collapsed rail when the logo is wide: the site icon, or the
-	 * first letter of the site's name. Shown only with `.dy-rail-brand--wide`.
+	 * Mark of the collapsed rail when the logo is wide: per theme, its own
+	 * icon (RAD 1.4.0), else the site icon, else the first letter of the
+	 * site's name. Shown only with `.dy-rail-brand--wide`. One element per
+	 * theme only when they differ, switched by CSS like the logo. The site
+	 * icon is marked for admin.js, which measures it on both grounds and
+	 * gives it a rounded plate where it fades (dark glyph on the dark rail).
 	 */
 	private static function compact_logo_html(): string {
-		if ( function_exists( 'has_site_icon' ) && has_site_icon() ) {
-			return '<span class="dy-rail-logo__compact"><img src="' . esc_url( get_site_icon_url( 64 ) ) . '" alt="" /></span>';
+		$settings = Settings::instance();
+		$name     = trim( wp_strip_all_tags( (string) get_bloginfo( 'name' ) ) );
+		$letter   = '' !== $name ? mb_strtoupper( mb_substr( $name, 0, 1 ) ) : '';
+		$site     = Settings::site_icon_url();
+		$mark     = static function ( string $url, string $class ) use ( $letter, $site ): string {
+			if ( '' === $url ) {
+				return '<span class="' . esc_attr( trim( 'dy-rail-logo__letter ' . $class ) ) . '">' . esc_html( $letter ) . '</span>';
+			}
+			return '<img class="' . esc_attr( $class ) . '" src="' . esc_url( $url ) . '" alt=""' . ( $url === $site ? ' data-dy-auto-plate' : '' ) . ' />';
+		};
+		$dark  = $settings->icon_url_for( 'dark' );
+		$light = $settings->icon_url_for( 'light' );
+		if ( $dark === $light ) {
+			if ( '' === $dark ) {
+				return '<span class="dy-rail-logo__compact dy-rail-logo__compact--letter">' . esc_html( $letter ) . '</span>';
+			}
+			return '<span class="dy-rail-logo__compact">' . $mark( $dark, '' ) . '</span>';
 		}
-		$name   = trim( wp_strip_all_tags( (string) get_bloginfo( 'name' ) ) );
-		$letter = '' !== $name ? mb_strtoupper( mb_substr( $name, 0, 1 ) ) : '';
-		return '<span class="dy-rail-logo__compact dy-rail-logo__compact--letter">' . esc_html( $letter ) . '</span>';
+		return '<span class="dy-rail-logo__compact">' . $mark( $dark, 'dy-logo--dark' ) . $mark( $light, 'dy-logo--light' ) . '</span>';
 	}
 
 	/**
@@ -710,7 +729,7 @@ JS;
 	 * 'wide' or 'narrow' from the attachment's sizes; '' when they are
 	 * unknown (an SVG, a logo without attachment): admin.js measures it.
 	 */
-	private static function logo_shape( int $logo_id ): string {
+	public static function logo_shape( int $logo_id ): string {
 		$src = $logo_id > 0 ? wp_get_attachment_image_src( $logo_id, 'full' ) : false;
 		if ( ! is_array( $src ) || empty( $src[1] ) || empty( $src[2] ) || (int) $src[1] <= 1 || (int) $src[2] <= 1 ) {
 			return '';

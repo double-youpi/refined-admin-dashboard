@@ -32,6 +32,16 @@ body.dy-admin.no-js .wp-core-ui .hide-if-no-js {
   display: none;
 }
 
+// A logo or a collapsed-rail icon per theme (RAD 1.4.0, Settings::logo_img_html,
+// Rail::compact_logo_html): both are in
+// the page, the theme on <body> shows one. Rail and login screen alike; no
+// script, so the theme toggle swaps it at once. Specific enough to beat the
+// rail's and the login screen's own `display` on their logo.
+html body.dy-theme-light :is(img, span).dy-logo--dark,
+html body:not(.dy-theme-light) :is(img, span).dy-logo--light {
+  display: none;
+}
+
 ::selection {
   background-color: var(--dya-line-color, var(--dya-line-content));
 }

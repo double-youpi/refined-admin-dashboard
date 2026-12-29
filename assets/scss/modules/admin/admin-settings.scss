@@ -275,37 +275,204 @@ body.dy-admin .dy-accent-picker .wp-picker-container input[type="text"].iris-err
 // ── Logo ────────────────────────────────────────────────────
 .dy-logo-field {
 	display: flex;
-	align-items: center;
-	flex-wrap: wrap;
-	gap: 14px;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 12px;
 }
-.dy-logo-preview {
-	flex-shrink: 0;
+
+// One row per theme (RAD 1.4.0), each preview on the rail's ground in that
+// theme, whatever the theme of the person setting it: the dark one is the
+// dark theme's --dya-bg (_tokens.scss), the light one the accent wash of the
+// light rail (_rail.scss). Keep them in step with those two. With a wide
+// logo, a first column shows the collapsed rail's icon.
+.dy-logo-themes {
+	display: grid;
+	gap: 10px;
+	width: 100%;
+	max-width: 420px;
+}
+.dy-logo-head,
+.dy-logo-theme {
+	display: grid;
+	grid-template-columns: 52px 64px minmax(0, 1fr);
+	column-gap: 10px;
+	align-items: center;
+	min-width: 0;
+}
+.dy-logo-head {
+	margin-bottom: -4px;
+	font-size: 11px;
+	color: var(--dya-ink-mute);
+}
+.dy-logo-head__icon { text-align: center; }
+.dy-logo-field:not([data-icon="1"]) {
+	.dy-logo-head { display: none; }
+	.dy-logo-theme { grid-template-columns: 52px minmax(0, 1fr); }
+	.dy-logo-stage--icon { display: none; }
+}
+.dy-logo-theme__notes {
+	grid-column: 2 / -1;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+
+	&:has(> :not([hidden])) { margin-top: 6px; }
+}
+.dy-logo-theme__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 14px;
+
+	&:not(:has(> :not([hidden]))) { display: none; }
+}
+// The collapsed rail's icon, at the rail's own size.
+.dy-logo-stage.dy-logo-stage--icon {
+	padding: 0;
+
+	img {
+		width: 36px;
+		height: 36px;
+		max-height: none;
+		border-radius: 9px;
+	}
+	// The site icon where it fades: the plate admin.js gives it in the rail.
+	img.dy-plate {
+		box-sizing: border-box;
+		padding: 6px;
+	}
+	.dy-logo-stage__change {
+		padding: 4px;
+		font-size: 10.5px;
+		line-height: 1.15;
+		text-align: center;
+	}
+}
+.dy-logo-stage--dark img.dy-plate { background: rgba(255, 255, 255, .92); }
+.dy-logo-stage--light img.dy-plate { background: #16181d; }
+.dy-logo-stage__letter {
 	display: grid;
 	place-items: center;
-	width: 64px;
+	width: 36px;
+	height: 36px;
+	border-radius: 9px;
+	background: color-mix(in srgb, var(--dya-accent) 14%, #fff);
+	color: color-mix(in srgb, var(--dya-accent) 80%, #000);
+	font-size: 18px;
+	font-weight: 600;
+}
+.dy-logo-stage {
+	appearance: none;
+	position: relative;
+	display: grid;
+	place-items: center;
+	width: 100%;
 	height: 64px;
-	padding: 10px;
+	padding: 12px 14px;
+	border: 0;
 	border-radius: var(--dya-r-md);
-	background: var(--dya-paper-3);
-	color: var(--dya-ink);
+	cursor: pointer;
 	overflow: hidden;
-	// One track of a definite size: without it the row is `auto`, a
-	// percentage height has nothing to resolve against, and the default logo
-	// kept its own height attribute (59 px in a 44 px box, overflowing).
 	grid-template: minmax(0, 1fr) / minmax(0, 1fr);
 
-	// Fill the padded box; the SVG viewBox and object-fit keep the ratio.
 	img,
 	svg {
 		display: block;
 		width: 100%;
 		height: 100%;
+		max-height: 34px;
 		object-fit: contain;
 	}
+
+	&:disabled { cursor: default; }
+	&:focus-visible {
+		outline: 2px solid var(--dya-accent);
+		outline-offset: 2px;
+	}
 }
-.dy-logo-field__meta { display: flex; flex-direction: column; gap: 8px; }
-.dy-logo-field__buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.dy-logo-stage--dark {
+	background: #0c0e13;
+	color: #fff;
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07);
+}
+.dy-logo-stage--light {
+	background: color-mix(in srgb, var(--dya-accent) 10%, #fff);
+	color: #16181d;
+	box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .06);
+}
+.dy-logo-stage__own {
+	position: absolute;
+	top: 5px;
+	right: 8px;
+	font-size: 10px;
+	line-height: 1.2;
+	opacity: .6;
+
+	&[hidden] { display: none; }
+}
+// "Change", on hover or keyboard focus, once there is a logo to change.
+.dy-logo-stage__change {
+	position: absolute;
+	inset: 0;
+	display: grid;
+	place-items: center;
+	background: rgba(12, 14, 19, .78);
+	-webkit-backdrop-filter: blur(2px);
+	backdrop-filter: blur(2px);
+	color: #fff;
+	font-size: 12px;
+	font-weight: 600;
+	opacity: 0;
+	transition: opacity .15s $ease-out;
+	pointer-events: none;
+}
+.dy-logo-field[data-has-logo="1"] .dy-logo-stage:not(:disabled):is(:hover, :focus-visible) .dy-logo-stage__change { opacity: 1; }
+.dy-logo-field[data-has-logo="0"] .dy-logo-stage__change { display: none; }
+.dy-logo-theme__name {
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--dya-ink);
+}
+.dy-logo-theme__warn {
+	display: flex;
+	align-items: flex-start;
+	gap: 6px;
+	font-size: 11.5px;
+	line-height: 1.4;
+	color: var(--dya-warn);
+
+	&::before {
+		content: "";
+		flex: none;
+		width: 6px;
+		height: 6px;
+		margin-top: .45em;
+		border-radius: 50%;
+		background: currentColor;
+	}
+	&[hidden] { display: none; }
+}
+// Deep enough to win over `body[class*="page_doubleyoupi"] .wrap .button-link`
+// (padding 4px 8px, our pages' link buttons): this one sits flush.
+.dy-adset .dy-logo-theme :is(.dy-logo-theme__own, .dy-logo-theme__own-icon).button-link {
+	padding: 0;
+	margin: 0;
+	font-size: 11.5px;
+	text-align: left;
+	text-decoration: none;
+	color: var(--dya-accent-text, var(--dya-accent));
+
+	&:hover { text-decoration: underline; }
+	&[hidden] { display: none; }
+}
+.dy-logo-field__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0;
+
+	// "Choose image" leaves once there is a logo: the previews change it.
+	.button[hidden] { display: none; }
+}
 .dy-logo-field__hint { font-size: 11.5px; color: var(--dya-ink-mute); }
 
 // ── The seven line colors, under "Accent on every menu line" ─

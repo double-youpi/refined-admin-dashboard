@@ -4,7 +4,7 @@ Tags: admin theme, dark mode, admin menu editor, dashboard, admin menu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.8
+Stable tag: 1.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,11 @@ Privacy policy: https://doubleyoupi.com/privacy
 
 == Changelog ==
 
+= 1.4.0 =
+* New: a logo for each theme, if you want one. Settings show your logo on the light rail and on the dark rail, one row per theme. "Change logo" changes it for both themes; click a preview to change it for that theme only. A logo that fades on its background is flagged ("Hard to see on this background"). The rail and the login screen switch logos with the theme, at once.
+* New: with a wide logo, the collapsed menu's icon can be set for each theme too (by default, your site icon from Settings > General). A site icon that fades on the menu's background, such as a dark icon on a transparent background in the dark theme, gets a rounded backing automatically.
+* Profiles: export and import carry the logo and the icon of each theme.
+
 = 1.3.8 =
 * Change: clearer wording on the overview page, the welcome card and the media library settings.
 * Fix: the "7d" label of the Recent activity and Sales widgets is translated (it read "7j" in every language).
@@ -222,18 +227,12 @@ Privacy policy: https://doubleyoupi.com/privacy
 * Fix: while you drag the menu's edge, or while it opens or closes, labels keep their lines and fade out at the edge, instead of breaking onto two or three lines at every step.
 * Fix: in the command palette (Ctrl/Cmd + K), the category of the chosen row ("View", "Edit"...) is readable on the accent colour.
 
-= 1.3.3 =
-* Fix: on ACF's screens (field groups, post types, options pages...), the entries of the menu's hover card no longer turn blue.
-* Fix: ACF forms show which tab is open again: the active tab is underlined in the accent colour, on a tab bar that sits on a band. Many tabs wrap whole.
-* Fix: ACF choices laid side by side (radio buttons, checkboxes) no longer touch each other in the redesigned editor.
-* Fix: ACF tabs placed on the left are readable in the dark theme: their column no longer stays light grey, and the open tab gets an accent bar.
-* Change: ACF fields set side by side show their help text under the input, so inputs on one row stay aligned. An empty repeater shows only its add button, an empty gallery takes 120px instead of 400px, and block repeaters get a clear line between rows.
-* New: with Bricks, rich text fields (ACF WYSIWYG, the classic editor) write in the site's text font, detected from the Bricks theme style.
-* New: two classes to lay out ACF fields, dy-half and dy-choice (see the FAQ).
-
 The complete history is in changelog.txt, in the plugin folder, and on GitHub: https://github.com/double-youpi/refined-admin-dashboard
 
 == Upgrade Notice ==
+
+= 1.4.0 =
+Optional logo and menu icon per theme; a site icon that fades on the menu gets a backing.
 
 = 1.3.8 =
 Clearer wording in a few places; the dashboard's "7d" label is translated.
@@ -249,6 +248,3 @@ Media library: subfolder media in parent folders, solid file tiles, an adaptive 
 
 = 1.3.4 =
 Your site icon in the collapsed menu when your logo is wide; smoother menu resizing.
-
-= 1.3.3 =
-Cleaner ACF forms: visible active tab, aligned fields, the site's font in rich text fields.

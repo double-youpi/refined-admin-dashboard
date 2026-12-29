@@ -195,7 +195,8 @@
 	}
 
 	function flashSaved (key) {
-		const unit = document.querySelector('#dy-adset [data-unit="' + key + '"]');
+		// The two logos of a theme of its own belong to the Logo card.
+		const unit = document.querySelector('#dy-adset [data-unit="' + (0 === key.indexOf('logo') ? 'logo' : key) + '"]');
 		if (!unit) return;
 		unit.classList.remove('is-saved');
 		void unit.offsetWidth; // restart the transition on a quick second change
@@ -443,53 +444,268 @@
 	});
 
 	// ── Logo ──────────────────────────────────────────────────
+	// A common logo, and optionally one of its own per theme (RAD 1.4.0).
+	// Each preview sits on the rail's ground in its theme. Two gestures:
+	// the button changes the logo of both themes, a click on a preview
+	// changes that theme only. With a wide logo, the collapsed rail shows
+	// an icon (the site icon by default), with the same gesture. A logo or
+	// an icon of one's own that fades on its ground is flagged; the site
+	// icon gets a plate instead, as in the rail (admin.js).
 
 	$(function () {
+		const $field = $('.dy-logo-field');
+		if (!$field.length) return;
 		const $pickBtn  = $('#dy_logo_pick');
 		const $clearBtn = $('#dy_logo_clear');
-		const $urlInput = $('#dy_logo_url_input');
-		const $idInput  = $('#dy_logo_id_input');
-		const $preview  = $('#dy-logo-preview');
 		const $hint     = $('.dy-logo-field__hint');
 		const tpl       = document.getElementById('dy-default-logo');
 		const fallback  = tpl ? tpl.innerHTML : '';
-		let frame;
+		const OTHER     = { light: 'dark', dark: 'light' };
+		const siteIcon  = String($field.attr('data-site-icon') || '');
+		const letter    = String($field.attr('data-letter') || '');
+		const KEYS      = ['logo', 'logo_light', 'logo_dark', 'icon_light', 'icon_dark'];
 
-		function paint (url) {
-			const html = url ? '<img src="' + encodeURI(url) + '" alt="" />' : fallback;
-			$preview.html(html);
-			// The logo above the rail follows at once.
-			$('.dy-rail-logo').html(html);
-			$pickBtn.text(url ? t('changeImage') : t('chooseImage'));
-			$clearBtn.prop('disabled', !url);
-			$hint.prop('hidden', !!url);
+		const state = {};
+		KEYS.forEach(function (key) {
+			state[key] = {
+				url: String($field.find('[data-logo-url="' + key + '"]').val() || ''),
+				id: parseInt($field.find('[data-logo-id="' + key + '"]').val(), 10) || 0,
+			};
+		});
+
+		// Same order as Settings::logo_url_for() and icon_url_for().
+		function shown (theme) {
+			return state['logo_' + theme].url || state.logo.url || state['logo_' + OTHER[theme]].url;
 		}
+		function iconShown (theme) {
+			return state['icon_' + theme].url || siteIcon;
+		}
+
+		function img (url, cls) {
+			return '<img' + (cls ? ' class="' + cls + '"' : '') + ' src="' + encodeURI(url) + '" alt="" />';
+		}
+		function esc (text) {
+			return String(text).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
+		}
+
+		function set (key, url, id) {
+			state[key] = { url: url, id: id };
+			$field.find('[data-logo-url="' + key + '"]').val(url);
+			$field.find('[data-logo-id="' + key + '"]').val(id);
+			return save(key, url, { id: id });
+		}
+
+		// The collapsed rail shows an icon only beside a wide logo (Rail::WIDE_LOGO_RATIO).
+		function decideIcon () {
+			const url = shown('dark');
+			if (!url) { $field.attr('data-icon', '0'); return; }
+			const pic = new Image();
+			pic.onload = function () {
+				if (shown('dark') !== url) return;
+				$field.attr('data-icon', pic.naturalWidth / (pic.naturalHeight || 1) >= 2 ? '1' : '0');
+			};
+			pic.src = url;
+		}
+
+		function paint () {
+			const has = !!shown('dark');
+			$field.attr('data-has-logo', has ? '1' : '0');
+			['light', 'dark'].forEach(function (theme) {
+				const own     = !!state['logo_' + theme].url;
+				const ownIcon = !!state['icon_' + theme].url;
+				const $row    = $field.find('.dy-logo-theme[data-theme="' + theme + '"]');
+				const $logo   = $row.find('.dy-logo-stage--logo');
+				const $icon   = $row.find('.dy-logo-stage--icon');
+				$logo.find('img, svg').remove();
+				$logo.prepend(has ? img(shown(theme)) : fallback);
+				$icon.find('img, .dy-logo-stage__letter').remove();
+				$icon.prepend(iconShown(theme) ? img(iconShown(theme)) : '<span class="dy-logo-stage__letter">' + esc(letter) + '</span>');
+				$row.attr('data-own', own ? '1' : '0').attr('data-own-icon', ownIcon ? '1' : '0');
+				$logo.find('.dy-logo-stage__own').prop('hidden', !own);
+				$row.find('.dy-logo-theme__own').prop('hidden', !own);
+				$row.find('.dy-logo-theme__own-icon').prop('hidden', !ownIcon);
+				measureRow(theme);
+			});
+			$pickBtn.text(has ? t('changeLogo') : t('chooseLogo'));
+			$clearBtn.prop('disabled', !has);
+			$hint.prop('hidden', has);
+			decideIcon();
+
+			// The logo above the rail follows at once, one image per theme
+			// when they differ (the CSS of _base.scss shows the right one),
+			// and so does the collapsed rail's icon (Rail::compact_logo_html).
+			paintRailIcon();
+			const dark  = shown('dark');
+			const light = shown('light');
+			const $rail = $('.dy-rail-logo');
+			const html  = dark === light ? img(dark, 'dy-rail-logo__full')
+				: img(dark, 'dy-rail-logo__full dy-logo--dark') + img(light, 'dy-rail-logo__full dy-logo--light');
+			if (has && $rail.find('.dy-rail-logo__full').length) {
+				$rail.find('.dy-rail-logo__full').remove();
+				$rail.prepend(html);
+			} else {
+				$rail.html(has ? html : fallback);
+			}
+		}
+
+		function paintRailIcon () {
+			const $compact = $('.dy-rail-logo__compact');
+			if (!$compact.length) return; // no wide logo on this page yet: the next one has it
+			const mark = function (theme, cls) {
+				const url = iconShown(theme);
+				if (!url) return '<span class="dy-rail-logo__letter' + (cls ? ' ' + cls : '') + '">' + esc(letter) + '</span>';
+				return '<img' + (cls ? ' class="' + cls + '"' : '') + ' src="' + encodeURI(url) + '" alt=""' + (url === siteIcon ? ' data-dy-auto-plate' : '') + ' />';
+			};
+			const same = iconShown('dark') === iconShown('light');
+			$compact.toggleClass('dy-rail-logo__compact--letter', same && !iconShown('dark'));
+			$compact.html(same ? (iconShown('dark') ? mark('dark', '') : esc(letter))
+				: mark('dark', 'dy-logo--dark') + mark('light', 'dy-logo--light'));
+		}
+
+		// ── Does it show on its ground? ──
+		// Share of the visible pixels too close to the ground (contrast
+		// under 1.5:1). Most of them: faint. An image the canvas cannot read
+		// (another domain) is left alone.
+		function lin (c) {
+			c /= 255;
+			return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+		}
+		function lum (r, g, b) {
+			return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+		}
+		function groundLum (el) {
+			const c = getComputedStyle(el).backgroundColor;
+			const n = (c.match(/[\d.]+/g) || [0, 0, 0]).map(Number);
+			// color(srgb r g b) gives 0..1, rgb() gives 0..255.
+			const k = /^color\(/.test(c) ? 255 : 1;
+			return lum(n[0] * k, n[1] * k, n[2] * k);
+		}
+		function faint (url, stage, done) {
+			if (!url) { done(false); return; }
+			const pic = new Image();
+			pic.onload = function () {
+				const w = 96;
+				const h = Math.min(96, Math.max(1, Math.round(w * (pic.naturalHeight || 1) / (pic.naturalWidth || 1))));
+				const canvas = document.createElement('canvas');
+				canvas.width = w;
+				canvas.height = h;
+				let data;
+				try {
+					const ctx = canvas.getContext('2d');
+					ctx.drawImage(pic, 0, 0, w, h);
+					data = ctx.getImageData(0, 0, w, h).data;
+				} catch (e) {
+					done(false);
+					return;
+				}
+				const g = groundLum(stage);
+				let seen = 0;
+				let low = 0;
+				for (let i = 0; i < data.length; i += 4) {
+					if (data[i + 3] < 128) continue;
+					seen++;
+					const l = lum(data[i], data[i + 1], data[i + 2]);
+					if ((Math.max(l, g) + 0.05) / (Math.min(l, g) + 0.05) < 1.5) low++;
+				}
+				done(seen > 20 && low / seen > 0.7);
+			};
+			pic.onerror = function () { done(false); };
+			pic.src = url;
+		}
+		function measureRow (theme) {
+			const $row  = $field.find('.dy-logo-theme[data-theme="' + theme + '"]');
+			const $warn = $row.find('.dy-logo-theme__warn');
+			const logo  = shown(theme);
+			const icon  = iconShown(theme);
+			const ownIcon = !!state['icon_' + theme].url;
+			const stage = $row.find('.dy-logo-stage--logo')[0];
+			const flags = { logo: false, icon: false };
+			const show  = function () {
+				if (shown(theme) !== logo || iconShown(theme) !== icon) return;
+				const iconCounts = ownIcon && '1' === $field.attr('data-icon');
+				$warn.prop('hidden', !(flags.logo || (iconCounts && flags.icon)));
+			};
+			$warn.prop('hidden', true);
+			faint(logo, stage, function (f) { flags.logo = f; show(); });
+			faint(icon, stage, function (f) {
+				flags.icon = f;
+				// The site icon gets the rail's plate; an icon of one's own is flagged.
+				$row.find('.dy-logo-stage--icon img').toggleClass('dy-plate', f && !ownIcon);
+				// Same plate in the rail itself, on this theme's ground.
+				$('.dy-rail-logo__compact img[data-dy-auto-plate]').each(function () {
+					if (this.getAttribute('src') === encodeURI(icon) || this.src === icon) {
+						this.classList.toggle('dy-plate-' + theme, f && !ownIcon);
+					}
+				});
+				show();
+			});
+		}
+
+		// ── The media window ──
+		// One window per kind, each with its title (a frame's state, and so
+		// its title, only exists once it has been opened).
+		const frames = {};
+		let target;
+		function pick (key) {
+			target = key;
+			const kind = 0 === key.indexOf('icon') ? 'icon' : 'logo';
+			let frame = frames[kind];
+			if (!frame) {
+				frame = frames[kind] = wp.media({
+					title: 'icon' === kind ? t('chooseIcon') : t('chooseLogo'),
+					button: { text: t('useImage') },
+					library: { type: ['image'] },
+					multiple: false,
+				});
+				frame.on('select', function () {
+					const att = frame.state().get('selection').first().toJSON();
+					set(target, att.url, att.id);
+					// The button changes both themes: their own logos give way.
+					if ('logo' === target) {
+						['logo_light', 'logo_dark'].forEach(function (key) {
+							if (state[key].url) set(key, '', 0);
+						});
+					}
+					paint();
+				});
+			}
+			frame.open();
+		}
+
+		// A logo preview changes its own theme only. Before any logo, it
+		// picks the first one, for both themes, like the button.
+		$field.on('click', '.dy-logo-stage--logo', function (e) {
+			e.preventDefault();
+			const theme = $(this).closest('.dy-logo-theme').attr('data-theme');
+			pick(shown(theme) ? 'logo_' + theme : 'logo');
+		});
+		// An icon preview gives its theme an icon of its own.
+		$field.on('click', '.dy-logo-stage--icon', function (e) {
+			e.preventDefault();
+			pick('icon_' + $(this).closest('.dy-logo-theme').attr('data-theme'));
+		});
+
+		// "Back to the same logo" / "Back to the site icon".
+		$field.on('click', '.dy-logo-theme__own, .dy-logo-theme__own-icon', function (e) {
+			e.preventDefault();
+			const theme = $(this).closest('.dy-logo-theme').attr('data-theme');
+			set(($(this).hasClass('dy-logo-theme__own') ? 'logo_' : 'icon_') + theme, '', 0);
+			paint();
+		});
 
 		$pickBtn.on('click', function (e) {
 			e.preventDefault();
-			if (frame) { frame.open(); return; }
-			frame = wp.media({
-				title: t('chooseLogo'),
-				button: { text: t('useImage') },
-				library: { type: ['image'] },
-				multiple: false,
-			});
-			frame.on('select', function () {
-				const att = frame.state().get('selection').first().toJSON();
-				$urlInput.val(att.url);
-				$idInput.val(att.id);
-				paint(att.url);
-				save('logo', att.url, { id: att.id });
-			});
-			frame.open();
+			pick('logo');
 		});
 
 		$clearBtn.on('click', function (e) {
 			e.preventDefault();
-			$urlInput.val('');
-			$idInput.val('');
-			paint('');
-			save('logo', '', { id: 0 });
+			KEYS.forEach(function (key) {
+				if (state[key].url || state[key].id) set(key, '', 0);
+			});
+			paint();
 		});
+
+		paint();
 	});
 })(jQuery);

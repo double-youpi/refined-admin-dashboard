@@ -291,6 +291,63 @@
     if (img.complete) { decide(); } else { img.addEventListener('load', decide, { once: true }); }
   });
 
+  // ── 3ter. Site icon of the collapsed rail: a plate where it fades ──
+  // Rail::compact_logo_html() marks the site icon (an icon chosen for a
+  // theme is shown as it is). Measured once on both grounds, the dark
+  // rail and the light one (the accent at 10 % on white, _rail.scss), and
+  // kept per icon and accent: most visible pixels too close to a ground
+  // (contrast under 1.5:1) give the icon a plate on that ground (RAD 1.4.0).
+  (function () {
+    const imgs = document.querySelectorAll('.dy-rail-logo__compact img[data-dy-auto-plate]');
+    if (!imgs.length) return;
+    const lin = function (c) { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
+    const lum = function (r, g, b) { return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b); };
+    const hex = (getComputedStyle(document.body).getPropertyValue('--dya-accent') || '').trim();
+    const m = /^#?([0-9a-f]{6})$/i.exec(hex);
+    const acc = m ? [0, 2, 4].map(function (i) { return parseInt(m[1].substr(i, 2), 16); }) : [91, 62, 254];
+    const mix = acc.map(function (c) { return 0.1 * c + 0.9 * 255; });
+    const grounds = { d: lum(12, 14, 19), l: lum(mix[0], mix[1], mix[2]) };
+    let cache = {};
+    try { cache = JSON.parse(localStorage.getItem('dy-icon-plate') || '{}') || {}; } catch (e) { cache = {}; }
+    const apply = function (img, r) {
+      img.classList.toggle('dy-plate-dark', !!r.d);
+      img.classList.toggle('dy-plate-light', !!r.l);
+    };
+    imgs.forEach(function (img) {
+      const key = img.src + '|' + hex;
+      if (cache[key]) { apply(img, cache[key]); return; }
+      const run = function () {
+        const canvas = document.createElement('canvas');
+        canvas.width = 32;
+        canvas.height = 32;
+        let data;
+        try {
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, 32, 32);
+          data = ctx.getImageData(0, 0, 32, 32).data;
+        } catch (e) {
+          return; // another domain: the icon stays as it is
+        }
+        const faint = function (g) {
+          let seen = 0;
+          let low = 0;
+          for (let i = 0; i < data.length; i += 4) {
+            if (data[i + 3] < 128) continue;
+            seen++;
+            const l = lum(data[i], data[i + 1], data[i + 2]);
+            if ((Math.max(l, g) + 0.05) / (Math.min(l, g) + 0.05) < 1.5) low++;
+          }
+          return seen > 20 && low / seen > 0.7;
+        };
+        const r = { d: faint(grounds.d), l: faint(grounds.l) };
+        cache[key] = r;
+        try { localStorage.setItem('dy-icon-plate', JSON.stringify(cache)); } catch (e) { /* private window */ }
+        apply(img, r);
+      };
+      if (img.complete && img.naturalWidth) { run(); } else { img.addEventListener('load', run, { once: true }); }
+    });
+  })();
+
   // ── 4. Resizable rail ────────────────────────────────
   // The rail's width is driven by the --dya-rail-w-current CSS variable.
   // It defaults to var(--dya-rail-w) (the fluid collapsed clamp) so on

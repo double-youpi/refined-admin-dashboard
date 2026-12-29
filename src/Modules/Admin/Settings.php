@@ -29,6 +29,32 @@ class Settings extends AbstractModule {
 	private const OPTION_ACCENT          = 'doubleyoupi_admin_accent';
 	private const OPTION_LOGO_URL        = 'doubleyoupi_admin_logo_url';
 	private const OPTION_LOGO_ID         = 'doubleyoupi_admin_logo_id';
+	// A logo of its own for one theme, optional (RAD 1.4.0): empty, the theme
+	// shows the common logo above.
+	public const OPTION_LOGO_LIGHT_URL   = 'doubleyoupi_admin_logo_light_url';
+	private const OPTION_LOGO_LIGHT_ID   = 'doubleyoupi_admin_logo_light_id';
+	public const OPTION_LOGO_DARK_URL    = 'doubleyoupi_admin_logo_dark_url';
+	private const OPTION_LOGO_DARK_ID    = 'doubleyoupi_admin_logo_dark_id';
+
+	// The collapsed rail's icon of one theme, optional (RAD 1.4.0): empty, the
+	// theme shows WordPress's site icon, or the site's initial.
+	public const OPTION_ICON_LIGHT_URL   = 'doubleyoupi_admin_icon_light_url';
+	private const OPTION_ICON_LIGHT_ID   = 'doubleyoupi_admin_icon_light_id';
+	public const OPTION_ICON_DARK_URL    = 'doubleyoupi_admin_icon_dark_url';
+	private const OPTION_ICON_DARK_ID    = 'doubleyoupi_admin_icon_dark_id';
+
+	/** Icon address option => its attachment id option. */
+	private const ICON_ID_OF = [
+		self::OPTION_ICON_LIGHT_URL => self::OPTION_ICON_LIGHT_ID,
+		self::OPTION_ICON_DARK_URL  => self::OPTION_ICON_DARK_ID,
+	];
+
+	/** Logo address option => its attachment id option. */
+	private const LOGO_ID_OF = [
+		self::OPTION_LOGO_URL       => self::OPTION_LOGO_ID,
+		self::OPTION_LOGO_LIGHT_URL => self::OPTION_LOGO_LIGHT_ID,
+		self::OPTION_LOGO_DARK_URL  => self::OPTION_LOGO_DARK_ID,
+	];
 	private const OPTION_ACCENT_TO_LINES = 'doubleyoupi_admin_accent_to_lines';
 	public const OPTION_NAVIGATION_MODE  = 'doubleyoupi_admin_navigation_mode';
 	public const OPTION_RAIL_FLYOUT      = 'doubleyoupi_admin_rail_flyout';
@@ -54,6 +80,10 @@ class Settings extends AbstractModule {
 		'accent'          => self::OPTION_ACCENT,
 		'accent_to_lines' => self::OPTION_ACCENT_TO_LINES,
 		'logo'            => self::OPTION_LOGO_URL,
+		'logo_light'      => self::OPTION_LOGO_LIGHT_URL,
+		'logo_dark'       => self::OPTION_LOGO_DARK_URL,
+		'icon_light'      => self::OPTION_ICON_LIGHT_URL,
+		'icon_dark'       => self::OPTION_ICON_DARK_URL,
 		'navigation_mode' => self::OPTION_NAVIGATION_MODE,
 		'rail_flyout'     => self::OPTION_RAIL_FLYOUT,
 		'default_theme'   => self::OPTION_DEFAULT_THEME,
@@ -100,10 +130,14 @@ class Settings extends AbstractModule {
 				$value = (string) $hex;
 				break;
 			case 'logo':
+			case 'logo_light':
+			case 'logo_dark':
+			case 'icon_light':
+			case 'icon_dark':
 				$id    = isset( $_POST['id'] ) ? absint( wp_unslash( $_POST['id'] ) ) : 0;
 				$url   = $id ? (string) wp_get_attachment_url( $id ) : '';
 				$value = '' !== $url ? $url : esc_url_raw( $raw );
-				update_option( self::OPTION_LOGO_ID, '' !== $value ? $id : 0 );
+				update_option( ( self::LOGO_ID_OF + self::ICON_ID_OF )[ $option ], '' !== $value ? $id : 0 );
 				break;
 			case 'navigation_mode':
 				$value = self::sanitize_navigation_mode( $raw );
@@ -131,16 +165,18 @@ class Settings extends AbstractModule {
 			'sanitize_callback' => [ $this, 'sanitize_accent' ],
 			'default'           => self::DEFAULT_ACCENT,
 		] );
-		register_setting( 'doubleyoupi_admin', self::OPTION_LOGO_URL, [
-			'type'              => 'string',
-			'sanitize_callback' => 'esc_url_raw',
-			'default'           => '',
-		] );
-		register_setting( 'doubleyoupi_admin', self::OPTION_LOGO_ID, [
-			'type'              => 'integer',
-			'sanitize_callback' => 'absint',
-			'default'           => 0,
-		] );
+		foreach ( self::LOGO_ID_OF + self::ICON_ID_OF as $url_option => $id_option ) {
+			register_setting( 'doubleyoupi_admin', $url_option, [
+				'type'              => 'string',
+				'sanitize_callback' => 'esc_url_raw',
+				'default'           => '',
+			] );
+			register_setting( 'doubleyoupi_admin', $id_option, [
+				'type'              => 'integer',
+				'sanitize_callback' => 'absint',
+				'default'           => 0,
+			] );
+		}
 		register_setting( 'doubleyoupi_admin', self::OPTION_ACCENT_TO_LINES, [
 			'type'              => 'boolean',
 			'sanitize_callback' => 'rest_sanitize_boolean',
@@ -253,8 +289,9 @@ class Settings extends AbstractModule {
 					'i18n'    => [
 						'chooseLogo'  => __( 'Choose a logo', 'doubleyoupi-refined-admin-dashboard' ),
 						'useImage'    => __( 'Use this image', 'doubleyoupi-refined-admin-dashboard' ),
-						'changeImage' => __( 'Change image', 'doubleyoupi-refined-admin-dashboard' ),
 						'chooseImage' => __( 'Choose image', 'doubleyoupi-refined-admin-dashboard' ),
+						'changeLogo'  => __( 'Change logo', 'doubleyoupi-refined-admin-dashboard' ),
+						'chooseIcon'  => __( 'Choose an icon', 'doubleyoupi-refined-admin-dashboard' ),
 						'format'      => __( 'Invalid accent color (expected format: #rrggbb).', 'doubleyoupi-refined-admin-dashboard' ),
 						'tooDark'     => __( 'Color too dark: even strong saturation cannot recover identity here.', 'doubleyoupi-refined-admin-dashboard' ),
 						'tooLight'    => __( 'Color too light: even strong saturation cannot recover identity here.', 'doubleyoupi-refined-admin-dashboard' ),
@@ -551,6 +588,75 @@ class Settings extends AbstractModule {
 		return (int) get_option( self::OPTION_LOGO_ID, 0 );
 	}
 
+	/** The logo a theme has of its own ('light' or 'dark'), '' when none. */
+	public function own_logo_url( string $theme ): string {
+		return (string) get_option( 'light' === $theme ? self::OPTION_LOGO_LIGHT_URL : self::OPTION_LOGO_DARK_URL, '' );
+	}
+
+	/**
+	 * The logo shown in a theme: its own, else the common one, else the other
+	 * theme's own (a profile may bring only that one). '' without any logo.
+	 */
+	public function logo_url_for( string $theme ): string {
+		$other = 'light' === $theme ? 'dark' : 'light';
+		foreach ( [ $this->own_logo_url( $theme ), $this->logo_url(), $this->own_logo_url( $other ) ] as $url ) {
+			if ( '' !== $url ) {
+				return $url;
+			}
+		}
+		return '';
+	}
+
+	/** Attachment id of the logo logo_url_for() returns, 0 when unknown. */
+	public function logo_id_for( string $theme ): int {
+		$url = $this->logo_url_for( $theme );
+		foreach ( self::LOGO_ID_OF as $url_option => $id_option ) {
+			if ( '' !== $url && (string) get_option( $url_option, '' ) === $url ) {
+				return (int) get_option( $id_option, 0 );
+			}
+		}
+		return 0;
+	}
+
+	/** The collapsed rail's icon a theme has of its own, '' when none. */
+	public function own_icon_url( string $theme ): string {
+		return (string) get_option( 'light' === $theme ? self::OPTION_ICON_LIGHT_URL : self::OPTION_ICON_DARK_URL, '' );
+	}
+
+	/** WordPress's site icon (Settings > General), '' when there is none. */
+	public static function site_icon_url(): string {
+		return function_exists( 'has_site_icon' ) && has_site_icon() ? (string) get_site_icon_url( 64 ) : '';
+	}
+
+	/** The collapsed rail's icon in a theme: its own, else the site icon. */
+	public function icon_url_for( string $theme ): string {
+		$own = $this->own_icon_url( $theme );
+		return '' !== $own ? $own : self::site_icon_url();
+	}
+
+	/** A logo of one's own is set, for at least one theme. */
+	public function has_logo(): bool {
+		return '' !== $this->logo_url_for( 'dark' );
+	}
+
+	/**
+	 * The logo as <img>: one when both themes show the same, otherwise one per
+	 * theme, switched by CSS on `body.dy-theme-light` (_base.scss), so the
+	 * theme toggle swaps it at once, without a script. '' without a logo.
+	 */
+	public function logo_img_html( string $class ): string {
+		$dark  = $this->logo_url_for( 'dark' );
+		$light = $this->logo_url_for( 'light' );
+		if ( '' === $dark ) {
+			return '';
+		}
+		if ( $dark === $light ) {
+			return '<img class="' . esc_attr( $class ) . '" src="' . esc_url( $dark ) . '" alt="" />';
+		}
+		return '<img class="' . esc_attr( $class . ' dy-logo--dark' ) . '" src="' . esc_url( $dark ) . '" alt="" />'
+			. '<img class="' . esc_attr( $class . ' dy-logo--light' ) . '" src="' . esc_url( $light ) . '" alt="" />';
+	}
+
 	public function accent_applies_to_lines(): bool {
 		return (bool) get_option( self::OPTION_ACCENT_TO_LINES, false );
 	}
@@ -588,12 +694,8 @@ class Settings extends AbstractModule {
 	 * login_header hook). The native WP H1 anchor is hidden by CSS.
 	 */
 	public function login_logo_html(): string {
-		$url = $this->logo_url();
-		if ( '' !== $url ) {
-			return sprintf(
-				'<img src="%s" alt="" class="dy-login-logo__img">',
-				esc_url( $url )
-			);
+		if ( $this->has_logo() ) {
+			return $this->logo_img_html( 'dy-login-logo__img' );
 		}
 		$name   = (string) get_bloginfo( 'name' );
 		$letter = mb_strtoupper( mb_substr( '' !== $name ? $name : 'Y', 0, 1 ) );
@@ -654,8 +756,6 @@ class Settings extends AbstractModule {
 	 */
 	private function render_tab_general(): void {
 		$accent          = $this->accent_color();
-		$logo_url        = $this->logo_url();
-		$logo_id         = $this->logo_id();
 		$accent_to_lines = $this->accent_applies_to_lines();
 		$per_user        = UserCustomization::is_per_user_mode();
 		$nav_mode        = $this->navigation_mode();
@@ -709,14 +809,14 @@ class Settings extends AbstractModule {
 			[ '#ef02c8', 'Hot magenta' ],
 		];
 		$accent_locked = $locked( self::OPTION_ACCENT );
-		$logo_locked   = $locked( self::OPTION_LOGO_URL, self::OPTION_LOGO_ID );
+		$logo_locked   = $locked( self::OPTION_LOGO_URL, self::OPTION_LOGO_ID, self::OPTION_LOGO_LIGHT_URL, self::OPTION_LOGO_DARK_URL, self::OPTION_ICON_LIGHT_URL, self::OPTION_ICON_DARK_URL );
 		?>
 		<div class="dy-mlset dy-adset" id="dy-adset">
 			<form method="post" action="options.php" class="dy-adset__form">
 				<?php settings_fields( 'doubleyoupi_admin' ); ?>
 
 				<section class="dy-mlset__group" id="dy-brand">
-					<?php self::group_head( __( 'Brand', 'doubleyoupi-refined-admin-dashboard' ), $locked( self::OPTION_ACCENT, self::OPTION_LOGO_URL, self::OPTION_ACCENT_TO_LINES, self::OPTION_DEFAULT_THEME ) ); ?>
+					<?php self::group_head( __( 'Brand', 'doubleyoupi-refined-admin-dashboard' ), $locked( self::OPTION_ACCENT, self::OPTION_LOGO_URL, self::OPTION_LOGO_LIGHT_URL, self::OPTION_LOGO_DARK_URL, self::OPTION_ACCENT_TO_LINES, self::OPTION_DEFAULT_THEME ) ); ?>
 					<div class="dy-mlset__cards">
 						<div class="dy-adset__panes dy-adset__panes--brand">
 							<div class="dy-adset__cell" data-unit="accent">
@@ -785,37 +885,85 @@ class Settings extends AbstractModule {
 									<span class="dy-mlset__name"><?php esc_html_e( 'Logo', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
 									<span class="dy-mlset__desc"><?php esc_html_e( 'Above the rail and on the login screen.', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
 								</span>
-								<div class="dy-adset__extra dy-logo-field">
-									<div id="dy-logo-preview" class="dy-logo-preview">
-										<?php if ( $logo_url ) : ?>
-											<img src="<?php echo esc_url( $logo_url ); ?>" alt="" />
-										<?php else : ?>
-											<?php echo wp_kses( Rail::default_logo_svg(), Kses::svg_tags() ); ?>
-										<?php endif; ?>
+								<?php
+								// One row per theme, on the rail's own ground in that theme (RAD
+								// 1.4.0): a logo made for the dark rail shows at once that it fades
+								// on the light one. Two gestures, each with a scope that reads by
+								// itself: the button changes the logo of both themes, a click on a
+								// preview changes that theme only. With a wide logo, the collapsed
+								// rail shows an icon instead (the site icon by default): a second
+								// preview, same gesture. The script measures each against its ground.
+								$themes = [
+									'light' => [ __( 'Light', 'doubleyoupi-refined-admin-dashboard' ), __( 'Change the logo of the light theme', 'doubleyoupi-refined-admin-dashboard' ), __( 'Change the icon of the light theme', 'doubleyoupi-refined-admin-dashboard' ) ],
+									'dark'  => [ __( 'Dark', 'doubleyoupi-refined-admin-dashboard' ), __( 'Change the logo of the dark theme', 'doubleyoupi-refined-admin-dashboard' ), __( 'Change the icon of the dark theme', 'doubleyoupi-refined-admin-dashboard' ) ],
+								];
+								$has_logo  = $this->has_logo();
+								$shape     = $has_logo ? Rail::logo_shape( $this->logo_id_for( 'dark' ) ) : 'narrow';
+								$site_icon = self::site_icon_url();
+								$site_name = trim( wp_strip_all_tags( (string) get_bloginfo( 'name' ) ) );
+								$letter    = '' !== $site_name ? mb_strtoupper( mb_substr( $site_name, 0, 1 ) ) : '';
+								?>
+								<div class="dy-adset__extra dy-logo-field" data-has-logo="<?php echo $has_logo ? '1' : '0'; ?>" data-icon="<?php echo esc_attr( 'wide' === $shape ? '1' : ( 'narrow' === $shape ? '0' : '' ) ); ?>" data-site-icon="<?php echo esc_url( $site_icon ); ?>" data-letter="<?php echo esc_attr( $letter ); ?>">
+									<div class="dy-logo-themes">
+										<div class="dy-logo-head" aria-hidden="true">
+											<span></span>
+											<span class="dy-logo-head__icon"><?php esc_html_e( 'Collapsed rail', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
+											<span class="dy-logo-head__logo"><?php esc_html_e( 'Open rail', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
+										</div>
+										<?php foreach ( $themes as $theme => $labels ) : ?>
+											<?php
+											$own      = '' !== $this->own_logo_url( $theme );
+											$own_icon = '' !== $this->own_icon_url( $theme );
+											$icon     = $this->icon_url_for( $theme );
+											?>
+											<div class="dy-logo-theme" data-theme="<?php echo esc_attr( $theme ); ?>" data-own="<?php echo $own ? '1' : '0'; ?>" data-own-icon="<?php echo $own_icon ? '1' : '0'; ?>">
+												<span class="dy-logo-theme__name"><?php echo esc_html( $labels[0] ); ?></span>
+												<button type="button" class="dy-logo-stage dy-logo-stage--icon dy-logo-stage--<?php echo esc_attr( $theme ); ?>" aria-label="<?php echo esc_attr( $labels[2] ); ?>"<?php disabled( $logo_locked ); ?>>
+													<?php if ( '' !== $icon ) : ?>
+														<img src="<?php echo esc_url( $icon ); ?>" alt="" />
+													<?php else : ?>
+														<span class="dy-logo-stage__letter"><?php echo esc_html( $letter ); ?></span>
+													<?php endif; ?>
+													<span class="dy-logo-stage__change" aria-hidden="true"><?php esc_html_e( 'Change icon', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
+												</button>
+												<button type="button" class="dy-logo-stage dy-logo-stage--logo dy-logo-stage--<?php echo esc_attr( $theme ); ?>" aria-label="<?php echo esc_attr( $labels[1] ); ?>"<?php disabled( $logo_locked ); ?>>
+													<?php if ( $has_logo ) : ?>
+														<img src="<?php echo esc_url( $this->logo_url_for( $theme ) ); ?>" alt="" />
+													<?php else : ?>
+														<?php echo wp_kses( Rail::default_logo_svg(), Kses::svg_tags() ); ?>
+													<?php endif; ?>
+													<span class="dy-logo-stage__own"<?php echo $own ? '' : ' hidden'; ?>><?php esc_html_e( 'Only for this theme', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
+													<span class="dy-logo-stage__change" aria-hidden="true"><?php esc_html_e( 'Change for this theme', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
+												</button>
+												<span class="dy-logo-theme__notes">
+													<span class="dy-logo-theme__warn" hidden><?php esc_html_e( 'Hard to see on this background. Click the preview to use another version.', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
+													<span class="dy-logo-theme__links">
+														<button type="button" class="button-link dy-logo-theme__own"<?php echo $own ? '' : ' hidden'; ?><?php disabled( $logo_locked ); ?>><?php esc_html_e( 'Back to the same logo', 'doubleyoupi-refined-admin-dashboard' ); ?></button>
+														<button type="button" class="button-link dy-logo-theme__own-icon"<?php echo $own_icon ? '' : ' hidden'; ?><?php disabled( $logo_locked ); ?>><?php esc_html_e( 'Back to the site icon', 'doubleyoupi-refined-admin-dashboard' ); ?></button>
+													</span>
+												</span>
+											</div>
+										<?php endforeach; ?>
 									</div>
-									<div class="dy-logo-field__meta">
-										<p class="dy-logo-field__buttons">
-											<button type="button" class="button" id="dy_logo_pick"<?php disabled( $logo_locked ); ?>>
-												<?php
-												echo $logo_url
-													? esc_html__( 'Change image', 'doubleyoupi-refined-admin-dashboard' )
-													: esc_html__( 'Choose image', 'doubleyoupi-refined-admin-dashboard' );
-												?>
-											</button>
-											<button type="button" class="button" id="dy_logo_clear"<?php disabled( ! $logo_url || $logo_locked ); ?>>
-												<?php esc_html_e( 'Remove', 'doubleyoupi-refined-admin-dashboard' ); ?>
-											</button>
-										</p>
-										<span class="dy-logo-field__hint"<?php echo $logo_url ? ' hidden' : ''; ?>><?php esc_html_e( 'Without an image, the Double Youpï logo.', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
-									</div>
-									<input type="hidden"
-										name="<?php echo esc_attr( self::OPTION_LOGO_URL ); ?>"
-										id="dy_logo_url_input"
-										value="<?php echo esc_attr( $logo_url ); ?>" />
-									<input type="hidden"
-										name="<?php echo esc_attr( self::OPTION_LOGO_ID ); ?>"
-										id="dy_logo_id_input"
-										value="<?php echo esc_attr( (string) $logo_id ); ?>" />
+									<p class="dy-logo-field__buttons">
+										<button type="button" class="button" id="dy_logo_pick"<?php disabled( $logo_locked ); ?>><?php echo $has_logo ? esc_html__( 'Change logo', 'doubleyoupi-refined-admin-dashboard' ) : esc_html__( 'Choose a logo', 'doubleyoupi-refined-admin-dashboard' ); ?></button>
+										<button type="button" class="button" id="dy_logo_clear"<?php disabled( ! $has_logo || $logo_locked ); ?>><?php esc_html_e( 'Remove', 'doubleyoupi-refined-admin-dashboard' ); ?></button>
+									</p>
+									<span class="dy-logo-field__hint"<?php echo $has_logo ? ' hidden' : ''; ?>><?php esc_html_e( 'Without an image, the Double Youpï logo.', 'doubleyoupi-refined-admin-dashboard' ); ?></span>
+									<?php
+									// Without JavaScript, the options.php form saves these as they are.
+									$fields = [
+										'logo'       => [ self::OPTION_LOGO_URL, self::OPTION_LOGO_ID ],
+										'logo_light' => [ self::OPTION_LOGO_LIGHT_URL, self::OPTION_LOGO_LIGHT_ID ],
+										'logo_dark'  => [ self::OPTION_LOGO_DARK_URL, self::OPTION_LOGO_DARK_ID ],
+										'icon_light' => [ self::OPTION_ICON_LIGHT_URL, self::OPTION_ICON_LIGHT_ID ],
+										'icon_dark'  => [ self::OPTION_ICON_DARK_URL, self::OPTION_ICON_DARK_ID ],
+									];
+									foreach ( $fields as $key => $options ) :
+										?>
+										<input type="hidden" name="<?php echo esc_attr( $options[0] ); ?>" data-logo-url="<?php echo esc_attr( $key ); ?>" value="<?php echo esc_attr( (string) get_option( $options[0], '' ) ); ?>" />
+										<input type="hidden" name="<?php echo esc_attr( $options[1] ); ?>" data-logo-id="<?php echo esc_attr( $key ); ?>" value="<?php echo esc_attr( (string) (int) get_option( $options[1], 0 ) ); ?>" />
+									<?php endforeach; ?>
 									<template id="dy-default-logo"><?php echo wp_kses( Rail::default_logo_svg(), Kses::svg_tags() ); ?></template>
 								</div>
 								<?php self::saved_badge(); ?>

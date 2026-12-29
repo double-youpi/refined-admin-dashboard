@@ -3,7 +3,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doubleyoupi-"
 "refined-admin-dashboard\n"
-"POT-Creation-Date: 2026-12-28T17:19:34+00:00\n"
+"POT-Creation-Date: 2026-12-29T01:41:44+00:00\n"
 "Language: hi_IN\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
@@ -182,7 +182,7 @@ msgstr "या यहाँ एक छवि पेस्ट करें (Ctrl/
 
 #: src/Admin/Feedback.php:379
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:396
-#: src/Modules/Admin/Settings.php:806
+#: src/Modules/Admin/Settings.php:950
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:185
 #: src/Modules/Toolkit/Features/LocalAvatars.php:374
 msgid "Remove"
@@ -216,7 +216,7 @@ msgstr "%s के साथ देखा गया"
 
 #: src/Admin/Feedback.php:404
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:425
-#: src/Modules/Admin/Settings.php:375
+#: src/Modules/Admin/Settings.php:412
 #: src/Modules/Admin/Tables/TablesReimagined.php:514
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:74
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:32
@@ -453,7 +453,7 @@ msgstr "जल्द ही"
 
 #: src/Admin/OverviewPage.php:573
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:413
-#: src/Modules/Admin/Settings.php:1227
+#: src/Modules/Admin/Settings.php:1375
 #: src/Modules/MediaLibrary/Settings.php:482
 #: src/Modules/MediaLibrary/Settings.php:509
 msgid "Saved"
@@ -467,7 +467,7 @@ msgstr "लागू करने के लिए पुनः लोड कर
 msgid "In preparation"
 msgstr "तैयारी में"
 
-#: src/Admin/OverviewPage.php:654 src/Modules/Admin/Settings.php:1198
+#: src/Admin/OverviewPage.php:654 src/Modules/Admin/Settings.php:1346
 #: src/Modules/Admin/Tables/TablesReimagined.php:503
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:24
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:158
@@ -562,7 +562,7 @@ msgid "Found a bug or got an idea to make it better? Let me know."
 msgstr "कोई बग मिला या इसे बेहतर बनाने का सुझाव है? मुझे बताएँ।"
 
 #: src/Core/ModuleCatalog.php:37 src/Modules/Admin/Admin.php:133
-#: src/Modules/Admin/Settings.php:618
+#: src/Modules/Admin/Settings.php:720
 msgid "Refined Admin Dashboard"
 msgstr "Refined Admin Dashboard"
 
@@ -593,7 +593,7 @@ msgstr "एडमिन"
 
 #: src/Modules/Admin/Admin.php:368
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:511
-#: src/Modules/Admin/Settings.php:725
+#: src/Modules/Admin/Settings.php:825
 msgid "Accent color"
 msgstr "एक्सेंट रंग"
 
@@ -711,7 +711,7 @@ msgstr "समुदाय"
 msgid "Appearance"
 msgstr "दिखावट"
 
-#: src/Modules/Admin/ColumnModel.php:1084 src/Modules/Admin/Settings.php:849
+#: src/Modules/Admin/ColumnModel.php:1084 src/Modules/Admin/Settings.php:997
 msgid "System"
 msgstr "सिस्टम"
 
@@ -719,11 +719,11 @@ msgstr "सिस्टम"
 msgid "Developer"
 msgstr "डेवलपर"
 
-#: src/Modules/Admin/Configurations.php:144 src/Modules/Admin/Settings.php:1072
+#: src/Modules/Admin/Configurations.php:144 src/Modules/Admin/Settings.php:1220
 msgid "A configuration needs a name."
 msgstr "कॉन्फ़िगरेशन का एक नाम होना चाहिए।"
 
-#: src/Modules/Admin/Configurations.php:148 src/Modules/Admin/Settings.php:1073
+#: src/Modules/Admin/Configurations.php:148 src/Modules/Admin/Settings.php:1221
 msgid "Maximum number of configurations reached."
 msgstr "कॉन्फ़िगरेशन की अधिकतम संख्या पूरी हो गई।"
 
@@ -850,7 +850,7 @@ msgid "Export JSON"
 msgstr "JSON निर्यात करें"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:408
-#: src/Modules/Admin/Settings.php:1011
+#: src/Modules/Admin/Settings.php:1159
 #: src/Modules/MediaLibrary/MediaLibrary.php:221
 #: src/Modules/MediaLibrary/Migration/MigrationI18n.php:25
 msgid "Import"
@@ -882,7 +882,7 @@ msgid "Insert dynamic content"
 msgstr "गतिशील सामग्री डालें"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:418
-#: src/Modules/Admin/Settings.php:341
+#: src/Modules/Admin/Settings.php:378
 msgid "Custom"
 msgstr "कस्टम"
 
@@ -907,7 +907,7 @@ msgid "New disposition"
 msgstr "नया डिस्पोज़िशन"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:424
-#: src/Modules/Admin/Settings.php:380 src/Modules/Admin/Settings.php:1138
+#: src/Modules/Admin/Settings.php:417 src/Modules/Admin/Settings.php:1286
 #: src/Modules/Admin/Tables/TablesReimagined.php:515
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:187
 msgid "Save"
@@ -974,7 +974,7 @@ msgid "More actions"
 msgstr "अधिक क्रियाएँ"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:443
-#: src/Modules/Admin/Settings.php:770
+#: src/Modules/Admin/Settings.php:870
 #: src/Modules/Admin/Tables/TablesReimagined.php:496
 msgid "Apply"
 msgstr "लागू करें"
@@ -984,12 +984,12 @@ msgid "Update with current settings"
 msgstr "वर्तमान सेटिंग्स से अपडेट करें"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:445
-#: src/Modules/Admin/Settings.php:999
+#: src/Modules/Admin/Settings.php:1147
 msgid "Export"
 msgstr "निर्यात"
 
 #: src/Modules/Admin/Dashboard/DashboardOverride.php:446
-#: src/Modules/Admin/Settings.php:1150
+#: src/Modules/Admin/Settings.php:1298
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:78
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:189
 msgid "Delete"
@@ -1645,7 +1645,7 @@ msgid "Shown to everyone who gets this dashboard. Empty fields are left out."
 msgstr "यह डैशबोर्ड पाने वाले सभी लोगों को दिखता है। खाली फ़ील्ड नहीं दिखाए जाते।"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ContactWidget.php:51
-#: src/Modules/Admin/Settings.php:1098 src/Modules/Admin/Settings.php:1173
+#: src/Modules/Admin/Settings.php:1246 src/Modules/Admin/Settings.php:1321
 msgid "Name"
 msgstr "नाम"
 
@@ -1716,7 +1716,7 @@ msgstr "नया %s"
 #: src/Modules/Admin/Dashboard/Widgets/Data/CreateButtonWidget.php:151
 #: src/Modules/Admin/Dashboard/Widgets/Data/CreateHubWidget.php:32
 #: src/Modules/Admin/Dashboard/Widgets/Data/CreateHubWidget.php:137
-#: src/Modules/Admin/Settings.php:1180
+#: src/Modules/Admin/Settings.php:1328
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:77
 msgid "Create"
 msgstr "बनाएं"
@@ -1861,7 +1861,7 @@ msgid "%1$d / %2$d"
 msgstr "%1$d / %2$d"
 
 #: src/Modules/Admin/Dashboard/Widgets/Data/ModulesWidget.php:102
-#: src/Modules/Admin/Settings.php:923
+#: src/Modules/Admin/Settings.php:1071
 msgid "Off"
 msgstr "बंद"
 
@@ -2713,7 +2713,7 @@ msgstr "सूचना खारिज की गई"
 msgid "Reorder"
 msgstr "पुनः व्यवस्थित करें"
 
-#: src/Modules/Admin/PostOrdering.php:217 src/Modules/Admin/Settings.php:343
+#: src/Modules/Admin/PostOrdering.php:217 src/Modules/Admin/Settings.php:380
 #: src/Modules/Admin/Tables/TablesReimagined.php:489
 msgid "Drag to reorder"
 msgstr "पुनः व्यवस्थित करने के लिए खींचें"
@@ -2745,74 +2745,74 @@ msgstr "पूर्वावलोकन: एडमिन जैसा “%s”
 msgid "Leave the preview"
 msgstr "पूर्वावलोकन से बाहर निकलें"
 
-#: src/Modules/Admin/Profile.php:148
+#: src/Modules/Admin/Profile.php:156
 msgid "You are not allowed to export these settings."
 msgstr "आपको ये सेटिंग्स निर्यात करने की अनुमति नहीं है।"
 
-#: src/Modules/Admin/Profile.php:168
+#: src/Modules/Admin/Profile.php:176
 msgid "You are not allowed to import these settings."
 msgstr "आपको ये सेटिंग्स आयात करने की अनुमति नहीं है।"
 
-#: src/Modules/Admin/Profile.php:422 src/Modules/Admin/Settings.php:1074
+#: src/Modules/Admin/Profile.php:444 src/Modules/Admin/Settings.php:1222
 msgid ""
 "This is pinned in code (DOUBLEYOUPI_ADMIN_PROFILE): change it in the pinned "
 "profile, not here."
 msgstr ""
 "यह कोड में तय है (DOUBLEYOUPI_ADMIN_PROFILE): इसे तय प्रोफ़ाइल में बदलें, यहाँ नहीं।"
 
-#: src/Modules/Admin/Profile.php:575
+#: src/Modules/Admin/Profile.php:602
 msgid "Accent color and logo"
 msgstr "एक्सेंट रंग और लोगो"
 
-#: src/Modules/Admin/Profile.php:576 src/Modules/Admin/Settings.php:842
-#: src/Modules/Admin/Settings.php:846
+#: src/Modules/Admin/Profile.php:603 src/Modules/Admin/Settings.php:990
+#: src/Modules/Admin/Settings.php:994
 msgid "Default theme"
 msgstr "डिफ़ॉल्ट थीम"
 
-#: src/Modules/Admin/Profile.php:577 src/Modules/Admin/Settings.php:947
+#: src/Modules/Admin/Profile.php:604 src/Modules/Admin/Settings.php:1095
 msgid "Per-user customization"
 msgstr "प्रति-उपयोगकर्ता अनुकूलन"
 
-#: src/Modules/Admin/Profile.php:578 src/Modules/Admin/Settings.php:956
+#: src/Modules/Admin/Profile.php:605 src/Modules/Admin/Settings.php:1104
 #: src/Modules/MediaLibrary/Settings.php:386
 msgid "Hide Feedback and review requests"
 msgstr "फ़ीडबैक बटन और समीक्षा अनुरोध छिपाएँ"
 
-#: src/Modules/Admin/Profile.php:579 src/Modules/Admin/Settings.php:965
+#: src/Modules/Admin/Profile.php:606 src/Modules/Admin/Settings.php:1113
 msgid "Plugin notices for administrators only"
 msgstr "प्लगइन सूचनाएँ केवल व्यवस्थापकों के लिए"
 
-#: src/Modules/Admin/Profile.php:580
+#: src/Modules/Admin/Profile.php:607
 msgid ""
 "Navigation tree (reimagined or native), section pages on hover, and the "
 "Reorganize layout"
 msgstr "नेविगेशन ट्री (नया रूप या मूल), होवर पर अनुभाग के पृष्ठ, और पुनर्व्यवस्थित लेआउट"
 
-#: src/Modules/Admin/Profile.php:581
+#: src/Modules/Admin/Profile.php:608
 msgid "Screens left in native styling"
 msgstr "मूल शैली में छोड़ी गई स्क्रीनें"
 
-#: src/Modules/Admin/Profile.php:582
+#: src/Modules/Admin/Profile.php:609
 msgid "Toolkit toggles"
 msgstr "टूलकिट स्विच"
 
-#: src/Modules/Admin/Profile.php:583
+#: src/Modules/Admin/Profile.php:610
 msgid "Shared dashboard dispositions and their roles"
 msgstr "डैशबोर्ड के साझा डिस्पोज़िशन और उनकी भूमिकाएँ"
 
-#: src/Modules/Admin/Profile.php:584 src/Modules/Admin/Settings.php:1078
+#: src/Modules/Admin/Profile.php:611 src/Modules/Admin/Settings.php:1226
 msgid "Configurations by role"
 msgstr "भूमिका के अनुसार कॉन्फ़िगरेशन"
 
-#: src/Modules/Admin/Rail.php:665 src/Modules/Admin/Settings.php:1129
+#: src/Modules/Admin/Rail.php:665 src/Modules/Admin/Settings.php:1277
 msgid "Dashboard"
 msgstr "डैशबोर्ड"
 
-#: src/Modules/Admin/Rail.php:881
+#: src/Modules/Admin/Rail.php:900
 msgid "Resize navigation"
 msgstr "नेविगेशन का आकार बदलें"
 
-#: src/Modules/Admin/Rail.php:882
+#: src/Modules/Admin/Rail.php:901
 msgid "Toggle navigation width"
 msgstr "नेविगेशन चौड़ाई बदलें"
 
@@ -2840,108 +2840,112 @@ msgstr "नहीं, धन्यवाद"
 msgid "You are not allowed to do this."
 msgstr "आपको ऐसा करने की अनुमति नहीं है।"
 
-#: src/Modules/Admin/Settings.php:96 src/Modules/Admin/Settings.php:258
-#: src/Modules/Admin/Settings.php:464
+#: src/Modules/Admin/Settings.php:126 src/Modules/Admin/Settings.php:295
+#: src/Modules/Admin/Settings.php:501
 msgid "Invalid accent color (expected format: #rrggbb)."
 msgstr "अमान्य एक्सेंट रंग (अपेक्षित प्रारूप: #rrggbb)।"
 
-#: src/Modules/Admin/Settings.php:254
+#: src/Modules/Admin/Settings.php:290 src/Modules/Admin/Settings.php:949
 msgid "Choose a logo"
 msgstr "लोगो चुनें"
 
-#: src/Modules/Admin/Settings.php:255
+#: src/Modules/Admin/Settings.php:291
 msgid "Use this image"
 msgstr "इस छवि का उपयोग करें"
 
-#: src/Modules/Admin/Settings.php:256 src/Modules/Admin/Settings.php:801
-msgid "Change image"
-msgstr "छवि बदलें"
-
-#: src/Modules/Admin/Settings.php:257 src/Modules/Admin/Settings.php:802
+#: src/Modules/Admin/Settings.php:292
 #: src/Modules/Toolkit/Features/LocalAvatars.php:371
 msgid "Choose image"
 msgstr "छवि चुनें"
 
-#: src/Modules/Admin/Settings.php:259 src/Modules/Admin/Settings.php:492
+#: src/Modules/Admin/Settings.php:293 src/Modules/Admin/Settings.php:949
+msgid "Change logo"
+msgstr "लोगो बदलें"
+
+#: src/Modules/Admin/Settings.php:294 src/Modules/Admin/Settings.php:411
+msgid "Choose an icon"
+msgstr "एक आइकन चुनें"
+
+#: src/Modules/Admin/Settings.php:296 src/Modules/Admin/Settings.php:529
 msgid "Color too dark: even strong saturation cannot recover identity here."
 msgstr "रंग बहुत गहरा: यहाँ तीव्र संतृप्ति भी पहचान को पुनर्प्राप्त नहीं कर सकती।"
 
-#: src/Modules/Admin/Settings.php:260 src/Modules/Admin/Settings.php:495
+#: src/Modules/Admin/Settings.php:297 src/Modules/Admin/Settings.php:532
 msgid "Color too light: even strong saturation cannot recover identity here."
 msgstr "रंग बहुत हल्का: यहाँ तीव्र संतृप्ति भी पहचान को पुनर्प्राप्त नहीं कर सकती।"
 
-#: src/Modules/Admin/Settings.php:261 src/Modules/Admin/Settings.php:501
+#: src/Modules/Admin/Settings.php:298 src/Modules/Admin/Settings.php:538
 msgid "Gray too dark: without saturation, tinted surfaces will turn muddy."
 msgstr "ग्रे बहुत गहरा: संतृप्ति के बिना, रंगीन सतहें गंदली दिखेंगी।"
 
-#: src/Modules/Admin/Settings.php:262 src/Modules/Admin/Settings.php:504
+#: src/Modules/Admin/Settings.php:299 src/Modules/Admin/Settings.php:541
 msgid ""
 "Gray too light: without saturation, the accent fades on white backgrounds."
 msgstr "ग्रे बहुत हल्का: संतृप्ति के बिना, सफ़ेद पृष्ठभूमि पर एक्सेंट रंग फीका पड़ जाता है।"
 
-#: src/Modules/Admin/Settings.php:263 src/Modules/Admin/Settings.php:383
+#: src/Modules/Admin/Settings.php:300 src/Modules/Admin/Settings.php:420
 msgid "Something went wrong. Please retry."
 msgstr "कुछ गलत हुआ। कृपया पुनः प्रयास करें।"
 
 # --- Réorganiseur de navigation (auto) ---
-#: src/Modules/Admin/Settings.php:340
+#: src/Modules/Admin/Settings.php:377
 msgid "Builder"
 msgstr "बिल्डर"
 
 # --- Réorganiseur de navigation (auto) ---
-#: src/Modules/Admin/Settings.php:342
+#: src/Modules/Admin/Settings.php:379
 msgid "Hierarchy managed by the extension"
 msgstr "पदानुक्रम एक्सटेंशन द्वारा प्रबंधित"
 
-#: src/Modules/Admin/Settings.php:344
+#: src/Modules/Admin/Settings.php:381
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:41
 msgid "Rename"
 msgstr "नाम बदलें"
 
-#: src/Modules/Admin/Settings.php:345
+#: src/Modules/Admin/Settings.php:382 src/Modules/Admin/Settings.php:927
 msgid "Change icon"
 msgstr "आइकन बदलें"
 
-#: src/Modules/Admin/Settings.php:346
+#: src/Modules/Admin/Settings.php:383
 msgid "Delete group"
 msgstr "समूह हटाएं"
 
-#: src/Modules/Admin/Settings.php:347
+#: src/Modules/Admin/Settings.php:384
 msgid "Drag items here."
 msgstr "आइटम यहाँ खींचें।"
 
-#: src/Modules/Admin/Settings.php:348
+#: src/Modules/Admin/Settings.php:385
 msgid "Hide"
 msgstr "छिपाएँ"
 
-#: src/Modules/Admin/Settings.php:349
+#: src/Modules/Admin/Settings.php:386
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:38
 msgid "Move to…"
 msgstr "यहाँ ले जाएँ…"
 
 #. translators: %s: name of a group of the rail (e.g. "Content").
-#: src/Modules/Admin/Settings.php:351
+#: src/Modules/Admin/Settings.php:388
 #, php-format
 msgid "Moved to %s. Save to keep it."
 msgstr "%s में ले जाया गया। रखने के लिए सहेजें।"
 
-#: src/Modules/Admin/Settings.php:352
+#: src/Modules/Admin/Settings.php:389
 msgid "Show or hide its pages"
 msgstr "इसके पेज दिखाएँ या छिपाएँ"
 
-#: src/Modules/Admin/Settings.php:353
+#: src/Modules/Admin/Settings.php:390
 msgid "Collapse all"
 msgstr "सभी समेटें"
 
-#: src/Modules/Admin/Settings.php:354
+#: src/Modules/Admin/Settings.php:391
 msgid "Expand all"
 msgstr "सभी फैलाएँ"
 
-#: src/Modules/Admin/Settings.php:356
+#: src/Modules/Admin/Settings.php:393
 msgid "Plugin pages"
 msgstr "प्लगइन पृष्ठ"
 
-#: src/Modules/Admin/Settings.php:357
+#: src/Modules/Admin/Settings.php:394
 msgid ""
 "Pages of plugins Double Youpï does not recognize yet. Assign each one to a "
 "group in one click. Plugins it recognizes are already in a group: drag them "
@@ -2950,109 +2954,105 @@ msgstr ""
 "ऐसे प्लगइन्स के पेज जिन्हें Double Youpï अभी नहीं पहचानता। हर एक को एक क्लिक में किसी "
 "समूह को सौंपें। पहचाने गए प्लगइन्स पहले से किसी समूह में हैं: उन्हें बोर्ड पर खींचें।"
 
-#: src/Modules/Admin/Settings.php:358
+#: src/Modules/Admin/Settings.php:395
 msgid "Bottom of the rail"
 msgstr "नेविगेशन का निचला भाग"
 
-#: src/Modules/Admin/Settings.php:359
+#: src/Modules/Admin/Settings.php:396
 msgid ""
 "Groups after this line sit at the bottom of the rail. Drag it, or use the "
 "arrow keys."
 msgstr ""
 "इस रेखा के बाद के समूह नेविगेशन में नीचे रहते हैं। इसे खींचें, या तीर कुंजियों का उपयोग करें।"
 
-#: src/Modules/Admin/Settings.php:360
+#: src/Modules/Admin/Settings.php:397
 msgid "No unsorted plugin pages."
 msgstr "कोई अव्यवस्थित प्लगइन पृष्ठ नहीं।"
 
-#: src/Modules/Admin/Settings.php:361
+#: src/Modules/Admin/Settings.php:398
 msgid "Assign"
 msgstr "असाइन करें"
 
-#: src/Modules/Admin/Settings.php:362
+#: src/Modules/Admin/Settings.php:399
 msgid "Hidden"
 msgstr "छिपे हुए"
 
-#: src/Modules/Admin/Settings.php:363
+#: src/Modules/Admin/Settings.php:400
 msgid "Nothing hidden."
 msgstr "कुछ भी छिपा नहीं है।"
 
-#: src/Modules/Admin/Settings.php:364
+#: src/Modules/Admin/Settings.php:401
 #: src/Modules/MediaLibrary/OrphanAdminPage.php:260
 msgid "Restore"
 msgstr "बहाल करें"
 
-#: src/Modules/Admin/Settings.php:366
+#: src/Modules/Admin/Settings.php:403
 msgid "Double Youpï styling is ON for this page"
 msgstr "इस पृष्ठ के लिए Double Youpï स्टाइलिंग चालू है"
 
-#: src/Modules/Admin/Settings.php:367
+#: src/Modules/Admin/Settings.php:404
 msgid "Double Youpï styling is OFF for this page"
 msgstr "इस पृष्ठ के लिए Double Youpï स्टाइलिंग बंद है"
 
-#: src/Modules/Admin/Settings.php:369 src/Modules/Admin/Settings.php:371
+#: src/Modules/Admin/Settings.php:406 src/Modules/Admin/Settings.php:408
 msgid "New item"
 msgstr "नया आइटम"
 
-#: src/Modules/Admin/Settings.php:370
+#: src/Modules/Admin/Settings.php:407
 msgid "Name of the new item:"
 msgstr "नए आइटम का नाम:"
 
-#: src/Modules/Admin/Settings.php:372
+#: src/Modules/Admin/Settings.php:409
 msgid "New name:"
 msgstr "नया नाम:"
 
-#: src/Modules/Admin/Settings.php:373
+#: src/Modules/Admin/Settings.php:410
 msgid "Delete this item? Its pages return to their original group."
 msgstr "इस आइटम को हटाएं? इसके पृष्ठ मूल समूह में लौट जाएंगे।"
 
-#: src/Modules/Admin/Settings.php:374
-msgid "Choose an icon"
-msgstr "एक आइकन चुनें"
-
-#: src/Modules/Admin/Settings.php:377
+#: src/Modules/Admin/Settings.php:414
 msgid "Unsaved changes"
 msgstr "असहेजे गए परिवर्तन"
 
-#: src/Modules/Admin/Settings.php:378
+#: src/Modules/Admin/Settings.php:415
 #: src/Modules/MediaLibrary/FolderManagerI18n.php:79
 msgid "Discard"
 msgstr "त्यागें"
 
-#: src/Modules/Admin/Settings.php:379
+#: src/Modules/Admin/Settings.php:416
 msgid "Reset to defaults"
 msgstr "डिफ़ॉल्ट पर रीसेट करें"
 
-#: src/Modules/Admin/Settings.php:381
+#: src/Modules/Admin/Settings.php:418
 msgid "Navigation saved."
 msgstr "नेविगेशन सहेजा गया।"
 
-#: src/Modules/Admin/Settings.php:382
+#: src/Modules/Admin/Settings.php:419
 msgid "Reset to defaults."
 msgstr "डिफ़ॉल्ट पर रीसेट।"
 
-#: src/Modules/Admin/Settings.php:384
+#: src/Modules/Admin/Settings.php:421
 msgid "This will restore the default navigation. Continue?"
 msgstr "यह डिफ़ॉल्ट नेविगेशन पुनर्स्थापित करेगा। जारी रखें?"
 
-#: src/Modules/Admin/Settings.php:622
+#: src/Modules/Admin/Settings.php:724
 msgid "General"
 msgstr "सामान्य"
 
-#: src/Modules/Admin/Settings.php:627
+#: src/Modules/Admin/Settings.php:729
 msgid "Reorganize"
 msgstr "पुनर्व्यवस्थित करें"
 
-#: src/Modules/Admin/Settings.php:674
+#: src/Modules/Admin/Settings.php:774
 msgid ""
 "Customize the look of your WordPress admin. Everything else is automatic."
 msgstr "अपने WordPress एडमिन का स्वरूप अनुकूलित करें। बाक़ी सब स्वचालित है।"
 
-#: src/Modules/Admin/Settings.php:680
+#: src/Modules/Admin/Settings.php:780
 msgid "Some settings are pinned in code."
 msgstr "कुछ सेटिंग्स कोड में तय हैं।"
 
-#: src/Modules/Admin/Settings.php:681
+#: src/Modules/Admin/Settings.php:781
 msgid ""
 "A profile is set through DOUBLEYOUPI_ADMIN_PROFILE (or the "
 "doubleyoupi_filter_admin_profile filter): the fields it covers are locked "
@@ -3061,56 +3061,110 @@ msgstr ""
 "एक प्रोफ़ाइल DOUBLEYOUPI_ADMIN_PROFILE (या doubleyoupi_filter_admin_profile "
 "फ़िल्टर) से तय है: इसके फ़ील्ड नीचे लॉक हैं और इस पेज से बदले नहीं जा सकते।"
 
-#: src/Modules/Admin/Settings.php:719
+#: src/Modules/Admin/Settings.php:819
 msgid "Brand"
 msgstr "ब्रांड"
 
-#: src/Modules/Admin/Settings.php:726
+#: src/Modules/Admin/Settings.php:826
 msgid "Primary buttons, links and active states."
 msgstr "मुख्य बटन, लिंक और सक्रिय स्थितियाँ।"
 
-#: src/Modules/Admin/Settings.php:729
+#: src/Modules/Admin/Settings.php:829
 msgid "Recommended colors"
 msgstr "अनुशंसित रंग"
 
-#: src/Modules/Admin/Settings.php:745
+#: src/Modules/Admin/Settings.php:845
 msgid "Custom color"
 msgstr "कस्टम रंग"
 
-#: src/Modules/Admin/Settings.php:761
+#: src/Modules/Admin/Settings.php:861
 msgid "This color is not accepted"
 msgstr "यह रंग स्वीकार नहीं है"
 
-#: src/Modules/Admin/Settings.php:763
+#: src/Modules/Admin/Settings.php:863
 msgid "Apply recommended color"
 msgstr "अनुशंसित रंग लागू करें"
 
-#: src/Modules/Admin/Settings.php:766
+#: src/Modules/Admin/Settings.php:866
 msgid "Closest recommended color"
 msgstr "निकटतम अनुशंसित रंग"
 
-#: src/Modules/Admin/Settings.php:785
+#: src/Modules/Admin/Settings.php:885
 msgid "Logo"
 msgstr "लोगो"
 
-#: src/Modules/Admin/Settings.php:786
+#: src/Modules/Admin/Settings.php:886
 msgid "Above the rail and on the login screen."
 msgstr "रेल के ऊपर और लॉगिन स्क्रीन पर।"
 
-#: src/Modules/Admin/Settings.php:809
+#: src/Modules/Admin/Settings.php:897 src/Modules/Admin/Settings.php:999
+msgid "Light"
+msgstr "लाइट"
+
+#: src/Modules/Admin/Settings.php:897
+msgid "Change the logo of the light theme"
+msgstr "लाइट थीम का लोगो बदलें"
+
+#: src/Modules/Admin/Settings.php:897
+msgid "Change the icon of the light theme"
+msgstr "लाइट थीम का आइकन बदलें"
+
+#: src/Modules/Admin/Settings.php:898 src/Modules/Admin/Settings.php:998
+msgid "Dark"
+msgstr "डार्क"
+
+#: src/Modules/Admin/Settings.php:898
+msgid "Change the logo of the dark theme"
+msgstr "डार्क थीम का लोगो बदलें"
+
+#: src/Modules/Admin/Settings.php:898
+msgid "Change the icon of the dark theme"
+msgstr "डार्क थीम का आइकन बदलें"
+
+#: src/Modules/Admin/Settings.php:910
+msgid "Collapsed rail"
+msgstr "सिमटी रेल"
+
+#: src/Modules/Admin/Settings.php:911
+msgid "Open rail"
+msgstr "खुली रेल"
+
+#: src/Modules/Admin/Settings.php:935
+msgid "Only for this theme"
+msgstr "सिर्फ़ इस थीम के लिए"
+
+#: src/Modules/Admin/Settings.php:936
+msgid "Change for this theme"
+msgstr "इस थीम के लिए बदलें"
+
+#: src/Modules/Admin/Settings.php:939
+msgid ""
+"Hard to see on this background. Click the preview to use another version."
+msgstr ""
+"इस पृष्ठभूमि पर ठीक से नहीं दिखता। दूसरा संस्करण लगाने के लिए पूर्वावलोकन पर क्लिक करें।"
+
+#: src/Modules/Admin/Settings.php:941
+msgid "Back to the same logo"
+msgstr "वही लोगो वापस लें"
+
+#: src/Modules/Admin/Settings.php:942
+msgid "Back to the site icon"
+msgstr "साइट आइकन पर लौटें"
+
+#: src/Modules/Admin/Settings.php:952
 msgid "Without an image, the Double Youpï logo."
 msgstr "छवि के बिना, Double Youpï लोगो।"
 
-#: src/Modules/Admin/Settings.php:831
+#: src/Modules/Admin/Settings.php:979
 msgid "Accent on every menu line"
 msgstr "मेन्यू की हर पंक्ति पर एक्सेंट"
 
-#: src/Modules/Admin/Settings.php:832
+#: src/Modules/Admin/Settings.php:980
 msgid ""
 "The seven sections of the rail take the accent instead of their own color."
 msgstr "रेल के सातों अनुभाग अपने रंग की जगह एक्सेंट रंग लेते हैं।"
 
-#: src/Modules/Admin/Settings.php:843
+#: src/Modules/Admin/Settings.php:991
 msgid ""
 "For the accounts that have not chosen yet. System follows each person’s "
 "computer, and changes with it. Everyone can still switch from the top bar."
@@ -3118,48 +3172,40 @@ msgstr ""
 "उन खातों के लिए जिन्होंने अभी चुना नहीं है। सिस्टम हर व्यक्ति के कंप्यूटर के अनुसार चलता है और "
 "उसके साथ बदलता है। सभी ऊपर की पट्टी से कभी भी बदल सकते हैं।"
 
-#: src/Modules/Admin/Settings.php:850
-msgid "Dark"
-msgstr "डार्क"
-
-#: src/Modules/Admin/Settings.php:851
-msgid "Light"
-msgstr "लाइट"
-
-#: src/Modules/Admin/Settings.php:867 src/Modules/Admin/Settings.php:1122
+#: src/Modules/Admin/Settings.php:1015 src/Modules/Admin/Settings.php:1270
 msgid "Navigation"
 msgstr "नेविगेशन"
 
-#: src/Modules/Admin/Settings.php:872 src/Modules/Admin/Settings.php:875
+#: src/Modules/Admin/Settings.php:1020 src/Modules/Admin/Settings.php:1023
 #: src/Modules/Admin/Welcome.php:156
 msgid "Navigation tree"
 msgstr "नेविगेशन ट्री"
 
-#: src/Modules/Admin/Settings.php:885 src/Modules/Admin/Settings.php:1124
+#: src/Modules/Admin/Settings.php:1033 src/Modules/Admin/Settings.php:1272
 msgid "Reimagined"
 msgstr "नए सिरे से सोचा गया"
 
-#: src/Modules/Admin/Settings.php:885
+#: src/Modules/Admin/Settings.php:1033
 msgid "Recommended"
 msgstr "अनुशंसित"
 
-#: src/Modules/Admin/Settings.php:886
+#: src/Modules/Admin/Settings.php:1034
 msgid "Seven sections, content first."
 msgstr "सात अनुभाग, पहले सामग्री।"
 
-#: src/Modules/Admin/Settings.php:893 src/Modules/Admin/Settings.php:1125
+#: src/Modules/Admin/Settings.php:1041 src/Modules/Admin/Settings.php:1273
 msgid "Native WordPress"
 msgstr "मूल WordPress"
 
-#: src/Modules/Admin/Settings.php:894
+#: src/Modules/Admin/Settings.php:1042
 msgid "The menu in WordPress order, for a team used to it."
 msgstr "WordPress के क्रम में मेन्यू, उसकी आदी टीम के लिए।"
 
-#: src/Modules/Admin/Settings.php:901
+#: src/Modules/Admin/Settings.php:1049
 msgid "Reorganize the tree"
 msgstr "ट्री पुनर्व्यवस्थित करें"
 
-#: src/Modules/Admin/Settings.php:904
+#: src/Modules/Admin/Settings.php:1052
 msgid ""
 "The Reorganize tab is hidden in native mode. Your layout is kept for when "
 "you switch back."
@@ -3167,11 +3213,11 @@ msgstr ""
 "मूल मोड में पुनर्व्यवस्थित करें टैब छिपा रहता है। आपकी व्यवस्था वापस लौटने के लिए सुरक्षित "
 "रहती है।"
 
-#: src/Modules/Admin/Settings.php:914 src/Modules/Admin/Settings.php:918
+#: src/Modules/Admin/Settings.php:1062 src/Modules/Admin/Settings.php:1066
 msgid "Section pages on hover"
 msgstr "होवर पर अनुभाग के पृष्ठ"
 
-#: src/Modules/Admin/Settings.php:915
+#: src/Modules/Admin/Settings.php:1063
 msgid ""
 "Hover a section of the rail to open its pages next to it. Keyboard: the "
 "right arrow opens, Escape closes."
@@ -3179,19 +3225,20 @@ msgstr ""
 "रेल के किसी अनुभाग पर होवर करें, उसके पृष्ठ बगल में खुल जाएँगे। कीबोर्ड: दायाँ तीर खोलता है, "
 "Escape बंद करता है।"
 
-#: src/Modules/Admin/Settings.php:921
+#: src/Modules/Admin/Settings.php:1069
 msgid "One level"
 msgstr "एक स्तर"
 
-#: src/Modules/Admin/Settings.php:922
+#: src/Modules/Admin/Settings.php:1070
 msgid "Two levels"
 msgstr "दो स्तर"
 
-#: src/Modules/Admin/Settings.php:939 src/Modules/MediaLibrary/Settings.php:379
+#: src/Modules/Admin/Settings.php:1087
+#: src/Modules/MediaLibrary/Settings.php:379
 msgid "Team"
 msgstr "टीम"
 
-#: src/Modules/Admin/Settings.php:948
+#: src/Modules/Admin/Settings.php:1096
 msgid ""
 "Each person can turn the Double Youpï interface off for their own account, "
 "from their profile. Your settings stay the default."
@@ -3199,12 +3246,13 @@ msgstr ""
 "हर व्यक्ति अपनी प्रोफ़ाइल से अपने खाते के लिए Double Youpï इंटरफ़ेस बंद कर सकता है। आपकी "
 "सेटिंग्स डिफ़ॉल्ट बनी रहती हैं।"
 
-#: src/Modules/Admin/Settings.php:957 src/Modules/MediaLibrary/Settings.php:387
+#: src/Modules/Admin/Settings.php:1105
+#: src/Modules/MediaLibrary/Settings.php:387
 msgid ""
 "No Feedback button, review link or review request, for anyone on this site."
 msgstr "इस साइट पर किसी के लिए भी फ़ीडबैक बटन, समीक्षा लिंक या समीक्षा अनुरोध नहीं।"
 
-#: src/Modules/Admin/Settings.php:966
+#: src/Modules/Admin/Settings.php:1114
 msgid ""
 "Other accounts no longer see plugins' promotions, licence reminders or "
 "review requests. They still see errors and the result of what they do."
@@ -3212,16 +3260,18 @@ msgstr ""
 "अन्य खाते अब प्लगइन के प्रचार, लाइसेंस अनुस्मारक या समीक्षा अनुरोध नहीं देखते। वे त्रुटियाँ और "
 "अपने कामों का परिणाम अब भी देखते हैं।"
 
-#: src/Modules/Admin/Settings.php:975 src/Modules/MediaLibrary/Settings.php:399
+#: src/Modules/Admin/Settings.php:1123
+#: src/Modules/MediaLibrary/Settings.php:399
 msgid ""
 "Unlocked in wp-config.php: every administrator can change these settings."
 msgstr "wp-config.php में अनलॉक: हर व्यवस्थापक ये सेटिंग्स बदल सकता है।"
 
-#: src/Modules/Admin/Settings.php:977 src/Modules/MediaLibrary/Settings.php:395
+#: src/Modules/Admin/Settings.php:1125
+#: src/Modules/MediaLibrary/Settings.php:395
 msgid "Keep Double Youpï settings to myself"
 msgstr "Double Youpï की सेटिंग्स केवल मेरे लिए रखें"
 
-#: src/Modules/Admin/Settings.php:978
+#: src/Modules/Admin/Settings.php:1126
 msgid ""
 "Other administrators keep the redesigned admin, without these settings, "
 "Feedback or review requests. Locked out? Add "
@@ -3231,53 +3281,54 @@ msgstr ""
 "अनुरोधों के बिना। पहुँच खो गई? wp-config.php में "
 "define( 'DOUBLEYOUPI_UNLOCK_SETTINGS', true ); जोड़ें।"
 
-#: src/Modules/Admin/Settings.php:987 src/Modules/MediaLibrary/Settings.php:408
+#: src/Modules/Admin/Settings.php:1135
+#: src/Modules/MediaLibrary/Settings.php:408
 msgid "Save changes"
 msgstr "परिवर्तन सहेजें"
 
-#: src/Modules/Admin/Settings.php:993 src/Modules/Admin/Welcome.php:163
+#: src/Modules/Admin/Settings.php:1141 src/Modules/Admin/Welcome.php:163
 msgid "Settings profile"
 msgstr "सेटिंग्स प्रोफ़ाइल"
 
-#: src/Modules/Admin/Settings.php:1000
+#: src/Modules/Admin/Settings.php:1148
 msgid "This site’s configuration as one JSON file, to import on the next one."
 msgstr "इस साइट का कॉन्फ़िगरेशन एक JSON फ़ाइल में, अगली साइट पर इम्पोर्ट करने के लिए।"
 
-#: src/Modules/Admin/Settings.php:1004
+#: src/Modules/Admin/Settings.php:1152
 msgid "Download the profile"
 msgstr "प्रोफ़ाइल डाउनलोड करें"
 
-#: src/Modules/Admin/Settings.php:1012
+#: src/Modules/Admin/Settings.php:1160
 msgid ""
 "Same checks as this form. The logo keeps its address; the image is not "
 "copied."
 msgstr "इसी फ़ॉर्म जैसी जाँचें। लोगो अपना पता रखता है; छवि कॉपी नहीं होती।"
 
-#: src/Modules/Admin/Settings.php:1017 src/Modules/Admin/Settings.php:1018
+#: src/Modules/Admin/Settings.php:1165 src/Modules/Admin/Settings.php:1166
 msgid "Import the profile"
 msgstr "प्रोफ़ाइल आयात करें"
 
-#: src/Modules/Admin/Settings.php:1025
+#: src/Modules/Admin/Settings.php:1173
 msgid "The profile carries"
 msgstr "प्रोफ़ाइल में शामिल है"
 
-#: src/Modules/Admin/Settings.php:1033
+#: src/Modules/Admin/Settings.php:1181
 msgid "Stays with each site"
 msgstr "हर साइट के साथ रहता है"
 
-#: src/Modules/Admin/Settings.php:1035
+#: src/Modules/Admin/Settings.php:1183
 msgid "Personal choices: theme, rail width"
 msgstr "व्यक्तिगत विकल्प: थीम, रेल की चौड़ाई"
 
-#: src/Modules/Admin/Settings.php:1036
+#: src/Modules/Admin/Settings.php:1184
 msgid "Dashboards people customized for themselves"
 msgstr "हर व्यक्ति द्वारा अपने लिए बदले गए डैशबोर्ड"
 
-#: src/Modules/Admin/Settings.php:1043
+#: src/Modules/Admin/Settings.php:1191
 msgid "Pin the profile in code, on every site"
 msgstr "प्रोफ़ाइल को कोड में पिन करें, हर साइट पर"
 
-#: src/Modules/Admin/Settings.php:1045
+#: src/Modules/Admin/Settings.php:1193
 msgid ""
 "Add to wp-config.php. Everything the file carries locks on this page, the "
 "configurations by role and the shared dashboard included; the configurations "
@@ -3287,19 +3338,19 @@ msgstr ""
 "कॉन्फ़िगरेशन और साझा डैशबोर्ड सहित; कॉन्फ़िगरेशन तय मेनू के ऊपर अपनी भूमिकाओं को आकार देते "
 "रहते हैं।"
 
-#: src/Modules/Admin/Settings.php:1069
+#: src/Modules/Admin/Settings.php:1217
 msgid "Configuration created."
 msgstr "कॉन्फ़िगरेशन बनाया गया।"
 
-#: src/Modules/Admin/Settings.php:1070
+#: src/Modules/Admin/Settings.php:1218
 msgid "Configuration saved."
 msgstr "कॉन्फ़िगरेशन सहेजा गया।"
 
-#: src/Modules/Admin/Settings.php:1071
+#: src/Modules/Admin/Settings.php:1219
 msgid "Configuration deleted."
 msgstr "कॉन्फ़िगरेशन हटाया गया।"
 
-#: src/Modules/Admin/Settings.php:1085
+#: src/Modules/Admin/Settings.php:1233
 msgid ""
 "A configuration sets the menu, the screens left in native styling, the "
 "navigation and the dashboard for one or more roles. The brand and the "
@@ -3313,35 +3364,35 @@ msgstr ""
 "से कोई अधिकार नहीं हटता: हर व्यक्ति क्या खोल सकता है, यह WordPress की भूमिकाएँ ही तय "
 "करती हैं।"
 
-#: src/Modules/Admin/Settings.php:1102
+#: src/Modules/Admin/Settings.php:1250
 msgid "Roles"
 msgstr "भूमिकाएँ"
 
 #. translators: %s: name of the configuration that role has now.
-#: src/Modules/Admin/Settings.php:1113
+#: src/Modules/Admin/Settings.php:1261
 #, php-format
 msgid "(now: %s)"
 msgstr "(अभी: %s)"
 
-#: src/Modules/Admin/Settings.php:1131
+#: src/Modules/Admin/Settings.php:1279
 msgid "Keep the roles’ current dashboard"
 msgstr "भूमिकाओं का मौजूदा डैशबोर्ड रखें"
 
-#: src/Modules/Admin/Settings.php:1140
+#: src/Modules/Admin/Settings.php:1288
 msgid "Edit its menu"
 msgstr "इसका मेनू संपादित करें"
 
 #. translators: %s: role name.
-#: src/Modules/Admin/Settings.php:1146
+#: src/Modules/Admin/Settings.php:1294
 #, php-format
 msgid "View as %s"
 msgstr "%s के रूप में देखें"
 
-#: src/Modules/Admin/Settings.php:1167
+#: src/Modules/Admin/Settings.php:1315
 msgid "New configuration"
 msgstr "नया कॉन्फ़िगरेशन"
 
-#: src/Modules/Admin/Settings.php:1168
+#: src/Modules/Admin/Settings.php:1316
 msgid ""
 "Starts from the site’s current setup, or from a configuration you choose. "
 "Then give it roles and edit its menu."
@@ -3349,23 +3400,23 @@ msgstr ""
 "साइट के मौजूदा सेटअप से, या आपके चुने हुए कॉन्फ़िगरेशन से शुरू होता है। फिर इसे भूमिकाएँ दें और "
 "इसका मेनू संपादित करें।"
 
-#: src/Modules/Admin/Settings.php:1173
+#: src/Modules/Admin/Settings.php:1321
 msgid "Name, e.g. Client editor"
 msgstr "नाम, जैसे क्लाइंट संपादक"
 
-#: src/Modules/Admin/Settings.php:1174
+#: src/Modules/Admin/Settings.php:1322
 msgid "Start from"
 msgstr "यहाँ से शुरू करें"
 
-#: src/Modules/Admin/Settings.php:1175
+#: src/Modules/Admin/Settings.php:1323
 msgid "The site’s current setup"
 msgstr "साइट का मौजूदा सेटअप"
 
-#: src/Modules/Admin/Settings.php:1187
+#: src/Modules/Admin/Settings.php:1335
 msgid "View as…"
 msgstr "इस रूप में देखें…"
 
-#: src/Modules/Admin/Settings.php:1188
+#: src/Modules/Admin/Settings.php:1336
 msgid ""
 "See the admin as a role sees it: menu, screens, dashboard and notices. Your "
 "own rights do not change, and a banner lets you leave."
@@ -3373,35 +3424,35 @@ msgstr ""
 "एडमिन को वैसे देखें जैसे कोई भूमिका देखती है: मेनू, स्क्रीन, डैशबोर्ड और सूचनाएँ। आपके अपने "
 "अधिकार नहीं बदलते, और एक बैनर से आप बाहर निकल सकते हैं।"
 
-#: src/Modules/Admin/Settings.php:1193
+#: src/Modules/Admin/Settings.php:1341
 msgid "Role"
 msgstr "भूमिका"
 
-#: src/Modules/Admin/Settings.php:1215
+#: src/Modules/Admin/Settings.php:1363
 msgid "Pinned in code"
 msgstr "कोड में पिन किया गया"
 
 #. translators: %d = number of settings applied
-#: src/Modules/Admin/Settings.php:1294
+#: src/Modules/Admin/Settings.php:1442
 #, php-format
 msgid "Profile imported: %d setting applied."
 msgid_plural "Profile imported: %d settings applied."
 msgstr[0] "प्रोफ़ाइल आयात हुई: %d सेटिंग लागू।"
 msgstr[1] "प्रोफ़ाइल आयात हुई: %d सेटिंग्स लागू।"
 
-#: src/Modules/Admin/Settings.php:1295
+#: src/Modules/Admin/Settings.php:1443
 msgid "No file received."
 msgstr "कोई फ़ाइल नहीं मिली।"
 
-#: src/Modules/Admin/Settings.php:1296
+#: src/Modules/Admin/Settings.php:1444
 msgid "This file is too large to be a profile."
 msgstr "यह फ़ाइल प्रोफ़ाइल होने के लिए बहुत बड़ी है।"
 
-#: src/Modules/Admin/Settings.php:1297
+#: src/Modules/Admin/Settings.php:1445
 msgid "This file is not a Double Youpï admin profile."
 msgstr "यह फ़ाइल Double Youpï एडमिन प्रोफ़ाइल नहीं है।"
 
-#: src/Modules/Admin/Settings.php:1298
+#: src/Modules/Admin/Settings.php:1446
 msgid "This profile was written by a newer version. Update the plugin first."
 msgstr "यह प्रोफ़ाइल नए संस्करण से लिखी गई है। पहले प्लगइन अपडेट करें।"
 

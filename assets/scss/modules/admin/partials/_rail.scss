@@ -189,6 +189,31 @@ body.dy-admin .dy-rail-brand--wide .dy-rail-logo__compact--letter {
   font-weight: 600;
   line-height: 1;
 }
+// The letter as one theme's mark, when only the other theme has an icon.
+body.dy-admin .dy-rail-brand--wide .dy-rail-logo__compact .dy-rail-logo__letter {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--dya-accent) 14%, var(--dya-paper));
+  color: var(--dya-accent-text, var(--dya-accent));
+  font-family: var(--dya-font-display);
+  font-size: calc(var(--dya-rail-logo-size) * 0.5);
+  font-weight: 600;
+  line-height: 1;
+}
+// The site icon on a ground it fades into (a dark glyph on the dark rail):
+// a rounded plate of the opposite tone, set by admin.js after measuring it
+// on both grounds (`dy-plate-dark`: needed on the dark rail, `-light`: on
+// the light one). An icon chosen for the theme is shown as it is.
+body.dy-admin:not(.dy-theme-light) .dy-rail-logo__compact img.dy-plate-dark,
+body.dy-admin.dy-theme-light .dy-rail-logo__compact img.dy-plate-light {
+  box-sizing: border-box;
+  padding: 16%;
+  border-radius: var(--dya-r-md);
+}
+body.dy-admin:not(.dy-theme-light) .dy-rail-logo__compact img.dy-plate-dark { background: rgba(255, 255, 255, .92); }
+body.dy-admin.dy-theme-light .dy-rail-logo__compact img.dy-plate-light { background: #16181d; }
 body.dy-admin .dy-rail-brand--wide .dy-rail-logo__full {
   opacity: clamp(0,
             (var(--dya-rail-w-current) - var(--dya-rail-label-fade-start)) /

@@ -581,13 +581,13 @@ JS;
 </button>
 <div class="dy-login-brand">
 	<div class="dy-login-logo"><?php echo wp_kses( $logo, Kses::ui_tags() ); ?></div>
-	<?php if ( '' === $settings->logo_url() ) : // A logo of one's own already names the site (RAD 1.3.0). ?>
+	<?php if ( ! $settings->has_logo() ) : // A logo of one's own already names the site (RAD 1.3.0). ?>
 	<div class="dy-login-title"><?php echo esc_html( $site ); ?></div>
 	<?php endif; ?>
 </div>
 <footer class="dy-login-signature" aria-hidden="true">
 	<?php // With a logo of one's own, the site signs the page, not Double Youpï (RAD 1.2.7). ?>
-	<span><?php echo esc_html( '' !== $settings->logo_url() ? $site : 'doubleyoupi' ); ?></span>
+	<span><?php echo esc_html( $settings->has_logo() ? $site : 'doubleyoupi' ); ?></span>
 	<span class="dy-login-signature__sep">·</span>
 	<span><?php echo esc_html( $year ); ?></span>
 	<span class="dy-login-signature__sep">·</span>

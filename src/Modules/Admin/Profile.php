@@ -49,6 +49,10 @@ final class Profile {
 			'accent'          => 'doubleyoupi_admin_accent',
 			'accent_to_lines' => 'doubleyoupi_admin_accent_to_lines',
 			'logo_url'        => 'doubleyoupi_admin_logo_url',
+			'logo_light_url'  => Settings::OPTION_LOGO_LIGHT_URL,
+			'logo_dark_url'   => Settings::OPTION_LOGO_DARK_URL,
+			'icon_light_url'  => Settings::OPTION_ICON_LIGHT_URL,
+			'icon_dark_url'   => Settings::OPTION_ICON_DARK_URL,
 			'per_user'        => 'doubleyoupi_admin_per_user',
 			'navigation_mode' => 'doubleyoupi_admin_navigation_mode',
 			'rail_flyout'     => 'doubleyoupi_admin_rail_flyout',
@@ -121,6 +125,10 @@ final class Profile {
 				'accent'          => $settings->accent_color(),
 				'accent_to_lines' => $settings->accent_applies_to_lines(),
 				'logo_url'        => $settings->logo_url(),
+				'logo_light_url'  => $settings->own_logo_url( 'light' ),
+				'logo_dark_url'   => $settings->own_logo_url( 'dark' ),
+				'icon_light_url'  => $settings->own_icon_url( 'light' ),
+				'icon_dark_url'   => $settings->own_icon_url( 'dark' ),
 				'per_user'        => UserCustomization::is_per_user_mode(),
 				'navigation_mode' => $settings->navigation_mode(),
 				'rail_flyout'     => Settings::rail_flyout_mode(),
@@ -237,6 +245,20 @@ final class Profile {
 			// The attachment id belongs to the source site: never carried over.
 			update_option( 'doubleyoupi_admin_logo_id', 0 );
 			$applied[] = 'logo_url';
+		}
+		// A theme's own logo and icon (RAD 1.4.0), same rules as the common logo.
+		$own = [
+			'logo_light_url' => 'doubleyoupi_admin_logo_light_id',
+			'logo_dark_url'  => 'doubleyoupi_admin_logo_dark_id',
+			'icon_light_url' => 'doubleyoupi_admin_icon_light_id',
+			'icon_dark_url'  => 'doubleyoupi_admin_icon_dark_id',
+		];
+		foreach ( $own as $key => $id_option ) {
+			if ( array_key_exists( $key, $s ) ) {
+				update_option( self::MAP['settings'][ $key ], esc_url_raw( (string) $s[ $key ] ) );
+				update_option( $id_option, 0 );
+				$applied[] = $key;
+			}
 		}
 		if ( array_key_exists( 'per_user', $s ) ) {
 			update_option( UserCustomization::OPTION_PER_USER, ! empty( $s['per_user'] ) );
@@ -505,6 +527,11 @@ final class Profile {
 		}
 		if ( array_key_exists( 'logo_url', $s ) ) {
 			$cache['doubleyoupi_admin_logo_url'] = esc_url_raw( (string) $s['logo_url'] );
+		}
+		foreach ( [ 'logo_light_url', 'logo_dark_url', 'icon_light_url', 'icon_dark_url' ] as $key ) {
+			if ( array_key_exists( $key, $s ) ) {
+				$cache[ self::MAP['settings'][ $key ] ] = esc_url_raw( (string) $s[ $key ] );
+			}
 		}
 		if ( array_key_exists( 'per_user', $s ) ) {
 			$cache[ UserCustomization::OPTION_PER_USER ] = ! empty( $s['per_user'] ) ? '1' : '0';

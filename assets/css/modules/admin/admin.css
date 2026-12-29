@@ -277,6 +277,11 @@ body.dy-admin.no-js .wp-core-ui .hide-if-no-js {
   display: none;
 }
 
+html body.dy-theme-light :is(img, span).dy-logo--dark,
+html body:not(.dy-theme-light) :is(img, span).dy-logo--light {
+  display: none;
+}
+
 ::selection {
   background-color: var(--dya-line-color, var(--dya-line-content));
 }
@@ -1836,6 +1841,34 @@ body.dy-admin .dy-rail-brand--wide .dy-rail-logo__compact--letter {
   font-size: calc(var(--dya-rail-logo-size) * 0.5);
   font-weight: 600;
   line-height: 1;
+}
+
+body.dy-admin .dy-rail-brand--wide .dy-rail-logo__compact .dy-rail-logo__letter {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--dya-accent) 14%, var(--dya-paper));
+  color: var(--dya-accent-text, var(--dya-accent));
+  font-family: var(--dya-font-display);
+  font-size: calc(var(--dya-rail-logo-size) * 0.5);
+  font-weight: 600;
+  line-height: 1;
+}
+
+body.dy-admin:not(.dy-theme-light) .dy-rail-logo__compact img.dy-plate-dark,
+body.dy-admin.dy-theme-light .dy-rail-logo__compact img.dy-plate-light {
+  box-sizing: border-box;
+  padding: 16%;
+  border-radius: var(--dya-r-md);
+}
+
+body.dy-admin:not(.dy-theme-light) .dy-rail-logo__compact img.dy-plate-dark {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+body.dy-admin.dy-theme-light .dy-rail-logo__compact img.dy-plate-light {
+  background: #16181d;
 }
 
 body.dy-admin .dy-rail-brand--wide .dy-rail-logo__full {
